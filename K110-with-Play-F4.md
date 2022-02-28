@@ -133,6 +133,10 @@ Rotorflight can filter out vibrations coming from the main and tail rotor. For t
 
 ![Gyro RPM Notch Filters](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/rpm-notch-filters.png)
 
+In this example all filters are enabled, which is OK for starters. However, each filter *does* add to the filter delay - around 0.5 to 3ms per notch. For an agile heli it's important to keep the number of filters low. But it's even more important to keep the gyro trace clean.
+
+Start by minimizing mechanical vibrations: replace (slightly) bend shafts, balance blades, replace bearings/gears/grips, tighten screws, lubricate, the usual. Then make Blackbox logs with different filter settings and compare the gyro trace.
+
 <!--The following values were entered in the tab *Motorized tail* in the [Rotorflight RPM Filter Calculator](https://docs.google.com/spreadsheets/d/1nUFxGSgTblNafTECh5KYxpQvJMWZ4Nu-AmBK6aDAcXw):
 - *Main gear*: 64
 - *Pinion*: 8
