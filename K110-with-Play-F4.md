@@ -215,7 +215,7 @@ To find the PIDs for pitch and roll I first tried to [find the feed forward valu
 # Try It Out
 
 Now you can make your first test hops and flights. 
-- Look for oscillations. If you have slow oscillations (< 10 Hz), decrease I. If they are fast, decrease P. 
+- Look for oscillations. If you have them, try decreasing P and/or I.
 - Do not use D with servos, since they are too slow to react to that. 
 - Look if the heli holds attitude in wind, collective moves, and big lateral moves. If it doesn't, increase I.
 - Tweak rates if necessary.
