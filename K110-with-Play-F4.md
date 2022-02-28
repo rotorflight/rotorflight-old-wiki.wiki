@@ -87,7 +87,7 @@ Set *Governor Mode* to *MODE2* and click *Save and Reboot*.
 
 # Configure the Servos
 
-Servo 1 is connected to RX1, servo 2 to LED_STRIP and servo 3 to TX2. Paste this in the CLI:
+Servo 1 is connected to RX1, servo 2 to LED_STRIP and servo 3 to TX2. The K110 servos are digital servos that can operate at 333 Hz. Paste this in the CLI:
 ```
 resource SERVO 1 B07
 resource SERVO 2 A00
