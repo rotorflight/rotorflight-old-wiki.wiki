@@ -15,10 +15,19 @@ Assign as per the swashplate type for your helicopter.
 
 `Elevator:` Some helicopters the elevator servo (inline with tail and nose) is at the front of the heli, while others are at the rear. Choose the one applicable to your helicopter. 
 
+`90deg Fixed Pitch:` For fixed pitch helicopters with Pitch and Roll servos at 90<sup>o</sup>
+
+`45deg Fixed Pitch:` For fixed pitch helicopters with Pitch and Roll servos at 45<sup>o</sup>
+
+`Passthrough:` Passthrough can be used for a flybar helicopter when using the FC as a tail gyro only
+
 `Custom mixing:` This option can only be configured through the CLI. 
 Swashplate type is the swashplate geometry. Several options are available and there is more details of this at [Mixer Rules for Different Swashplate Types](Mixers-for-different-swashplate-types)
 
 **`Swashring`**
+The swashring limits the maximum angle the swashplate can reach in order to prevent binding. Pitch and Roll axis should be configured individually (via the Mixer input and scaling) to the desired pitch angles (without binding). If however, both the maximum Pitch and Roll are commanded ***at the same time***, the Swashplate will have to deflect to a larger angle than either axis individually. This may result in the swashplate binding on the main shaft. 
+
+Increasing the value of Swashring will limit the maximum Swashplate angle when both Pitch and Roll are maximum.
 
 **`Tail Rotor type`**
 * **Motorised** - Motorised tail
