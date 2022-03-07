@@ -1,3 +1,40 @@
+
+
+## Rotorflight snapshot 20220307 is ready
+
+**NOTE!** The Configurator can download the firmware automatically - no need to download it separately!
+
+**NOTE!** It is MANDATORY to update all components of Rotorflight at the same time!
+
+- The Configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+- The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
+
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+
+Changes to the firmware:
+
+- BLHeliSuite passthrough fixed AGAIN
+
+Changes to the Configurator:
+
+- New German and Dutch translations added
+- BLHeliSuite passthrough fixed again
+- Heli movement preview added to Configuration tab
+- More help texts (Question mark help balloons)
+- Profile change from Tx detected on Profiles and Rates tab
+- Visual improvements
+
+Changes to the Blackbox:
+
+- None
+
+Changes to the LUA Scripts:
+
+- BLHeliSuite passthrough fixed again
+
+***
+
 ## Rotorflight snapshot 20220220 is ready
 
 **NOTE!** The Configurator can download the firmware automatically - no need to download it separately!
