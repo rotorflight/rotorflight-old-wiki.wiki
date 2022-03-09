@@ -114,7 +114,7 @@ The K110 has a main and a tail motor and uses a [120deg 3-servo CP swash](https:
 
 ![k110-motor-setup](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/rotor-settings.png)
 
-Now [calibrate the mixer](https://github.com/rotorflight/rotorflight/wiki/Mixer#mixer-calibration). Since the swash plate was binding to the main shaft I reduced *Min* and *Max* SR and SP as well. I ended up with:
+Now [calibrate the mixer](https://github.com/rotorflight/rotorflight/wiki/Mixer#mixer-calibration). Since the swash plate was binding to the main shaft I reduced *Min* and *Max* SR and SP. I ended up with:
 
 ![k110-motor-setup](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/mixer-control-inputs.png)
 
