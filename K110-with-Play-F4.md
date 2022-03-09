@@ -63,6 +63,16 @@ resource MOTOR 4 NONE
 
 Type `save`.
 
+Now go to the *Motors* tab. Select *DSHOT300* as the *ESC/Motor protocol* and enable *Bidirectional DShot*. 
+
+The *Main Rotor Gear Ratio* can be calculated by dividing the motor pinion tooth count with the main motor gear tooth count and is needed for calculating the main *rotor RPM*. The stock K110 has an 8T motor pinion and a 64T main gear, so specify 8 / 64. Since the tail rotor is directly driven by the tail motor, specify 1 / 1 for the *Tail Rotor Gear Ratio*.
+
+To calculate the *motor RPM*, the FC has to know how many poles (magnets) each motor has. This is always an even number. The stock K110 main motor has 6 poles, and the Emax tail motor 12.
+
+![k110-motor-setup](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/motor-settings.png)
+
+Set *Governor Mode* to *MODE2* and click *Save and Reboot*.
+
 # Flash Bluejay
 Now it's a good time to [flash Bluejay](Blheli_S-to-Bluejay). 
 
@@ -73,17 +83,6 @@ Main motor settings
 Tail motor settings
 
 ![k110-bluejay-tail](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/bluejay-tail.png)
-
-# Configure the Motors - Part II
-Go to the *Motors* tab. Select *DSHOT300* as the *ESC/Motor protocol* and enable *Bidirectional DShot*. 
-
-The *Main Rotor Gear Ratio* can be calculated by dividing the motor pinion tooth count with the main motor gear tooth count and is needed for calculating the main *rotor RPM*. The stock K110 has an 8T motor pinion and a 64T main gear, so specify 8 / 64. Since the tail rotor is directly driven by the tail motor, specify 1 / 1 for the *Tail Rotor Gear Ratio*.
-
-To calculate the *motor RPM*, the FC has to know how many poles (magnets) each motor has. This is always an even number. The stock K110 main motor has 6 poles, and the Emax tail motor 12.
-
-![k110-motor-setup](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/motor-settings.png)
-
-Set *Governor Mode* to *MODE2* and click *Save and Reboot*.
 
 # Configure the Servos
 
