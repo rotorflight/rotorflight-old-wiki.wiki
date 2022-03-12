@@ -16,13 +16,7 @@ Wire up your flight controller according to this diagram:
 
 ### Wiring notes
 
-The GHF13AIO only supports inverted SBUS on RX2. [Learn more about inverted SBUS](/rotorflight/rotorflight/wiki/F4-and-Inverted-Signals). If you want to use a FrSky receiver, the signal must be inverted. This is a problem if you also want to use [Blackbox Logging](Blackbox-Logging), as only TX2 is available for logging. This will collide with your receiver on RX2 and neither will work.
-
-Luckily, most FrSky receivers can be uninverted through modification - please see our inverted SBUS guide for more information.
-
-If you do not want to use Blackbox Logging, you may simply connect your FrSky receiver to the inverted SBUS pin.
-
-Next, set up the software.
+The GHF13AIO supports SBUS on RX2. If you also want to use [Blackbox Logging](Blackbox-Logging), use TX1.
 
 # Backup Your Original Settings
 
