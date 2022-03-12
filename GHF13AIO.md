@@ -10,105 +10,52 @@ First, create your [Servo Wiring](Servo-Wiring).
 
 ## Wiring
 
-Wire up your flight controller according to this diagram:
+Wire up your flight controller according to this diagram. 
 
-<img alt="GFH13AIO wiring" src="/rotorflight/rotorflight/blob/master/images/GHF13AIO-wiring.jpg" width="800" />
+<img alt="GFH13AIO wiring" src="/rotorflight/rotorflight/blob/master/images/ghf13aio-wiring.png" width="800" />
 
-### Wiring notes
+Notes:
+- The GHF13AIO supports SBUS on RX2. 
+- If you also want to use [Blackbox Logging](Blackbox-Logging), use TX1 for this.
+- Servo 1 is the elevator (pitch) servo, servo 2 is left aileron servo and servo 3 is the right aileron servo.
 
-The GHF13AIO supports SBUS on RX2. If you also want to use [Blackbox Logging](Blackbox-Logging), use TX1.
+If you want to wire it differently, you can use the [Rotorflight Target Builder v1.1 GHF13AIO](https://docs.google.com/spreadsheets/d/1ihFCRvM7KZou5gd7L5mEyNjGDfrBD6gX-HfWJ4UkVzQ/edit?usp=sharing). Use *File* > *Make a Copy* to edit the spreadsheet.
 
-# Backup Your Original Settings
+# Configure Resources
 
-First, make a dump of the original settings of your GHF13AIO. Go to the *CLI* tab, type `dump`, wait till the dump is finished and click *Save to File*. This file contains the default settings for your FC, and may also use this file as a reference for the pin assignments of your FC. The important pin assignments are:
-
+After flashing RF with the MATEKF411 board (the GHF13AIO claims to be a MATEKF411), apply custom defaults. Then paste this output of the Rotorflight Target Builder in the CLI:
 ```
-resource MOTOR 1 B04
-resource MOTOR 2 B05
-resource MOTOR 3 B06
-resource MOTOR 4 B07
-resource LED_STRIP 1 A08
-resource SERIAL_TX 1 A09
-resource SERIAL_TX 2 A02
-resource SERIAL_RX 1 A10
-resource SERIAL_RX 2 A03
-resource I2C_SCL 1 B08
-resource I2C_SDA 1 B09
-```
-
-These are the pins that you have wired to your flight hardware.
-
-# Flash Rotorflight Firmware
-
-Now [flash the Rotorflight firmware](Installing-Rotorflight-Firmware).
-
-Next, load the default settings for your FC from the previous step. In the Configurator, go to the *CLI* tab, click *Load from File* and select your dump file. Click on *Execute*. Some errors will be given since Rotorflight isn't Betaflight. Ignore and type `save`.
-
-# Resource Assignment
-
-Now you must set up your resources for your FC. See [Resource Assignment]. First, clear the resources we are going to use using the *CLI* tab:
-
-```
+# remove resources
+resource MOTOR 1     NONE
+resource MOTOR 2     NONE
+resource MOTOR 3     NONE
+resource MOTOR 4     NONE
 resource LED_STRIP 1 NONE
-resource I2C_SCL 1 NONE
-resource I2C_SDA 1 NONE
-resource SERIAL_RX 1 NONE
-resource SERIAL_RX 2 NONE
-resource SERIAL_TX 1 NONE
-resource SERIAL_TX 2 NONE
-```
+resource I2C_SCL 1   NONE
+resource I2C_SDA 1   NONE
 
-Now add the resources we have wired up:
+# resources
+resource MOTOR 1     B05
+resource MOTOR 2     B04
+resource SERVO 1     A08
+resource SERVO 2     B08
+resource SERVO 3     B09
 
-```
-resource MOTOR 1 B04
-resource MOTOR 2 B05
-resource SERVO 1 A08
-resource SERVO 2 B08
-resource SERVO 3 B09
-resource SERIAL_TX 2 A02
-resource SERIAL_RX 1 A10
-```
+# timers
+timer  B05   AF2     # M1 - pin B05: TIM3 CH2 (AF2)
+timer  B04   AF2     # M2 - pin B04: TIM3 CH1 (AF2)
+timer  A08   AF1     # S1 - pin A08: TIM1 CH1 (AF1)
+timer  B08   AF3     # S2 - pin B08: TIM10 CH1 (AF3)
+timer  B09   AF3     # S3 - pin B09: TIM11 CH1 (AF3)
 
-Enable DMA for motors and ADC, and set up timers:
+# dma											
+dma pin B05 0        # M1 - 0: DMA1 Stream 5 Channel 5
+dma pin B04 0        # M2 - 0: DMA1 Stream 4 Channel 5
+dma pin A08 0        # S1 - 0: DMA2 Stream 6 Channel 0
 
-```
-timer B04 AF2
-# pin B04: TIM3 CH1 (AF2)
-timer B05 AF2
-# pin B05: TIM3 CH2 (AF2)
-timer B08 AF2
-# pin B08: TIM4 CH3 (AF2)
-timer B09 AF2
-# pin B09: TIM4 CH4 (AF2)
-timer A08 AF1
-# pin A08: TIM1 CH1 (AF1)
-
-dma ADC 1 0
-# ADC 1: DMA2 Stream 0 Channel 0
-dma pin B04 0
-# pin B04: DMA1 Stream 4 Channel 5
-dma pin B05 0
-```
-
-Finally, this board does not support Bitbang, so it must be disabled:
-
-```
-set dshot_bitbang = OFF
-```
-
-**Now you must save your config:**
-
-```
 save
 ```
 
-# Continue Configuring Rotorflight
+# Start Configuring
 
-At this point you may proceed with configuring Rotorflight as normal. You will want to pay attention to the following options in the *Configuration tab*:
-
-* Give the heli a *Craft name*. 
-* Enable the features *Governor* and *RPM Filter* and disable the others.
-* Set *PID loop frequency* to *4.00 kHz*. 
-* Set *First GYRO* to *CW 180*.
-* Set the Roll/Pitch/Yaw degrees based on how you have mounted the FC. The default orientation is with the USB on top and the battery wires at the rear. For the suggested orientation above, you must set Yaw = 90°.
+Configure your craft by roughly following the configuration steps detailed in the [K110 with Play F4](K110-with-Play-F4) walk-through, and adjust parameters if needed (e.g. the K130 has a 9T pinion and a 72T main gear).
