@@ -13,8 +13,8 @@ Wire up your flight controller according to this diagram.
 <img alt="GFH13AIO wiring" src="/rotorflight/rotorflight/blob/master/images/ghf13aio-wiring.png" width="800" />
 
 Notes:
-- The GHF13AIO supports SBUS on RX2. 
-- If you also want to use [Blackbox Logging](Blackbox-Logging), use TX1 for this.
+- Both the RX2 and SBUS pad connect to UART2 RX, but the SBUS connection also includes an inverter which is needed for processing the SBUS signal on an F4.
+- If you want to use [Blackbox Logging](Blackbox-Logging), you can use TX1 for this.
 - Servo 1 is the elevator (pitch) servo, servo 2 is left aileron servo and servo 3 is the right aileron servo.
 
 If you want to wire it differently, you can use the [Rotorflight Target Builder v1.1 GHF13AIO](https://docs.google.com/spreadsheets/d/1ihFCRvM7KZou5gd7L5mEyNjGDfrBD6gX-HfWJ4UkVzQ/edit?usp=sharing). Use *File* > *Make a Copy* to edit the spreadsheet.
