@@ -18,19 +18,17 @@
  - [Receiver Setup](Setup-Receiver)
  - [Gyro & Board Orientation](System-Configuration)
  - [Voltage & Current Sensors](Voltage-&-Current-Sensors)
- - [Frequency Sensor](Frequency-Sensor)
  - [ESC Setup](ESC-Setup)
  - [Motor Setup](Manual-Setup-Motors)
- - [Governor Setup](Governor)
- - [Filter Setup](Filtering)
- - [RPM Filters](RPM-Filter)
  - [Servos](Setup-Servos)
  - [Mixer](Mixer)
  - [Modes](Modes) 
+ - [RPM Filters](RPM-Filter)
+ - [Filter Setup](Filtering)
+ - [Governor Setup](Governor)
  - [Adjustments](RC-Adjustments) 
 
 # Tuning
-
  - [Initial Tuning](Initial-Tuning)
  - [PID Tuning](PID-Tuning)
  - [Tuning on the Field with Lua Scripts](Lua-scripts)
@@ -40,6 +38,13 @@
 # Walk-throughs
  - [K110 with Play F4](K110-with-Play-F4)
 
+# Various
+ - [F4 and Inverted Signals](F4-and-Inverted-Signals)
+ - [Wireless USB Dongle](Wireless-USB-Dongle)
+ - [Bidirectional DSHOT](Bidirectional-Dshot)
+ - [Blheli_S to Bluejay](Blheli_S-to-Bluejay)
+ - [Frequency Sensor](Frequency-Sensor)
+
 # CLI reference
  - [Commands](CLI-Commands)
  - [Settings](CLI-Settings)
@@ -47,13 +52,6 @@
  - [CLI Servo Setup](CLI-Servo-Setup)
  - [CLI Mixer Setup](CLI-Mixer-Setup)
  - [CLI RPM Filters](CLI-RPM-Filter)
-
-# Various
-
- - [F4 and Inverted Signals](F4-and-Inverted-Signals)
- - [Wireless USB Dongle](Wireless-USB-Dongle)
- - [Bidirectional DSHOT](Bidirectional-Dshot)
- - [Blheli_S to Bluejay](Blheli_S-to-Bluejay)
 
 # Development
  - [Compiling the Firmware](Compiling-the-Firmware)
