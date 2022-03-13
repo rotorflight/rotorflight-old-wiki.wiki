@@ -1,4 +1,3 @@
-(PDK) Work in progress. Updating to match new Configurator page
 # Configure the Mixer
 
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Mixer.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Mixer.png)
@@ -11,18 +10,17 @@ Assign as per the swashplate type for your helicopter.
 
 ![Mixer Options](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Mixer_options.png) 
 
-`Angle:` This is the angle between the elevator and each of the aileron servos. The options currently in the configurator are 120<sup>o</sup> , 135<sup>o</sup> and 140<sup>o</sup>. This is dependent on the helicopters design.
+* **Angle** - This is the angle between the elevator and each of the aileron servos. The options currently in the configurator are 120<sup>o</sup> , 135<sup>o</sup> and 140<sup>o</sup>. This is dependent on the helicopters design.
 
-`Elevator:` Some helicopters the elevator servo (inline with tail and nose) is at the front of the heli, while others are at the rear. Choose the one applicable to your helicopter. 
+* **Elevator** - Some helicopters the elevator servo (inline with tail and nose) is at the front of the heli, while others are at the rear. Choose the one applicable to your helicopter. 
 
-`90deg Fixed Pitch:` For fixed pitch helicopters with Pitch and Roll servos at 90<sup>o</sup>
+* **90deg Fixed Pitch** - For fixed pitch helicopters with Pitch and Roll servos at 90<sup>o</sup>
 
-`45deg Fixed Pitch:` For fixed pitch helicopters with Pitch and Roll servos at 45<sup>o</sup>
+* **45deg Fixed Pitch** - For fixed pitch helicopters with Pitch and Roll servos at 45<sup>o</sup>
 
-`Passthrough:` Passthrough can be used for a flybar helicopter when using the FC as a tail gyro only
+* **Passthrough** - Passthrough can be used where no mixing is required. The individual stabilised controls (SR, SP, SC, SY) are just passed through to the servos (S1, S2, S3, S4). This option could be used for SITL simulations or where mechanical or or other external electronic mixing is used. 
 
-`Custom mixing:` This option can only be configured through the CLI. 
-Swashplate type is the swashplate geometry. Several options are available and there is more details of this at [Mixer Rules for Different Swashplate Types](Mixers-for-different-swashplate-types)
+* **Custom mixing** - This option will be visible after if a custom mix has been configured directly via the CLI. This option is extremely flexible and can be used for a wide range of different configurations. More details for this feature are available at [Mixer Rules for Different Swashplate Types](Mixers-for-different-swashplate-types)
 
 **`Swashring`**
 The swashring limits the maximum angle the swashplate can reach in order to prevent binding. Pitch and Roll axis should be configured individually (via the Mixer input and scaling) to the desired pitch angles (without binding). If however, both the maximum Pitch and Roll are commanded ***at the same time***, the Swashplate will have to deflect to a larger angle than either axis individually. This may result in the swashplate binding on the main shaft. 
