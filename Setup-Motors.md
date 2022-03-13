@@ -37,7 +37,7 @@ Motor Override functionality is provided to test the operation of each motor dir
 
 On the Motors Tab an additional area will now be displayed. Using the Switch **enable** the override for the Motor you wish to test. Either move the slider or enter a value in the **Throttle**
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Motor_6.png" width=500></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Motor_6.png) 
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Motor_6.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Motor_6.png) 
 
 ### Motor and ESC Status
 **`Throttle`** - This is the command being sent from the flight controller to the ESC.
@@ -46,4 +46,4 @@ On the Motors Tab an additional area will now be displayed. Using the Switch **e
 
 **`Errors`** - This shows the status of the RPM telemetry signal. This should be 0%  
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Motor_7.png" width=500></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Motor_7.png) 
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Motor_7.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Motor_7.png) 
