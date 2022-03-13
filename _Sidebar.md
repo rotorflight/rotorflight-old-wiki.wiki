@@ -46,6 +46,7 @@
  - [Features](Features)
  - [CLI Servo Setup](CLI-Servo-Setup)
  - [CLI Mixer Setup](CLI-Mixer-Setup)
+ - [CLI RPM Filters](CLI-RPM-Filter)
 
 # Various
 
