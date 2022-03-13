@@ -46,4 +46,4 @@ On the Motors Tab an additional area will now be displayed. Using the Switch **e
 
 **`Errors`** - This shows the status of the RPM telemetry signal. This should be 0%  
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Motor_7.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Motor_7.png) 
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Motor_7.png" width=700></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Motor_7.png) 
