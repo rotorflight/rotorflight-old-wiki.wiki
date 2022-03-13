@@ -12,7 +12,7 @@ One of these must be first configured and available.
 * KISS [ESC telemetry](ESC-Setup)
 
 ### Motor configuration
-The motor gear ratios and pole counts need to be configured as per [Motor Setup](Manual-Setup-Motors). This enables the flight controller to know the actual rotor RPM from the motor electrical RPM (eRPM) which is obtained by the motor telemetry.
+The motor gear ratios and pole counts need to be configured as per [Motor Setup](Setup-Motors). This enables the flight controller to know the actual rotor RPM from the motor electrical RPM (eRPM) which is obtained by the motor telemetry.
 
 ### Configuration tab
 The RPM-filter can be turned ON with the feature flag: `feature RPM_FILTER` from the **Configuration** Tab.
@@ -20,10 +20,16 @@ The RPM-filter can be turned ON with the feature flag: `feature RPM_FILTER` from
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/RPM_filter_1.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/RPM_filter_1.png)
 
 ### Gyro tab
+From the **Gyro Tab** enable the GYRO notch filter settings from the switch.
 
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/RPM_filter_2.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/RPM_filter_2.png)
 
-From the **Gyro Tab** enable the GYRO notch filter settings from the switch.
+### Notch Filter Configuration
+**`Notch Type`**
+* Single -
+* Double - 
+
+**`Notch Q`**
 
 ### Main rotor Notch Filters
 
@@ -40,16 +46,7 @@ From the **Gyro Tab** enable the GYRO notch filter settings from the switch.
 This notch removes frequencies associated with the Main motor
 
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/RPM_filter_5.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/RPM_filter_5.png)
-
  
-The CLI settings are the following. Each settings contains 16 values, one for each filter bank, respectively.
-
-    set gyro_rpm_filter_bank_motor_index = 1,1,...
-    set gyro_rpm_filter_bank_gear_ratio = 1000,500,...
-    set gyro_rpm_filter_bank_filter_q = 250,250,...
-    set gyro_rpm_filter_bank_min_hz = 20,20,...
-    set gyro_rpm_filter_bank_max_hz = 1000,1000,...
-
 `filter_q` selects the Q-value for the notch filter (x100). Typically 150..300.
 
 ## Typical configurations
@@ -60,12 +57,6 @@ A well build heli would usually have very minor vibrations. It should be enough 
 
 Using the Trex-450 example above, the config would look like this:
 
-    set gyro_rpm_filter_bank_motor_index = 1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0
-    set gyro_rpm_filter_bank_gear_ratio = 10083,5042,3361,2521,4240,2120,1000,0,0,0,0,0,0,0,0,0
-    set gyro_rpm_filter_bank_notch_q = 200,200,200,200,200,200,200,0,0,0,0,0,0,0,0,0
-    set gyro_rpm_filter_bank_min_hz = 33,67,100,133,141,283,336,0,0,0,0,0,0,0,0,0
-
-There are 7 filter banks in use. Four for main rotor, two for tail rotor, and one for motor.
 
 ### Medium vibrations
 
@@ -76,12 +67,14 @@ will increase the filter delay!
 
 A config could look like this:
 
-    set gyro_rpm_filter_bank_motor_index = 1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0
-    set gyro_rpm_filter_bank_gear_ratio  = 11424,11655,5712,5828,3846,2885,2721,1361,1000,0,0,0,0,0,0
-    set gyro_rpm_filter_bank_notch_q     = 200,200,200,200,150,150,150,150,150,0,0,0,0,0,0,0
-
-
 ### Strong vibrations
 
 The best thing to do is to fix your heli first.
 
+## Tuning the RPM Filtering
+
+### Logging
+
+### Identify frequencies
+
+ 
