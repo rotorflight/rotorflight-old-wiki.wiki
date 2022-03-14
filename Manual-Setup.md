@@ -33,17 +33,16 @@
     * [Receiver & Failsafe](Setup-Receiver)
     * RC Smoothing
     * AUX channels / Modes
+    * [Servos](Setup-Servos)
+    * [Mixer Rules](Mixer)
     * Gyro Filtering
-    * [ESC or ESC's](Setup-ESC)
-    * [Motors](Manual-Setup-Motors)
+    * [ESC or ESC's](ESC-Setup)
+    * [Motors](Setup-Motors)
     * [Governor](Governor)
-    * [RPM Filters](RPM-Filters)
-    * [Servos](Manual-Setup-Servos)
-    * [Mixer Inputs](Manual-Setup-Mixer-Inputs)
-    * [Mixer Rules](Manual-Setup-Mixer-Rules)
-    * [Blackbox Logging](Blackbox-Logging)
+    * [RPM Filters](RPM-Filter)
     * PID Profiles
     * Rate Profiles
+    * [Blackbox Logging](Blackbox-Logging)
 
 7. Optional: Create a configuration file
     * Collect all config changes into an annotated configuration file
