@@ -1,0 +1,1 @@
+JHEMCU RuiBet F4 AI0 is an 1-2S F4 AIO with an integrated 12A 4-in-1 brushless ESC, with 2 serial ports (UART 1, UART 2), a I2C port and an SBUS interface (inverted RX2).
