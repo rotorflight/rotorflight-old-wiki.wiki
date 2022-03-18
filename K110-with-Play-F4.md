@@ -50,7 +50,7 @@ The accelerometer is used for all self-leveling modes, like rescue, angle and ho
 
 Go to the *Receiver* tab and select *Serial RX input* as *Receiver Mode*. Select *SBUS* as *Serial Receiver Provider*. I'm using *FrSky/AETRC123* as *Channel Map*. Click *Save*. Under *Receiver Channels*, check that your channels are working as expected. See also the [Setup Receiver page](Setup-Receiver).
 
-# Configure the Motors - Part I
+# Configure the Motors
 
 The main motor -motor 1 in Rotorflight- is connected to M2. The tail motor -motor 2 in Rotorflight- is connected to M3. We have to assign the pins of M2 and M3 to motor 1 and 2:
 
