@@ -1,4 +1,4 @@
-The JHEMCU RuiBet F4 AI0 is an F411 based 1-2S AIO with an integrated 12A 4-in-1 BLHeli_S ESC, with 2 serial ports (UART 1, UART 2), a I2C port (SDA and SCL) and an SBUS interface (inverted RX2).
+The JHEMCU RuiBet F4 AI0 is an F411 based 1-2S AIO with an integrated 12A 4-in-1 BLHeli_S ESC, 2 serial ports (UART 1 and UART 2), an I2C port (SDA/SCL) and an SBUS interface (inverted RX2).
 
 # Configure Resources
 
