@@ -1,8 +1,23 @@
 The JHEMCU RuiBet F4 AI0 is an F411 based 1-2S AIO with an integrated 12A 4-in-1 BLHeli_S ESC, 2 serial ports (UART 1 and UART 2), an I2C port (SDA/SCL) and an SBUS interface (inverted RX2).
 
-# Configure Resources
+<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/ruibet-f4-aio/ruibet-f4-aio-wiring.png" width=800>
 
-After flashing RF with the JHEF411 board, apply custom defaults. Then paste this output of the Rotorflight Target Builder in the CLI:
+# Suggested Wiring
+
+You can use this setup for most small double brushless helicopters:
+- M2: motor 1 (main motor)
+- M1: motor 2 (tail motor)
+- LEDSTRIP: servo 1 (elevator)
+- SDA: servo 2 (left aileron)
+- SCL: servo 3 (right aileron)
+
+Notes:
+- Both the RX2 and SBUS pad connect to UART2 RX, but the SBUS connection also includes an inverter which is needed for processing the SBUS signal on an F4.
+- If you want to use [Blackbox Logging](Blackbox-Logging), you can use TX1 for this.
+
+## Resource Configuration
+
+After flashing RF with the JHEF411 board, apply custom defaults. Then paste this in the CLI in order to map the resources as suggested:
 ```
 # remove resources
 resource MOTOR 1     NONE
@@ -38,8 +53,14 @@ dma pin A15 0        # S1 - 0: DMA1 Stream 5 Channel 3
 dma pin B08 0        # S3 - 0: DMA1 Stream 7 Channel 2
 ```
 
+# Alternative Wiring
+
+If you want to wire your craft differently, you can use the [Rotorflight Target Builder](Custom-defaults-remapping-spreadsheet). Use *File* > *Make a Copy* to edit the spreadsheet. Set the resources like this to match the suggested wiring:
+
+<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/ruibet-f4-aio/ruibet-f4-aio-target-builder.png" width=509>
+
+Now configure your resources as desired and paste the output of the Rotorflight Target Builder in the CLI.
+
 # Start Configuring
 
 Configure your craft by roughly following the configuration steps detailed in the [K110 with Play F4](K110-with-Play-F4) walk-through, and adjust parameters if needed.
-
-TODO: board orientation?
