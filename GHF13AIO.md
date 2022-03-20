@@ -1,14 +1,10 @@
-The JHEMCU GHF13AIO is an F411-based FC with a built-in BLHeli_S 13A 4-in-1 ESC. It is available on [Banggood](https://www.banggood.com/16x16mm-JHEMCU-GHF13-AIO-F4-OSD-Flight-Controller-Built-in-13A-Blheli_S-2-4S-4-In-1-Brushless-ESC-for-RC-Drone-FPV-Racing-p-1782009.html) and is an excellent choice for 2-4S on platforms such as the XK K120/K130 with a brushless tail, an Eachine E160 or the Blade 150S. 
+The JHEMCU GHF13AIO is an F411-based FC with a built-in BLHeli_S 13A 4-in-1 ESC. It is an excellent choice for 2-4S on platforms such as the XK K120/K130 with a brushless tail, an Eachine E160 or the Blade 150S. 
 
-As a 4-in-1 AIO, this board is most suited to helicopters with a motorized tail. Due to a limited number of available pins, it is not recommended for servo-controlled tails. A more suitable combination would be a non-AIO flight controller with an external ESC.
+As a 4-in-1 AIO, this board is most suited to helicopters with a motorized tail. It is not recommended for servo-controlled tails: a non-AIO flight controller with one external ESC would be a better choice.
 
-# Hardware Setup
+# Suggested Wiring
 
-First, create your [Servo Wiring](Servo-Wiring).
-
-## Wiring
-
-Wire up your flight controller according to this diagram. 
+First, create your [servo wiring](Servo-Wiring). Then wire up your flight controller according to this diagram. 
 
 <img alt="GFH13AIO wiring" src="/rotorflight/rotorflight/blob/master/images/ghf13aio-wiring.png" width="800" />
 
@@ -17,11 +13,10 @@ Notes:
 - If you want to use [Blackbox Logging](Blackbox-Logging), you can use TX1 for this.
 - Servo 1 is the elevator (pitch) servo, servo 2 is left aileron servo and servo 3 is the right aileron servo.
 
-If you want to wire it differently, you can use the [Rotorflight Target Builder v1.1 GHF13AIO](https://docs.google.com/spreadsheets/d/1ihFCRvM7KZou5gd7L5mEyNjGDfrBD6gX-HfWJ4UkVzQ/edit?usp=sharing). Use *File* > *Make a Copy* to edit the spreadsheet.
+## Configure Resources
 
-# Configure Resources
+After flashing RF with the MATEKF411 board (the GHF13AIO claims to be a MATEKF411), apply custom defaults. Then paste this in the CLI in order to map the resources as suggested:
 
-After flashing RF with the MATEKF411 board (the GHF13AIO claims to be a MATEKF411), apply custom defaults. Then paste this output of the Rotorflight Target Builder in the CLI:
 ```
 # remove resources
 resource MOTOR 1     NONE
@@ -53,6 +48,14 @@ dma pin A08 0        # S1 - 0: DMA2 Stream 6 Channel 0
 
 save
 ```
+
+# Alternative Wiring
+
+If you want to wire your craft differently, you can use the [Rotorflight Target Builder](Custom-defaults-remapping-spreadsheet). Use *File* > *Make a Copy* to edit the spreadsheet. Set the resources like this to match the suggested wiring:
+
+<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/GHF13AIO/ghf13aio-target-builder.png" width=440>
+
+Now configure your resources as desired and paste the output of the Rotorflight Target Builder in the CLI.
 
 # Start Configuring
 
