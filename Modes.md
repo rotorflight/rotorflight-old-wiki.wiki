@@ -47,7 +47,7 @@ There are 3 types of self leveling stabilisation modes available in Rototflight.
 
 `Horizon Mode leveling gain` - Gain to define how aggressively the helicopter levels while in Horizon mode.
 
-* **Angle** - Angle mode provides similar functionality to Horizon mode with the addition of limiting the helicopter attitude to the angle specified by `angle_level_limit`.  
+* **Angle** - Angle mode provides similar functionality to Horizon mode with the addition of limiting the helicopter attitude to the angle specified.  
 
 `Angle Mode leveling gain` - Gain to define how aggressively the helicopter levels while at the Angle limit.
 
