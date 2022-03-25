@@ -1,6 +1,6 @@
 (PDK) Work in progress. Updating to match new Configurator page
 
-The RPM-filter is a feature in the gyro filtering framework that uses the motor RPM information to identify and filter out vibrations that are coming from the rotating parts in a helicopter, i.e. motor, main rotor, tail rotor. Notch filters are automatically configured for each estimated vibration frequency and the it's harmonics. This allows less overall low-pass filtering on the gyro signal, as the notch filters are surgically removing the peaks only on the actual vibration frequencies.
+The RPM-filter is a feature in the gyro filtering framework that uses the motor RPM information to identify and filter out vibrations that are coming from the rotating parts in a helicopter, i.e. motor, main rotor, tail rotor. Notch filters are automatically configured for each estimated vibration frequency and it's harmonics. This allows less overall low-pass filtering on the gyro signal, as the notch filters are surgically removing the peaks only on the actual vibration frequencies.
 
 The Rotorflight RPM-filter is _based on_ the BetaFlight RPM-filter, but is _more versatile and configurable_.
 
@@ -25,29 +25,26 @@ From the **Gyro Tab** enable the GYRO notch filter settings from the switch.
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/RPM_filter_2.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/RPM_filter_2.png)
 
 ### Notch Filter Configuration
+In general terms the heavier or more filters that are used the greater the gyro delay that is introduced (difference between the actual helicopter movement and the signal seen by the flight controller). We want to be sparing with our filters and only use what is required to remove unwanted noise.   
 **`Notch Type`**
-* Single -
-* Double - 
+* Single - A Single filter bank is used. 
+* Double - Two filters are used together to provide heavier filtering if required. This option is provided for the Main and Tail Rotor RPM and the first Harmonic as these will be by far the strongest.   
 
-**`Notch Q`**
+**`Notch Q`** - The quality factor (Q factor) is a measure of how selective or narrow the filter notch is. The higher the Q means a narrow notch. Lower Q values provide wider filtering however this is at the expense of an increase in delay. Typically set to the range 1.5 to 3.0.    
 
-### Main rotor Notch Filters
+### Main and Tail motor Notch Filters
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/RPM_filter_3.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/RPM_filter_3.png)
+**`Fundamental Frequency`** - Enable the filter, Choose Notch Type **Single** or **Double** and set a Notch filter Q.
 
+**`2nd Harmonic`** - Enable the filter, Choose Notch Type **Single** or **Double** and set a Notch filter Q.
 
+**`3nd Harmonic`** - Enable the filter and set a Notch filter Q.
 
-### Tail Motor Notch Filters
-
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/RPM_filter_4.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/RPM_filter_4.png)
+**`4nd Harmonic`** - Enable the filter and set a Notch filter Q.
 
 ### Main Motor Notch filters
- 
-This notch removes frequencies associated with the Main motor
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/RPM_filter_5.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/RPM_filter_5.png)
- 
-`filter_q` selects the Q-value for the notch filter (x100). Typically 150..300.
+Enabling the main motor notch filter removes frequencies related to the electrical and mechanical rotation of the Main Motor. Enable the filter and set a  Notch filter Q. 
 
 ## Typical configurations
 
@@ -57,15 +54,17 @@ A well build heli would usually have very minor vibrations. It should be enough 
 
 Using the Trex-450 example above, the config would look like this:
 
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/RPM_filter_4.png" width=500></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/RPM_filter_4.png)
+
 
 ### Medium vibrations
 
 An older heli with worn out bearings (or bad build!) may have more vibrations. The frequency band could also be wider.
-It would help to have a dual notch on the main rotor fundamental and second harmonic (at least). It also helps to set
-the dual notches somewhat apart, e.g. +-1%. If this is still not enough, lowering the Q-value is an options, but it
-will increase the filter delay!
+It would help to have a dual notch on the main rotor fundamental and second harmonic (at least). If this is still not enough, lowering the Q-value is an options, but it will increase the filter delay!
 
 A config could look like this:
+
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/RPM_filter_5.png" width=500></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/RPM_filter_5.png)
 
 ### Strong vibrations
 
