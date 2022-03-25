@@ -1,5 +1,3 @@
-(PDK) Work in progress. Updating to match new Configurator page
-
 The RPM-filter is a feature in the gyro filtering framework that uses the motor RPM information to identify and filter out vibrations that are coming from the rotating parts in a helicopter, i.e. motor, main rotor, tail rotor. Notch filters are automatically configured for each estimated vibration frequency and it's harmonics. This allows less overall low-pass filtering on the gyro signal, as the notch filters are surgically removing the peaks only on the actual vibration frequencies.
 
 The Rotorflight RPM-filter is _based on_ the BetaFlight RPM-filter, but is _more versatile and configurable_.
@@ -71,6 +69,7 @@ A config could look like this:
 The best thing to do is to fix your heli first.
 
 ## Tuning the RPM Filtering
+(PDK) Work in progress. 
 
 ### Logging
 
