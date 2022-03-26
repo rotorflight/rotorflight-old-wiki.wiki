@@ -1,4 +1,4 @@
-This walk-through shows you how you can configure your K110 with a brushless tail and a Play F4 FC. There's also a [TL;DR version](K110-with-Play-F4#quick-setup), but that doesn't contain any context or background information.
+This walk-through shows you how you can configure your K110 with a brushless tail and a Play F4 FC. <!-- There's also a [TL;DR version](K110-with-Play-F4#quick-setup), but that doesn't contain any context or background information. -->
 
 The Play F4 is an F4 based FC with a built in BLHeli_S 5A 4-in-1 ESC. 5A is not much, but it will fly OK with not too much power. On tail I'm using an Emax 0802 19000KV motor that brings loads of tail authority.
 
@@ -227,6 +227,8 @@ Here's a [video of my K110 running Rotorflight](https://youtu.be/W_5-7WbfMDM).
 
 Here's the [final diff](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/diff-cleaned-up.txt) of this exercise. It has been cleaned up a bit so it might differ from your diff.
 
+<!--
+
 # Quick Setup
 
 If you're in a hurry, follow these steps to quickly configure your K110. The [Play F4](Play-F4) page shows the exact wiring.
@@ -261,3 +263,5 @@ save
 - Connect TX1 to the RX of an OpenLager board for [Blackbox logging](Blackbox-Logging). 
 - Configure PIDs in the *Profiles* tab. For [tuning PIDs](Initial-Tuning), go to the *Blackbox* tab and set *Blackbox debug mode* to *GYRO_SCALED*. 
 - Make a test hop, tune, tweak, repeat.
+
+-->
