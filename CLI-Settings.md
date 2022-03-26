@@ -16,7 +16,7 @@ Set to `MOTORIZED` you your tail has a separate motor.
 
 #### `tail_motor_idle = <value>`
 
-Minimum throttle for the tail motor, for preventing it to stop in flight.
+Minimum throttle value for the tail motor to prevent it from stopping in flight (e.g. on full left rudder) in per mille. A value of 25 equals 2.5% throttle.
 
 #### `motor_poles = <value>,...`
 
