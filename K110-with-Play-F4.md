@@ -33,10 +33,9 @@ In the Configurator, go to the *CLI* tab, click *Load from File* and select your
 
 Go to the *Configuration* tab. 
 * Give the heli a *Craft name*. 
-* Enable the features *Governor* and *RPM Filter* and disable the others.
 * Set *PID loop frequency* to *4.00 kHz*. 
+* Enable the features *Governor* and *RPM Filter* and disable the others.
 * Set *Roll Degrees* to 180.
-* Set *Pitch Degrees* to 0. 
 * Set *Yaw Degrees* to 135. 
 * Set *First GYRO* to *CW 180*.
 
@@ -46,19 +45,23 @@ Click on *Save and Reboot*. The helicopter in the *Status* tab should now move a
 
 The accelerometer is used for all self-leveling modes, like rescue, angle and horizon mode. To calibrate it, go to the *System* tab and press *Calibrate Accelerometer*. The accelerometer might need re-calibration sometimes, for example after a crash.
 
-# Configure an SBUS Receiver
+# Configure Your Receiver
 
-Go to the *Receiver* tab and select *Serial RX input* as *Receiver Mode*. Select *SBUS* as *Serial Receiver Provider*. I'm using *FrSky/AETRC123* as *Channel Map*. Click *Save*. Under *Receiver Channels*, check that your channels are working as expected. See also the [Setup Receiver page](Setup-Receiver).
+This example uses an SBUS receiver, but you can use other receivers as well. Go to the *Serial Ports* tab, set UART2 as Serial Rx and cick *Save and Reboot*.
+
+![k110-motor-setup](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/serial-ports.png)
+
+Now go to the *Receiver* tab and select *Serial RX input* as *Receiver Mode*. Select *SBUS* as *Serial Receiver Protocol*. I'm using *FrSky/AETRC123* as *Channel Map*. Click *Save and Reboot*. Under *Receiver Channels*, check that your channels are working as expected. See also the [Setup Receiver page](Setup-Receiver).
 
 # Configure the Motors
 
 The main motor -motor 1 in Rotorflight- is connected to M2. The tail motor -motor 2 in Rotorflight- is connected to M3. We have to assign the pins of M2 and M3 to motor 1 and 2:
 
 ```
-resource MOTOR 1 A07 # M2
-resource MOTOR 2 B08 # M3
 resource MOTOR 3 NONE
 resource MOTOR 4 NONE
+resource MOTOR 2 B08 # M3
+resource MOTOR 1 A07 # M2
 ```  
 
 Type `save`.
@@ -67,7 +70,7 @@ Now go to the *Motors* tab. Select *DSHOT300* as the *ESC/Motor protocol* and en
 
 The *Main Rotor Gear Ratio* can be calculated by dividing the motor pinion tooth count with the main motor gear tooth count and is needed for calculating the main *rotor RPM*. The stock K110 has an 8T motor pinion and a 64T main gear, so specify 8 / 64. Since the tail rotor is directly driven by the tail motor, specify 1 / 1 for the *Tail Rotor Gear Ratio*.
 
-To calculate the *motor RPM*, the FC has to know how many poles (magnets) each motor has. This is always an even number. The stock K110 main motor has 6 poles, and the Emax tail motor 12.
+To calculate the *motor RPM*, the FC has to know how many poles (magnets) each motor has. This is always an even number. The stock K110 main motor has 6 poles, and the Emax 0802 tail motor 12.
 
 ![k110-motor-setup](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/motor-settings.png)
 
