@@ -13,7 +13,7 @@ One of these must be configured and available.
 The motor gear ratios and pole counts need to be configured as per [Motor Setup](Setup-Motors). This enables the flight controller to know the actual rotor RPM from the motor electrical RPM (eRPM) which is obtained by the motor telemetry.
 
 ### Configuration tab
-The RPM-filter can be turned ON with the feature flag: `feature RPM_FILTER` from the **Configuration** Tab.
+The RPM-filter can be turned ON with the feature flag *RPM_FILTER* from the **Configuration** Tab.
 
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/RPM_filter_1.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/RPM_filter_1.png)
 
@@ -24,25 +24,26 @@ From the **Gyro Tab** enable the GYRO notch filter settings from the switch.
 
 ### Notch Filter Configuration
 In general terms the heavier or more filters that are used the greater the gyro delay that is introduced (difference between the actual helicopter movement and the signal seen by the flight controller). We want to be sparing with our filters and only use what is required to remove unwanted noise.   
-**`Notch Type`**
+#### Notch Type
 * Single - A Single filter bank is used. 
 * Double - Two filters are used together to provide heavier filtering if required. This option is provided for the Main and Tail Rotor RPM and the first Harmonic as these will be by far the strongest.   
 
-**`Notch Q`** - The quality factor (Q factor) is a measure of how selective or narrow the filter notch is. The higher the Q means a narrow notch. Lower Q values provide wider filtering however this is at the expense of an increase in delay. Typically set to the range 1.5 to 3.0.    
+#### Notch Q
+The quality factor (Q factor) is a measure of how selective or narrow the filter notch is. The higher the Q means a narrow notch. Lower Q values provide wider filtering however this is at the expense of an increase in delay. Typically set to the range 1.5 to 3.0.    
 
-### Main and Tail motor Notch Filters
+### Main and Tail Rotor Notch Filters
 
-**`Fundamental Frequency`** - Enable the filter, Choose Notch Type **Single** or **Double** and set a Notch filter Q.
+*Fundamental Frequency* - Enable the filter, choose Notch Type **Single** or **Double** and set a Notch filter Q.
 
-**`2nd Harmonic`** - Enable the filter, Choose Notch Type **Single** or **Double** and set a Notch filter Q.
+*2nd Harmonic* - Enable the filter, choose Notch Type **Single** or **Double** and set a Notch filter Q.
 
-**`3nd Harmonic`** - Enable the filter and set a Notch filter Q.
+*3nd Harmonic* - Enable the filter and set a Notch filter Q.
 
-**`4nd Harmonic`** - Enable the filter and set a Notch filter Q.
+*4nd Harmonic* - Enable the filter and set a Notch filter Q.
 
 ### Main Motor Notch filters
 
-Enabling the main motor notch filter removes frequencies related to the electrical and mechanical rotation of the Main Motor. Enable the filter and set a  Notch filter Q. 
+Enabling the Main Motor Notch Filter removes frequencies related to the electrical and mechanical rotation of the main motor. Enable the filter and set a  Notch filter Q. 
 
 ## Typical configurations
 
