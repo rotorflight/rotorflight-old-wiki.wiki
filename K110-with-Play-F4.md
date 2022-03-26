@@ -1,4 +1,4 @@
-This walk-through shows you how you can configure your K110 with a brushless tail and a Play F4 FC. <!-- There's also a [TL;DR version](K110-with-Play-F4#quick-setup), but that doesn't contain any context or background information. -->
+This walk-through shows you how you can configure your K110 with a brushless tail and a Play F4 FC. 
 
 The Play F4 is an F4 based FC with a built in BLHeli_S 5A 4-in-1 ESC. 5A is not much, but it will fly OK with not too much power. On tail I'm using an Emax 0802 19000KV motor that brings loads of tail authority.
 
@@ -10,24 +10,15 @@ First, make a dump of the original settings of your Play F4. Go to the *CLI* tab
 
 # Flash Rotorflight Firmware
 
-Now [flash the Rotorflight firmware](Installing-Rotorflight-Firmware).
+Now [flash the Rotorflight firmware](Installing-Rotorflight-Firmware). Select *NOX* as your board and select the latest firmware version. Apply *Custom Defaults* after flashing. 
 
-Open the dump of the original settings. Mine looked something like:
+The Play F4 claims to be a NOX, but it's not the JHEMCU F4 Noxe. They are similar, but there are differences. To solve this, go to the *CLI* tab and paste this in it:
 
 ```
-# version
-# Betaflight / STM32F411 (S411) 4.2.0 Jun 14 2020 / 03:04:43 (8f2d21460) MSP API: 1.43
-###ERROR: dump: NO CONFIG FOUND###
-# start the command batch
-batch start
-
-board_name NOX
-manufacturer_id AIRB
+set current_meter = ADC
+set battery_meter = ADC
+save
 ```
-
-The Play F4 claims to be a NOX, but it's not the JHEMCU F4 Noxe. They are similar, but there are differences. So instead of using the [unified target configuration](https://github.com/betaflight/unified-targets/tree/master/configs/default/AIRB-NOX.config) for initial settings, use the dump file you just made.
-
-In the Configurator, go to the *CLI* tab, click *Load from File* and select your dump file. Click on *Execute*. Some errors will be given since Rotorflight isn't Betaflight. Ignore and type `save`.
 
 # Features, Board and Sensor Alignment
 
@@ -229,43 +220,4 @@ Here's a [video of my K110 running Rotorflight](https://youtu.be/W_5-7WbfMDM).
 
 # The Final Diff
 
-Here's the [final diff](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/diff-cleaned-up.txt) of this exercise. It has been cleaned up a bit so it might differ from your diff.
-
-<!--
-
-# Quick Setup
-
-If you're in a hurry, follow these steps to quickly configure your K110. The [Play F4](Play-F4) page shows the exact wiring.
-
-- [Flash the Rotorflight firmware](Installing-Rotorflight-Firmware).
-- Copy the [hardware configuration settings](Play-F4#play-f4-hardware-configuration-settings) and paste them in the CLI. Type `save`.
-- Go to the *System* tab and press *Calibrate Accelerometer*. 
-- [Configure your receiver](Setup-Receiver) in the *Receiver* tab.  
-- [Flash Bluejay](Bidirectional-Dshot#1-bluejay).
-- Go to the *Motors* tab, set *Governor Mode* to *MODE2*, set a maximum headspeed of 4500 and a *Main rotor gear ratio (x1000)* of 8000. Click *Save and Reboot*.
-- Go to the *Servos* tab and reverse servo 3. Click *Save*.
-- Connect a lipo to the FC. Enable *Servo Override* for servo 1, 2 and 3.
-- Center (level) the servo arms by adjusting *Trim*. Start with a small value, like `50` and press *Enter*. Reverse sign if the servo moves in the wrong direction. Click *Save*.
-- Now specify an angle of `30` for servo #1 under *Servo Override* and press enter. Servo 1 should now move to 30deg. If it's less, increase the *Rate* for that servo. If it's more, decrease it. Repeat for the other two servos.
-- You can limit or extend the servo movement range by adjusting *Min* or *Max*. Do this only if there's a mechanical issue, like servo binding. Use the mixer to limit roll/pitch/collective.
-- Set 0deg collective. Set all angles to 0deg, attach rotor blades, fold them both backwards and adjust linkages till swash is level and collective is 0deg.
-- [Calibrate the mixer](Manual-Setup-Mixer-Calibration). 
-- Go to the *Modes* tab and add *Arm* and *Rescue* mode. 
-- Go to the *CLI* tab and paste this: 
-```
-set gov_tta_gain = 50
-set gov_tta_limit = 25
-set rescue_collective = 500
-set gyro_rpm_filter_bank_motor_index = 1,   1,   1,   1,   1,   1,   1,   1,   1,   1,   2,   2,   2,   0,0,0
-set gyro_rpm_filter_bank_gear_ratio =  8040,7960,4020,3980,2667,2000,1600,1333,1000,500, 1000,500, 333, 0,0,0
-set gyro_rpm_filter_bank_notch_q =     200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 0,0,0
-set gyro_rpm_filter_bank_min_hz =      50,  50,  100, 100, 150, 200, 250, 300, 400, 800, 20,  20,  20,  0,0,0
-set gyro_rpm_filter_bank_max_hz =      75,  75,  150, 150, 225, 300, 375, 450, 600, 1200,500, 1000,1500,0,0,0
-save
-```
-- Configure rates in the *Rates* tab. 
-- Connect TX1 to the RX of an OpenLager board for [Blackbox logging](Blackbox-Logging). 
-- Configure PIDs in the *Profiles* tab. For [tuning PIDs](Initial-Tuning), go to the *Blackbox* tab and set *Blackbox debug mode* to *GYRO_SCALED*. 
-- Make a test hop, tune, tweak, repeat.
-
--->
+Here's the [final diff](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/diff-cleaned-up.txt) of this exercise. You can compare it to your of diff by going to the *CLI* tab and typing `diff`.
