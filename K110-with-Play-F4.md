@@ -10,7 +10,13 @@ First, make a dump of the original settings of your Play F4. Go to the *CLI* tab
 
 # Flash Rotorflight Firmware
 
-Now [flash the Rotorflight firmware](Installing-Rotorflight-Firmware). Select *NOX* as your board and select the latest firmware version. Apply *Custom Defaults* after flashing. 
+Now [flash the Rotorflight firmware](Installing-Rotorflight-Firmware):
+- Select *NOX* as your board.
+- Select the latest firmware version. 
+- Enable *Full Chip Erase*.
+- Click on *Load Firmware [Online]*.
+- Click on *Flash Firmware*
+- After flashing, connect and select *Apply Custom Defaults*. 
 
 The Play F4 claims to be a NOX, but it's not the JHEMCU F4 Noxe. They are similar, but there are differences. To solve this, go to the *CLI* tab and paste this in it:
 
@@ -70,11 +76,13 @@ Set *Governor Mode* to *MODE2* and click *Save and Reboot*.
 # Flash Bluejay
 Now it's a good time to [flash Bluejay](Blheli_S-to-Bluejay). 
 
-Main motor settings
+#### Main motor settings
+Here are my main motor settings. Yours might be different.  For example, the motor direction might be *Normal* on yours - depending on the wiring of the motor. Please set *Maximum Braking Strength* always to 0 to prevent the helicopter from spinning wildy when you use throttle hold.
 
 ![k110-bluejay-main](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/bluejay-main.png)
 
-Tail motor settings
+#### Tail motor settings
+The tail motor performs better with braking on, because then it can decelerate faster. And that will improve tail authority.
 
 ![k110-bluejay-tail](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/bluejay-tail.png)
 
