@@ -47,11 +47,11 @@ The accelerometer is used for all self-leveling modes, like rescue, angle and ho
 
 # Configure Your Receiver
 
-This example uses an SBUS receiver, but you can use other receivers as well. Go to the *Serial Ports* tab, set UART2 as Serial Rx and cick *Save and Reboot*.
+This example uses an SBUS receiver, but you can use other receivers as well. Go to the *Serial Ports* tab, set UART2 as *Serial Rx* and click *Save and Reboot*.
 
 ![k110-motor-setup](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/serial-ports.png)
 
-Now go to the *Receiver* tab and select *Serial RX input* as *Receiver Mode*. Select *SBUS* as *Serial Receiver Protocol*. I'm using *FrSky/AETRC123* as *Channel Map*. Click *Save and Reboot*. Under *Receiver Channels*, check that your channels are working as expected. See also the [Setup Receiver page](Setup-Receiver).
+Now go to the *Receiver* tab and select *Serial RX input* as *Receiver Mode*. Select *SBUS* as *Serial Receiver Protocol*. I'm using *FrSky/AETRC123* as *Channel Map*. Click *Save and Reboot* again. Under *Receiver Channels*, check that your channels are working as expected. See also the [Setup Receiver page](Setup-Receiver).
 
 # Configure the Motors
 
@@ -89,18 +89,19 @@ Tail motor settings
 
 # Configure the Servos
 
-Servo 1 is connected to RX1, servo 2 to LED_STRIP and servo 3 to TX2. The K110 servos are digital servos that can operate at 333 Hz. Paste this in the CLI:
+Servo 1 is connected to RX1, servo 2 to LED_STRIP and servo 3 to TX2. The K110 servos are digital servos that can operate at 333 Hz. Paste this in the CLI, then type `save`.
+
 ```
-resource SERVO 1 B07
-resource SERVO 2 A00
-resource SERVO 3 A02
+resource SERVO 1 B07    # elevator servo
+resource SERVO 2 A00    # left aileron
+resource SERVO 3 A02    # right aileron
 timer B07 AF2
 set servo_pwm_rate = 333
-save
 ```
 
-Connect a lipo to the FC. Go to the *Servos* tab and reverse servo 3. Click *Save*.
-- Enable *Servo Override* for servo 1, 2 and 3.
+- Go to the *System* tab and switch *Enable Servo Override* on.
+- Go to the *Servos* tab and reverse servo 3. Click *Save*.
+- Connect a lipo to the FC and enable *Servo Override* for servo 1, 2 and 3.
 - Center (level) the servo arms by adjusting *Trim*. Start with a small value, like `50` and press *Enter*. Reverse sign if the servo moves in the wrong direction. Click *Save*.
 - Now specify an angle of `30` for servo #1 under *Servo Override* and press enter. Servo 1 should now move to 30deg. If it's less, increase the *Rate* for that servo. If it's more, decrease it. Repeat for the other two servos.
 - You can limit or extend the servo movement range by adjusting *Min* or *Max*. Do this only if there's a mechanical issue, like servo binding. Use the mixer to limit roll/pitch/collective.
