@@ -4,7 +4,7 @@ The Rotorflight RPM-filter is _based on_ the BetaFlight RPM-filter, but is _more
 
 ### Motor RPM configuration
 The RPM-filter requires motor speed information to be available in the flight controller. There are three ways for obtaining it. 
-One of these must be first configured and available.
+One of these must be configured and available.
 * [Bidirectional DSHOT](Bidirectional-Dshot) RPM telemetry
 * [Frequency Sensor](Frequency-Sensor)
 * KISS [ESC telemetry](ESC-Setup)
