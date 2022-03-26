@@ -18,12 +18,13 @@ The RPM-filter can be turned ON with the feature flag *RPM_FILTER* from the **Co
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/RPM_filter_1.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/RPM_filter_1.png)
 
 ### Gyro tab
-From the **Gyro Tab** enable the GYRO notch filter settings from the switch.
+From the **Gyro Tab** enable the Gyro RPM Notch Filters with the switch.
 
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/RPM_filter_2.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/RPM_filter_2.png)
 
 ### Notch Filter Configuration
 In general terms the heavier or more filters that are used the greater the gyro delay that is introduced (difference between the actual helicopter movement and the signal seen by the flight controller). We want to be sparing with our filters and only use what is required to remove unwanted noise.   
+
 #### Notch Type
 * Single - A Single filter bank is used. 
 * Double - Two filters are used together to provide heavier filtering if required. This option is provided for the Main and Tail Rotor RPM and the first Harmonic as these will be by far the strongest.   
@@ -54,7 +55,6 @@ A well build heli would usually have very minor vibrations. It should be enough 
 Using the Trex-450 example above, the config would look like this:
 
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/RPM_filter_4.png" width=500></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/RPM_filter_4.png)
-
 
 ### Medium vibrations
 
