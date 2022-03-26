@@ -15,7 +15,7 @@ If the feature is disabled, all governor functions are disabled, and there is no
 
 ## Governor Modes
 
-Once the *GOVERNOR* is enabled the Governor Features panel will be visible on the **Motors** Tab.
+Once the governor is enabled the Governor Features panel will be visible on the **Motors** Tab.
 
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_2.png" width=700></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_2.png)
 
@@ -63,21 +63,21 @@ These settings are set from the **Profiles** Tab. If desired, individual **Profi
 
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_3.png" width=600></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_3.png)
 
-* **`Full Headspeed`** - This is the highest headspeed that the governor would ever try to maintain, when the throttle input is at 100%.   
+* _Full Headspeed_ - This is the highest headspeed that the governor would ever try to maintain, when the throttle input is at 100%.   
 
-* **`PID Master Gain`** -
+* _PID Master Gain_ -
 
-* **`P-Gain`** - Governor Proportional gain
+* _P-Gain_ - Governor Proportional gain
 
-* **`I-Gain`** - Governor Integral gain
+* _I-Gain_ - Governor Integral gain
 
-* **`D-Gain`** - Governor Derivative gain
+* _D-Gain_ - Governor Derivative gain
 
-* **`Feedforward-Gain`** - Governor Feedforward gain
+* _Feedforward-Gain_ - Governor Feedforward gain
 
-* **`Cyclic precompensation`** - Cyclic precompensation weight. Increasing the collective increases load on the rotor and causes it to slow down. This setting determines how much cyclic is mixed into the governor feedfoward. This helps the governor maintain the headspeed proactively (i.e. increase power to the motor so it does not slow down). Usually 20..100
+* _Cyclic precompensation_ - Cyclic precompensation weight. Increasing the cyclic increases load on the rotor and causes it to slow down. This setting determines how much cyclic is mixed into the governor feedfoward. This helps the governor maintain the headspeed proactively (i.e. increase power to the motor so it does not slow down). Usually 20..100
 
-* **`Collective precompensation`** - Collective precompensation weight. Increasing the collective increases load on the rotor and causes it to slow down. This setting determines how much collective is mixed into the governor feedfoward. This helps the governor maintain the headspeed proactively (i.e. increase power to the motor so it does not slow down). Usually 20..100
+* _Collective precompensation_ - Collective precompensation weight. Increasing the collective increases load on the rotor and causes it to slow down. This setting determines how much collective is mixed into the governor feedfoward. This helps the governor maintain the headspeed proactively (i.e. increase power to the motor so it does not slow down). Usually 20..100
 
 ## Governor throttle input ranges
 
@@ -120,23 +120,23 @@ In this range, the governor is in _active_ state, and the requested rpm is 20%..
 
 The governor internal state can be observed in the **blackbox log**. It is a good indication what the governor is trying to do.
 
-* **`OFF`** - The governor is disabled and the throttle output is zero.
+* _OFF_ - The governor is disabled and the throttle output is zero.
 
-* **`IDLE`** - The governor is idle, because the input throttle is in the _idle_ range. The throttle ouput is as described above - 0..10%.
+* _IDLE_ - The governor is idle, because the input throttle is in the _idle_ range. The throttle ouput is as described above - 0..10%.
 
-* **`SPOOLING_UP`** - The input throttle has transitioned from low to high, and the governor is spooling up slowly.
+* _SPOOLING_UP_ - The input throttle has transitioned from low to high, and the governor is spooling up slowly.
 
-* **`ACTIVE`** - The governor has reached the target headspeed and is actively maintaining it.
+* _ACTIVE_ - The governor has reached the target headspeed and is actively maintaining it.
 
-* **`LOST_THROTTLE`** - The throttle signal has suddenly dropped from high to low. If the throttle returns quickly, a recovery spoolup is performed. This state is for convenience, when the pilot accidentially hits throttle hold, and then realises the mistake.
+* _LOST_THROTTLE_ - The throttle signal has suddenly dropped from high to low. If the throttle returns quickly, a recovery spoolup is performed. This state is for convenience, when the pilot accidentially hits throttle hold, and then realises the mistake.
 
-* **`LOST_HEADSPEED`** - The RPM input signal is lost. The governor will wait for a little while for the signal to return, before spooling down. It the signal returns quickly, a recovery spoolup is performed.
+* _LOST_HEADSPEED_ - The RPM input signal is lost. The governor will wait for a little while for the signal to return, before spooling down. It the signal returns quickly, a recovery spoolup is performed.
 
-* **`RECOVERY`** - The governor is performing a recovery spoolup after one of the conditiona above.
+* _RECOVERY_ - The governor is performing a recovery spoolup after one of the conditiona above.
 
-* **`AUTOROTATION`** - The throttle has dropped from high to the autorotation range. The governor is expecting the throttle to return once the autorotation has been performed. Once the throttle return, the governor moves to the state below.
+* _AUTOROTATION_ - The throttle has dropped from high to the autorotation range. The governor is expecting the throttle to return once the autorotation has been performed. Once the throttle return, the governor moves to the state below.
 
-* **`AUTOROTATION_BAILOUT`** - Throttle has returned while in `AUTOROTATION` state, and the governor is performing a autorotation bailout.
+* _AUTOROTATION_BAILOUT_ - Throttle has returned while in _AUTOROTATION_ state, and the governor is performing a autorotation bailout.
 
 
 
