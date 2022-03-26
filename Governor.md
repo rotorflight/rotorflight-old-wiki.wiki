@@ -40,7 +40,7 @@ In order to use the governor you must first configure the [ESC/Motor features](h
 
 * **`Spoolup time`** - This is an acceleration limit (in seconds) used for spooling up. It sets the acceleration limit that is equivalent to total time for spooling up from zero to max headspeed. For example, with a value of 10 and max headspeed of 3000rpm, the main rotor would take 10s to reach 3000rpm.
 
-* **`Tracking time`** - Acceleration limit (in seconds) for normal operation. When the requested headspeed changes when the governor is active, this parameter limits the rpm change speed (acceleration). For example, when set to a value of 10 (which is 10s to ramp 0-100%). If hovering in Normal mode at 1500rpm (50% throttle) and then switching to Idl3 of 3000rpm (100% throttle) the Govenor would ramp over 5s. Typical value is 5..20.
+* **`Tracking time`** - Acceleration limit (in seconds) for normal operation. This occurs when the requested headspeed command changes while the governor is in the active state. This parameter limits the rpm change speed (acceleration). For example, when set to a value of 10 (which is 10s to ramp 0-100%). If hovering in Normal mode at 1500rpm (50% throttle) and then switching to Idl3 of 3000rpm (100% throttle) the Govenor would ramp over 5s. Typical value is 5..20.
 
 * **`Recovery time`** - Acceleration limit (in seconds) for error recovery. When the governor is recovering from lost headspeed or lost throttle signal, this is the max acceleration for the following (faster) spoolup.
 
@@ -62,7 +62,7 @@ For TREX-450, 10Hz is a suitable value. Smaller helis may need higher cutoffs, a
 
 ## Governor Profiles Settings
 
-These settings are set from the **Profiles** Tab. If desired Profiles can be configured via the **Adjustments** Tab so tuning and settings can be individually set for each flight mode (similar to 'Bank Switching').
+These settings are set from the **Profiles** Tab. If desired, individual **Profiles** can be configured via the **Adjustments** Tab. This enables individual flight modes to have separate tuning and configuration set for each flight mode. (similar to 'Bank Switching').
 
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_3.png" width=600></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_3.png)
 
