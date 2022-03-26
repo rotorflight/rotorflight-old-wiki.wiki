@@ -2,7 +2,7 @@ This walk-through shows you how you can configure your K110 with a brushless tai
 
 The Play F4 is an F4 based FC with a built in BLHeli_S 5A 4-in-1 ESC. 5A is not much, but it will fly OK with not too much power. On tail I'm using an Emax 0802 19000KV motor that brings loads of tail authority.
 
-PDK wrote a great guide which details [how to build a K110 with a Play F4](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/hf3d-setup-playf4.pdf) and configure it for Heliflight 3D. You can use that guide for building the hardware. Then you can use this guide to configure the hardware for Rotorflight. The only difference is that the guide connects servo 1 to TX1, whereas I connected servo 1 to RX1. TX1 can then be used for OpenLog or OpenLager. The [Play F4](Play-F4) page shows the exact wiring. 
+PDK wrote a great guide which details [how to build a K110 with a Play F4](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/hf3d-setup-playf4.pdf) and configure it for Heliflight 3D. You can use that guide for building the hardware. Then you can use this guide to configure the hardware for Rotorflight. The only difference is that the guide connects servo 1 to TX1, whereas I connected servo 1 to RX1. TX1 can then be used for OpenLager. The [Play F4](Play-F4) page shows the exact wiring. 
 
 # Backup Your Original Settings
 
