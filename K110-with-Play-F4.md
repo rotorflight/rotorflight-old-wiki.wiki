@@ -49,10 +49,10 @@ Now go to the *Receiver* tab and select *Serial RX input* as *Receiver Mode*. Se
 The main motor -motor 1 in Rotorflight- is connected to M2. The tail motor -motor 2 in Rotorflight- is connected to M3. We have to assign the pins of M2 and M3 to motor 1 and 2:
 
 ```
+resource MOTOR 1 A07 # M2
+resource MOTOR 2 B08 # M3
 resource MOTOR 3 NONE
 resource MOTOR 4 NONE
-resource MOTOR 2 B08 # M3
-resource MOTOR 1 A07 # M2
 ```  
 
 Type `save`.
