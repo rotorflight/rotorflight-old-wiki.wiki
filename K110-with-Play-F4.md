@@ -74,9 +74,9 @@ To calculate the *motor RPM*, the FC has to know how many poles (magnets) each m
 Set *Governor Mode* to *MODE2* and click *Save and Reboot*.
 
 # Flash Bluejay
-Now it's a good time to [flash Bluejay](Blheli_S-to-Bluejay). 
+Now it's a good time to [flash Bluejay](Blheli_S-to-Bluejay). Select version 0.16 or later with a *PWM Frequency* of 48Khz.
 
-#### Main motor settings
+#### Main Motor Settings
 Here are my main motor settings. Yours might be different.  For example, the motor direction might be *Normal* on yours - depending on the wiring of the motor. Please set *Maximum Braking Strength* always to 0 to prevent the helicopter from spinning wildy when you use throttle hold.
 
 ![k110-bluejay-main](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/bluejay-main.png)
