@@ -178,7 +178,7 @@ Each profile can have its own *Full headspeed*, i.e. the headspeed at 100% throt
 The motor has an 8T pinion, the main gear is 64T, so 8 turns of the main motor will result in 1 turn of the rotor head. The theoretical maximum headspeed is 48000/8 = 6000 RPM. Since we need some room for the governor and some voltage drop, let's say the practical maximum headspeed is 4400 RPM. 
 
 ### PIDs
-I used these PID values, which I found after tuning. 
+I used these PID values, which I found [after tuning](#blackbox-logging-and-tuning). 
 
 ![k110 PIDs](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/pids.png)
 
