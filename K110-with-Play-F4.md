@@ -134,6 +134,8 @@ Also add a *Rescue* mode. It will level the heli to the nearest orientation -be 
 
 Rotorflight can filter out vibrations coming from the main and tail rotor. For this to work, the FC needs to know how fast the motor is running and how many motor turns result in a rotor turn. [Bidirectional DSHOT](Bidirectional-Dshot) does provide motor RPM, but other techniques are also possible. See the [RPM filter](RPM-filter) page for more information.
 
+Go to the *Gyro* tab, enable RPM filters under *Gyro RPM Notch Filter Settings* and configure them like this:
+
 ![Gyro RPM Notch Filters](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/rpm-notch-filters.png)
 
 In this example all filters are enabled, which is OK for starters. However, each filter *does* add to the filter delay - around 0.5 to 3ms per notch. For an agile heli it's important to keep the number of filters low. But it's even more important to keep the gyro trace clean.
@@ -163,10 +165,20 @@ Have a look at the *CPU Load*. Now type `save` and have another look. My *CPU Lo
 
 # Profiles
 
-PIDs, yaw and rescue settings, headspeed and governor settings can be entered in the *Profiles* tab. You can have up to 6 profiles.
+PIDs, yaw and rescue settings, headspeed and governor settings can be entered in the *Profiles* tab. You can have up to 6 profiles. This example uses just one profile. You can use this profile with 80/90/100% throttle, resulting in 3520/3960/4400 RPM.
+
+### Governor Settings
+The governor settings are pretty much the default settings, except for *Full headspeed*.
+
+![governor settings](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/governor-settings.png)
+
+#### How to Determine the Maximum Headspeed
+Each profile can have its own *Full headspeed*, i.e. the headspeed at 100% throttle. The *Full headspeed* should always be under the maximum headspeed. To determine the maximum headspeed, go to the *System* tab and *Enable motor override*. Connect a lipo to the Play F4. Go back to the *Motors* tab and enable motor #1 under *Motor Override*. Then type `15` under *Throttle*. The main motor will now spool up. The actual motor RPM will be shown under *Motor #1*. Mine will go up to 48000 at 4.1V - without rotors. 
+
+The motor has an 8T pinion, the main gear is 64T, so 8 turns of the main motor will result in 1 turn of the rotor head. The theoretical maximum headspeed is 48000/8 = 6000 RPM. Since we need some room for the governor and some voltage drop, let's say the practical maximum headspeed is 4400 RPM. 
 
 ### PIDs
-I used these PID values, which I found after tuning.
+I used these PID values, which I found after tuning. 
 
 ![k110 PIDs](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/pids.png)
 
@@ -187,18 +199,6 @@ I-term rotation can be used as some form of pirouette compensation. It works qui
 Rescue will level the heli to the nearest orientation -be it upright or inverted- and will then apply collective. The *Initial Climb Collective Boost* will be added to *Rescue Climb Collective* for the duration of *Initial Climb Duration*. After the initial climb the heli will roll itself upright *if* it is inverted.
 
 ![rescue settings](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/rescue-settings.png)
-
-### Governor settings
-
-The governor settings are pretty much the default settings, except for *Full headspeed*.
-
-![governor settings](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/governor-settings.png)
-
-#### Determine the maximum headspeed
-
-Each profile can have its own *Full headspeed*, i.e. the headspeed at 100% throttle. The *Full headspeed* should always be under the maximum headspeed. To determine the maximum headspeed, go to the *System* tab and *Enable motor override*. Connect a lipo to the Play F4. Go back to the *Motors* tab and enable motor #1 under *Motor Override*. Then type `15` under *Throttle*. The main motor will now spool up. The actual motor RPM will be shown under *Motor #1*. Mine will go up to 48000 at 4.1V - without rotors. 
-
-The motor has an 8T pinion, the main gear is 64T, so 8 turns of the main motor will result in 1 turn of the rotor head. The theoretical maximum headspeed is 48000/8 = 6000 RPM. Since we need some room for the governor and some voltage drop, let's say the practical maximum headspeed is 4500 RPM. 
 
 
 # Rates
