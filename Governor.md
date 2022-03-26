@@ -7,46 +7,43 @@ In Rotorflight, the governor also provides other motor related features, like sl
 
 ## Governor Feature
 
-The governor can be turned ON/OFF with the feature flag `feature GOVERNOR` from the **Configuration** Tab.
+The governor can be turned ON/OFF with the feature flag *GOVERNOR* from the **Configuration** Tab.
 
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_1.png" width=700></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_1.png) 
 
-If the feature flag is disabled, all governor functions are disabled, and there is no output to `STABILIZED_THROTTLE` in the mixer.
+If the feature is disabled, all governor functions are disabled, and there is no output to `STABILIZED_THROTTLE` in the mixer.
 
 ## Governor Modes
 
-Once the `feature GOVERNOR`is enabled the Governor settings panel will now be visible on the **Motors** Tab.
+Once the *GOVERNOR* is enabled the Governor Features panel will be visible on the **Motors** Tab.
 
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_2.png" width=700></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_2.png)
 
+The governor has multiple operating _modes_, each using a slightly different method for the throttle control in the PID loop. Select a mode from one of the values below.
 
-The governor has multiple operating _modes_, each using a slightly different method for the throttle control in the PID loop.
+- _OFF_ - The governor is disabled, and the stabilized throttle output `ST` is always zero. In the mixer, the throttle signal must be routed to the ESC from another source, for example from the receiver throttle channel (`RT`).
 
-Select one of the modes from one of the values below, e.g.
+- _PASSTHROUGH_ - The governor does not control the headspeed, but provides all the aux functions, like slow spool up, autorotation bailout, and error recovery. In the _active_ state, the receiver throttle channel is directly passed through to the stabilized throttle output `ST`.
 
-* **`OFF`** - The governor is disabled, and the stabilized throttle output `ST` is always zero. In the mixer, the throttle signal must be routed to the ESC from another source, for example from the receiver throttle channel (`RT`).
+* _STANDARD_ - The governor is stabilizing the headspeed with a _standard_ PID control, similar to most ESCs. All aux functions are also active.
 
-* **`PASSTHROUGH`** - The governor does not control the headspeed, but provides all the aux functions, like slow spool up, autorotation bailout, and error recovery. In the _active_ state, the receiver throttle channel is directly passed through to the stabilized throttle output `ST`.
+* _MODE1_ - Like _STANDARD_, but with collective/cyclic precompensation. This is similar to governors in most FBL systems.
 
-* **`STANDARD`** - The governor is stabilizing the headspeed with a _standard_ PID control, similar to most ESCs. All aux functions are also active.
-
-* **`MODE1`** - Like _standard_, but with collective/cyclic precompensation. This is similar to governors in most FBL systems.
-
-* **`MODE2`** - Like _mode1_, but with battery voltage compensation. The PID loop does not need to react to battery voltage fluctuations, as it is taken into account outside the PID loop. This is usually **the best choice**.
+* _MODE2_ - Like _MODE1_, but with battery voltage compensation. The PID loop does not need to react to battery voltage fluctuations, as it is taken into account outside the PID loop. This is usually **the best choice**.
 
 ## Governor Basic Settings
 
 In order to use the governor you must first configure the [ESC/Motor features](https://github.com/rotorflight/rotorflight/wiki/Setup-Motors#escmotor-features). This defines the motor telemetry (for RPM feedback) and gear ratios for your helicopter which lets the flight controller know how fast the rotor is spinning. 
 
-* **`Spoolup time`** - This is an acceleration limit (in seconds) used for spooling up. It sets the acceleration limit that is equivalent to total time for spooling up from zero to max headspeed. For example, with a value of 10 and max headspeed of 3000rpm, the main rotor would take 10s to reach 3000rpm.
+* _Spoolup time_ - This is an acceleration limit (in seconds) used for spooling up. It sets the acceleration limit that is equivalent to total time for spooling up from zero to max headspeed. For example, with a value of 10 and max headspeed of 3000rpm, the main rotor would take 10s to reach 3000rpm.
 
-* **`Tracking time`** - Acceleration limit (in seconds) for normal operation. This occurs when the requested headspeed command changes while the governor is in the active state. This parameter limits the rpm change speed (acceleration). For example, when set to a value of 10 (which is 10s to ramp 0-100%). If hovering in Normal mode at 1500rpm (50% throttle) and then switching to Idl3 of 3000rpm (100% throttle) the Govenor would ramp over 5s. Typical value is 5..20.
+* _Tracking time_ - Acceleration limit (in seconds) for normal operation. This occurs when the requested headspeed command changes while the governor is in the active state. This parameter limits the rpm change speed (acceleration). For example, when set to a value of 10 (which is 10s to ramp 0-100%). If hovering in Normal mode at 1500rpm (50% throttle) and then switching to Idl3 of 3000rpm (100% throttle) the Govenor would ramp over 5s. Typical value is 5..20.
 
-* **`Recovery time`** - Acceleration limit (in seconds) for error recovery. When the governor is recovering from lost headspeed or lost throttle signal, this is the max acceleration for the following (faster) spoolup.
+* _Recovery time_ - Acceleration limit (in seconds) for error recovery. When the governor is recovering from lost headspeed or lost throttle signal, this is the max acceleration for the following (faster) spoolup.
 
-* **`Autorotation bailout time`** - Acceleration limit (in seconds) for autorotation bailout. When the governor is spooling up from autorotation, it is limiting the spoolup speed with this parameter. 
+* _Autorotation bailout time_ - Acceleration limit (in seconds) for autorotation bailout. When the governor is spooling up from autorotation, it is limiting the spoolup speed with this parameter. 
 
-* **`Autorotation timeout`** - In the _autorotation _state, if high throttle returns before this timeout expires, the spoolup is done with bailout acceleration. After the expiration, the governor enters the _idle_ state, and any subsequent spoolup is slow.
+* _Autorotation timeout_ - In the _autorotation_ state, if high throttle returns before this timeout expires, the spoolup is done with bailout acceleration. After the expiration, the governor enters the _idle_ state, and any subsequent spoolup is slow.
 
 #### Still CLI commands
 * **`gov_lost_headspeed_timeout`** - If the headspeed rpm signal is lost, the governor enters an intermediate state where it is waiting for the rpm signal to return. If the signal returns before this timeout expires, the spoolup is done with the recovery acceleration. If the timeout expires, the governor enters the _idle_ state, and any future spoolup would happen with the default (slow) spoolup acceleration. Unit is 0.1s. Typical value is 5..50.
