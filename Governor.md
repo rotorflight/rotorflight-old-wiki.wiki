@@ -11,7 +11,7 @@ The governor can be turned ON/OFF with the feature flag *GOVERNOR* from the **Co
 
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_1.png" width=700></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_1.png) 
 
-If the feature is disabled, all governor functions are disabled, and the `STABILIZED_THROTTLE` is taken from the Rx throttle channel.
+If the feature is disabled, all governor functions are disabled, and the `STABILIZED_THROTTLE` output, or `ST`, is taken from the receiver throttle channel.
 
 ## Governor Modes
 
