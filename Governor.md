@@ -11,7 +11,7 @@ The governor can be turned ON/OFF with the feature flag *GOVERNOR* from the **Co
 
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_1.png" width=700></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_1.png) 
 
-If the feature is disabled, all governor functions are disabled, and there is no output to `STABILIZED_THROTTLE` in the mixer.
+If the feature is disabled, all governor functions are disabled, and the `STABILIZED_THROTTLE` is taken from the Rx throttle channel.
 
 ## Governor Modes
 
@@ -21,7 +21,7 @@ Once the governor is enabled the Governor Features panel will be visible on the 
 
 The governor has multiple operating _modes_, each using a slightly different method for the throttle control in the PID loop. Select a mode from one of the values below.
 
-- _OFF_ - The governor is disabled, and the stabilized throttle output `ST` is always zero. In the mixer, the throttle signal must be routed to the ESC from another source, for example from the receiver throttle channel (`RT`).
+- _OFF_ - The governor is disabled, and the stabilized throttle output `ST` is taken from the receiver throttle channel.
 
 - _PASSTHROUGH_ - The governor does not control the headspeed, but provides all the aux functions, like slow spool up, autorotation bailout, and error recovery. In the _active_ state, the receiver throttle channel is directly passed through to the stabilized throttle output `ST`.
 
@@ -29,13 +29,13 @@ The governor has multiple operating _modes_, each using a slightly different met
 
 * _MODE1_ - Like _STANDARD_, but with collective/cyclic precompensation. This is similar to governors in most FBL systems.
 
-* _MODE2_ - Like _MODE1_, but with battery voltage compensation. The PID loop does not need to react to battery voltage fluctuations, as it is taken into account outside the PID loop. This is usually **the best choice**.
+* _MODE2_ - Like _MODE1_, but with battery voltage compensation. The PID loop does not need to react to battery voltage fluctuations, as it is taken into account outside the PID loop. This is usually **the best choice**. Can be used only if the battery voltage is connected to the FC.
 
 ## Governor Basic Settings
 
 In order to use the governor you must first configure the [ESC/Motor features](https://github.com/rotorflight/rotorflight/wiki/Setup-Motors#escmotor-features). This defines the motor telemetry (for RPM feedback) and gear ratios for your helicopter which lets the flight controller know how fast the rotor is spinning. 
 
-* _Spoolup time_ - This is an acceleration limit (in seconds) used for spooling up. It sets the acceleration limit that is equivalent to total time for spooling up from zero to max headspeed. For example, with a value of 10 and max headspeed of 3000rpm, the main rotor would take 10s to reach 3000rpm.
+* _Spoolup time_ - This is an acceleration limit (in seconds) used for spooling up. It sets the acceleration limit that is equivalent to total time for spooling up from zero to full headspeed. For example, with a value of 10 and full headspeed of 3000rpm, the main rotor would take 10s to reach 3000rpm.
 
 * _Tracking time_ - Acceleration limit (in seconds) for normal operation. This occurs when the requested headspeed command changes while the governor is in the active state. This parameter limits the rpm change speed (acceleration). For example, when set to a value of 10 (which is 10s to ramp 0-100%). If hovering in Normal mode at 1500rpm (50% throttle) and then switching to Idl3 of 3000rpm (100% throttle) the Govenor would ramp over 5s. Typical value is 5..20.
 
@@ -54,7 +54,7 @@ In order to use the governor you must first configure the [ESC/Motor features](h
 
 * **`gov_pwr_filter`** and **`gov_rpm_filter`** - The inputs to the governor must be clean from excess noise. Both the voltage and RPM input are filtered with a BIQUAD filter, with the frequency cutoffs set by these variables. 
 
-For TREX-450, 10Hz is a suitable value. Smaller helis may need higher cutoffs, as they have less momentum in the rotor.
+For TREX-450, 10Hz is a suitable value. Smaller helis may need higher cutoffs, as they have less momentum in the rotor. Values up to 20Hz are reasonable.
 
 
 ## Governor Profiles Settings
@@ -113,7 +113,7 @@ In this range, the governor is in _idle_ or _autorotation_ state, and the output
 
 #### `1200us` < THROTTLE < `2000us`
 
-In this range, the governor is in _active_ state, and the requested rpm is 20%..100% of the `gov_max_headspeed`.
+In this range, the governor is in _active_ state, and the requested rpm is 20%..100% of the `gov_headspeed`.
 
 
 ## Governor State
