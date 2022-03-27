@@ -18,7 +18,7 @@ Select ESC communications
 
 * Enter the number of teeth for the **main** rotor gearing **`[Teeth on Pinion gear]`/`[Teeth on Main Gear]`**.  For a direct drive Main rotor this is just set to [ 1 ]/[ 1 ]. 
 
-* Enter the number of teeth for the **Tail** rotor gearing **`[Teeth on Pinion gear]`/`[Teeth on Main Gear]`**. For a direct drive tail this is just set to [ 1 ]/[ 1 ].
+* Enter the number of teeth for the **Tail** rotor gearing **`[Teeth on Tail gear]`/`[Teeth on Autorotation Gear]`**. For a direct drive tail this is just set to [ 1 ]/[ 1 ].
 
 **Note!** - Some large helicopters may use a 2 stage gearing system (e.g. Pinion-1/Main-1/Pinion-2/Main-2). This will have to be calculated and entered as:
 [Pinion-1 X Pinion-2] / [Main-1 x Main-2].
