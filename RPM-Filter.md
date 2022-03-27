@@ -26,11 +26,11 @@ From the **Gyro Tab** enable the Gyro RPM Notch Filters with the switch.
 In general terms the heavier or more filters that are used the greater the gyro delay that is introduced (difference between the actual helicopter movement and the signal seen by the flight controller). We want to be sparing with our filters and only use what is required to remove unwanted noise.   
 
 #### Notch Type
-* Single - A Single filter bank is used. 
-* Double - Two filters are used together to provide heavier filtering if required. This option is provided for the Main and Tail Rotor RPM and the first Harmonic as these will be by far the strongest.   
+* Single - A Single notch filter is used. 
+* Double - Two notch filters are used together to provide heavier filtering when required. This option is provided for the Main and Tail Rotor RPM and the Second Harmonic as these will be by far the strongest.   
 
 #### Notch Q
-The quality factor (Q factor) is a measure of how selective or narrow the filter notch is. The higher the Q means a narrow notch. Lower Q values provide wider filtering however this is at the expense of an increase in delay. Typically set to the range 1.5 to 3.0.    
+The quality factor (Q factor) is a measure of how selective or narrow the filter notch is. The higher the Q means a narrow notch. Lower Q values provide wider filtering however this is at the expense of an increase in delay. Typically set to the range 1.5 to 3.0.
 
 ### Main and Tail Rotor Notch Filters
 
@@ -42,9 +42,6 @@ The quality factor (Q factor) is a measure of how selective or narrow the filter
 
 *4nd Harmonic* - Enable the filter and set a Notch filter Q.
 
-### Main Motor Notch filters
-
-Enabling the Main Motor Notch Filter removes frequencies related to the electrical and mechanical rotation of the main motor. Enable the filter and set a  Notch filter Q. 
 
 ## Typical configurations
 
