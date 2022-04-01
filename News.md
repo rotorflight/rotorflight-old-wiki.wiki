@@ -1,4 +1,52 @@
 
+## Rotorflight snapshot 20220401 is ready
+
+**NOTE!** The Configurator can download the firmware automatically - no need to download it separately!
+
+**NOTE!** It is MANDATORY to update all components of Rotorflight at the same time!
+
+- The Configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+- The Transmitter LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
+
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+
+Changes to the firmware:
+
+- Disable arming if CPU load is over 75%
+- Refactor gyro related MSP messages
+- Change PID gain variables to 16bit
+- Change PID gain MSP messages to match
+- Extend range of the gain parameters
+  - PID gains: 250 => 1000
+  - Yaw precompensation: 250 => 2500
+- Add 'enable_stick_commands' parameter
+- Use collective instead of throttle with stick commands
+
+Changes to the Configurator:
+
+- Floating button bar fixed
+- Gyro configuration refactored
+- Up to 8 harmonics available for main rotor in RPM filter
+- Missing Governor parameters added to Motors tab
+- I-term limits added to Profiles tab
+- Added ELRS option to channel order selection
+- Added a warning about missing custom defaults with unified firmware
+- Added warnings about suspicious servo configuration
+- Defunc failsafe options hidden
+- PID gain ranges extended
+- Yaw precomp ranges extended
+- Servo PWM rate added to Servos tab
+
+Changes to the Blackbox:
+
+- None
+
+Changes to the LUA Scripts:
+
+- Change PID and Yaw precomp gains to 16bit
+
+***
 
 ## Rotorflight snapshot 20220307 is ready
 
