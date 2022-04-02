@@ -38,6 +38,7 @@
 # Walk-throughs
  - [K110 with Play F4](K110-with-Play-F4)
  - [Tuning and rate profile switching](Tuning-and-rate-profile-switching)
+ - [Using stability modes (6G)](Using-stability-modes)
 
 # Various
  - [F4 and Inverted Signals](F4-and-Inverted-Signals)
