@@ -4,9 +4,9 @@
 
 **NOTE!** Please check your Adjustments config after flashing this version!
 
-- The Configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
-- The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
-- The Transmitter LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
+- The Configurator is available for download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The Blackbox is available for download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+- The Transmitter LUA scripts are available for download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
 
 Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
 
