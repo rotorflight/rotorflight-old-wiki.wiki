@@ -1,3 +1,44 @@
+## Rotorflight snapshot 20220419 is ready
+
+**NOTE!** It is MANDATORY to update all components of Rotorflight at the same time!
+
+**NOTE!** Please check your Adjustments config after flashing this version!
+
+- The Configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+- The Transmitter LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
+
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+
+Changes to the firmware:
+
+- Add gov_tta_filter
+- Fix governor parameter ranges
+- Fix Adjustments initialisation
+- Fix profile change Adjustments range from 0-5 to 1-6
+- Relax PID gain normalisation to cover 50%..125% headspeed
+
+Changes to the Configurator:
+
+- English locale changes propagated into other locales
+- Strict Firmware compatiblity check added
+- gov_tta_filter added
+- gov_autorotation_min_entry_time added
+- governor time(out) ranges fixed
+- Yaw center offset sign fixed
+- Failsafe delay times encoding changed to seconds
+- Changelog updated
+
+Changes to the Blackbox:
+
+- None
+
+Changes to the LUA Scripts:
+
+- Screens now better match the Configurator
+- Added 'Accelerometer Trim' page
+
+***
 
 ## Rotorflight snapshot 20220401 is ready
 
