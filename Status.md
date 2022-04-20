@@ -9,17 +9,17 @@ The Rotorflight firmware is already functional, and is flying smoothly.
 
 ## Already working
 
-* Separate CW/CCW tail gains
 * PID controller for helicopter use
 * Generic mixer (swash mixing, custom mixing)
 * Flexible servo configuration
-* Motorized tail
+* Separate CW/CCW tail gains
+* Motorised tail support
 * Tail Torque Assist (TTA/TALY/etc.)
 * Tail feedforward (from roll, pitch, and collective)
 * Governor (multiple modes, lots of config options)
 * Piro compensation (keeping fast piros flat)
 * I-term decay (prevents tipping over on-the-ground)
-* Swashring
+* Swash ring
 * Rescue mode
 * Angle mode (aka "6G" mode)
 * RPM sensor input
@@ -29,7 +29,6 @@ The Rotorflight firmware is already functional, and is flying smoothly.
 * PID gain normalisation (same feel regardless of headspeed, configurable)
 * Many CLI improvements for helicopter setup
 * Many minor improvements
-
 
 ## For the future
 
