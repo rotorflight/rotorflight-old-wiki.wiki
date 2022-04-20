@@ -31,11 +31,6 @@ The Rotorflight firmware is already functional, and is flying smoothly.
 * Many minor improvements
 
 
-## Under development
-
-* Move (some) governor parameters from Global to Profile
-
-
 ## For the future
 
 * PID autotune
@@ -51,10 +46,8 @@ The Rotorflight firmware is already functional, and is flying smoothly.
 
 # Configurator
 
-The Rotorflight Configurator is now working. 
-The GUI is functional, and everything you see is supposed to be working.
-
-Currently the majority of the setup can be performed with the Configurator with the only exception being the RPM filter. 
+The Rotorflight Configurator is now fully working.
+The GUI is functional, and everything is accessible without going into the CLI.
 
 ## Done
 
@@ -79,12 +72,7 @@ Currently the majority of the setup can be performed with the Configurator with 
 * Firmware online access
 * Mixer & swash config
 * Governor config
-
-## Under development
-
-* RPM filtering
-* More heli settings
-
+* RPM filter config
 
 ## For the future
 
