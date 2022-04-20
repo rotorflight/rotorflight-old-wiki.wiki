@@ -4,7 +4,7 @@
 
 The Rotorflight firmware is already functional, and is flying smoothly. 
 
-**Current focus is in testing and code/documentation improvements.**
+**Current focus is getting the first Release out, and documentation improvements.**
 
 
 ## Already working
