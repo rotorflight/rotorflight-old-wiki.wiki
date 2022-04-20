@@ -25,7 +25,7 @@ We need to assign a spare channel to your 3 position switch (SwE) (can be any ch
 - Stretch the range slider across the entire channel range. This covers the positions for each of the three switch positions.  
 - Select **Profile Selection** from the dropdown. This means we want to change the 'Profile selection' by the switch position.
 - Set the apply channel to Aux4. 
-- Set Min = 0 and Max = 2. This means over the defined range a value of 0-2 will be chosen based on the switch position. (e.g. SwE down = 0, SwE middle = 1, SwE up = 2). These values are added to the Profile so will result in (e.g. SwE down = Profile 1, SwE middle = Profile 2, SwE up = Profile 3).     
+- Set Min = 1 and Max = 3. This means over the defined range a value of 1-3 will be chosen based on the switch position. (e.g. SwE down = 0, SwE middle = 1, SwE up = 2). These values are added to the Profile so will result in (e.g. SwE down = Profile 1, SwE middle = Profile 2, SwE up = Profile 3).     
 
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Change_Profiles_3.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Change_Profiles_3.png) 
 
