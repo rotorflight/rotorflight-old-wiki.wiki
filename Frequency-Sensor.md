@@ -15,14 +15,23 @@ If both Frequency Sensor and telemetry RPM signals are available, the Frequency 
 First, a pin must be configured for frequency sensor use. The pin _must_ be connected to a timer with exclusive access.
 In other words, there must be a free timer, not used by anything else, and one of its channels must be available
 on a pin that is connected to the FC's solder pads. Once we know which timer and pin we can use, it can be configured for
-frequency sensor use.
+frequency sensor use. This can be done via the [Custom defaults remapping spreadsheet](Custom-defaults-remapping-spreadsheet) or by reading through the STM32 manual for your processor.
 
-In this example, we have identified Timer9 to be free, with Channel2 connected to an usable pad.
-We also know that the timer function is called AF3 on pin A03. Knowing this requires reading the STM32 manuals...
+In this example, we have chosen to use the LED_STRIP pin as our frequency input. We see there is only one option (Timer1) on AF1. We can use this pin but must not allocate any of the Servos or Motors to Timer1. Only the motor pins share this timer so we can choose either AF2 (timer3) or AF3 (timer8).
 
-    resource FREQ 1 A03
-    timer A03 AF3
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/frequency_1.png" width=700></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/frequency_1.png)
 
-Then the frequency sensor can be turned ON with the feature flag: `feature FREQ_SENSOR`
+### The lines which configure the frequency signal
+```
+resource LED_STRIP 1 NONE											
+resource Freq  1 A09											
+timer A09 AF1 # Freq - pin A09: TIM1 CH2 (AF1)
+dma pin A09 0 # Freq - 0: DMA2 Stream 6 Channel 0
+```
 
+Then the frequency sensor can be turned ON with the feature flag located on the ***Configuration*** tab.
 
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/frequency_2.png" width=700></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/frequency_2.png)
+
+### Please note - 
+The spreadsheet is currently only built to add one frequency sensor. If using a motorised tail you will need to use the spreadsheet twice to obtain the 4 lines as shown above for each input. On the tail motor change the `resource Freq 1` to `resource Freq 2`   
