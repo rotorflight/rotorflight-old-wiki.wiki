@@ -33,6 +33,8 @@ The governor has multiple operating _modes_, each using a slightly different met
 
 ## Governor Basic Settings
 
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_3.png" width=600></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_3.png)
+
 In order to use the governor you must first configure the [ESC/Motor features](https://github.com/rotorflight/rotorflight/wiki/Setup-Motors#escmotor-features). This defines the motor telemetry (for RPM feedback) and gear ratios for your helicopter which lets the flight controller know how fast the rotor is spinning. 
 
 * _Spoolup time_ - This is an acceleration limit (in seconds) used for spooling up. It sets the acceleration limit that is equivalent to total time for spooling up from zero to full headspeed. For example, with a value of 10 and full headspeed of 3000rpm, the main rotor would take 10s to reach 3000rpm.
@@ -45,27 +47,29 @@ In order to use the governor you must first configure the [ESC/Motor features](h
 
 * _Autorotation timeout_ - In the _autorotation_ state, if high throttle returns before this timeout expires, the spoolup is done with bailout acceleration. After the expiration, the governor enters the _idle_ state, and any subsequent spoolup is slow.
 
-#### Still CLI commands
-* **`gov_lost_headspeed_timeout`** - If the headspeed rpm signal is lost, the governor enters an intermediate state where it is waiting for the rpm signal to return. If the signal returns before this timeout expires, the spoolup is done with the recovery acceleration. If the timeout expires, the governor enters the _idle_ state, and any future spoolup would happen with the default (slow) spoolup acceleration. Unit is 0.1s. Typical value is 5..50.
+* _Autorotation minimum entry time_ - Minimum flight time before Autorotation can be engaged.
 
-* **`gov_lost_throttle_timeout`** - When the throttle input (from receiver) goes to zero, the governor enters an intermediate state where it is waiting for the throttle to return. If the throttle returns before this timeout expires, the spoolup is done with the recovery acceleration. If the timeout expires, the governor enters _off_ state, and any future spoolup will be slow.
+* _Zero Throttle Timeout_ - When the throttle input (from receiver) goes to zero, the governor enters an intermediate state where it is waiting for the throttle to return. If the throttle returns before this timeout expires, the spoolup is done with the recovery acceleration. If the timeout expires, the governor enters _off_ state, and any future spoolup will be slow.
 
 **NOTE!** The purpose of this feature is to allow fast spoolup in case the throttle cut (hold) is hit accidentally. If high throttle is returned very soon after, the heli will spool up quickly and hopefully keep on flying. Unit is 0.1s. Typical value is 5..50.
 
-* **`gov_pwr_filter`** and **`gov_rpm_filter`** - The inputs to the governor must be clean from excess noise. Both the voltage and RPM input are filtered with a BIQUAD filter, with the frequency cutoffs set by these variables. 
+* _Headspeed Signal Timeout_ - If the headspeed rpm signal is lost, the governor enters an intermediate state where it is waiting for the rpm signal to return. If the signal returns before this timeout expires, the spoolup is done with the recovery acceleration. If the timeout expires, the governor enters the _idle_ state, and any future spoolup would happen with the default (slow) spoolup acceleration. Unit is 0.1s. Typical value is 5..50.
 
-For TREX-450, 10Hz is a suitable value. Smaller helis may need higher cutoffs, as they have less momentum in the rotor. Values up to 20Hz are reasonable.
+* _Headspeed Filter Cutoff [Hz]_ - The inputs to the governor must be clean from excess noise. The RPM input is filtered with a BIQUAD filter, with the frequency cutoffs set by these variables. 
 
+* _Battery Voltage Filter Cutoff [Hz]_ - The inputs to the governor must be clean from excess noise. The Batery voltaege input is filtered with a BIQUAD filter, with the frequency cutoffs set by these variables.
+
+* _TTA Filter Cutoff [Hz]_ - Filter to smooth the Yaw signal before it is used for the TTA function (Torque Tail Assist) 
 
 ## Governor Profiles Settings
 
 These settings are set from the **Profiles** Tab. If desired, individual **Profiles** can be configured via the **Adjustments** Tab. This enables individual flight modes to have separate tuning and configuration set for each flight mode. (similar to 'Bank Switching').
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_3.png" width=600></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_3.png)
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_4.png" width=600></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_4.png)
 
 * _Full Headspeed_ - This is the highest headspeed that the governor would ever try to maintain, when the throttle input is at 100%.   
 
-* _PID Master Gain_ -
+* _PID Master Gain_ - Master gain multiplier
 
 * _P-Gain_ - Governor Proportional gain
 
