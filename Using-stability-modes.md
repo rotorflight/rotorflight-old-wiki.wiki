@@ -1,11 +1,9 @@
-- PDK - Work in progress
-
 ## Purpose
 
->  We often configure several flight modes to suit our own flying requirements e.g. (Futaba - Normal, IU1, IU2)(OpenTx - FM1, FM2, FM3). It is quite possible that with each of these flight modes we would want to adjust and tune the model independently. We can do this through the Adjustments tab. This is a similar feature to V-bar 'Bank switching'. The following example is just a suggestion and is one way to go about using the adjustments tab. The same process can be used to switch rates if required.  
+>  6G modes provide self stabilisation/leveling of the helicopter when the sticks are moved to the centre. This is the opposite to the standard Acro mode (used for aerobatics and 3D) which will continue to rotate after sticks are centered and is inherently unstable. These modes are generally used for beginners or those wanting more of a drone feel to their helicopter. 6G modes do not provide position fixing as found with GPS systems so will drift around in the wind.    
 
 ## Aim
-The aim of this example is to configure a 3 position switch (SwC) to operate ch8 (Aux3) to enable Stability modes. We will configure the SwC middle position for ***Horizon*** mode and SwC in the up position will enable ***Angle*** mode  
+In this example we will configure a 3 position switch (SwC) to select between Stability modes. With the SwC fully down we will have ***Acro*** mode, SwC in the centre will be ***Horizon*** Mode and in the fully up position we will enable ***Angle*** mode.    
 
 ### Configure the Tx
 We need to assign a spare channel to your 3 position switch (SwC) (can be any channel or switch). 
@@ -18,19 +16,32 @@ We need to assign a spare channel to your 3 position switch (SwC) (can be any ch
 
 ### Configure flight controller
 
-**Step 2:** looking at the channels in the **receiver** tab we can see that Aux4 is the ninth channel. This matches our TX assignment from step 1.  Confirm the 3 position switch changes the value seen on Aux4,  
+**Step 2:** looking at the channels in the **receiver** tab we can see that Aux3 is the eight channel. This matches our TX assignment from step 1.  Confirm the 3 position switch changes the value seen on Aux3,  
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Change_Profiles_2.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Change_Profiles_2.png) 
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Stability_2.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Stability_2.png) 
    
 **Step 3:** 
-- Go to the **Adjustments** tab. Enable an adjustment slot and select Aux4 as the control channel. 
-- Stretch the range slider across the entire channel range. This covers the positions for each of the three switch positions.  
-- Select **Profile Selection** from the dropdown. This means we want to change the 'Profile selection' by the switch position.
-- Set the apply channel to Aux4. 
-- Set Min = 1 and Max = 3. This means over the defined range a value of 1-3 will be chosen based on the switch position. (e.g. SwE down = 0, SwE middle = 1, SwE up = 2). These values are added to the Profile so will result in (e.g. SwE down = Profile 1, SwE middle = Profile 2, SwE up = Profile 3).     
+- Go to the **Modes** tab. Disable hide unused modes if nothing is visible.
+- Chose the Horizon Mode. Enter AUX3 in the channel and adjust the range to cover the middle section of the control channel as shown in the picture below. 
+- Chose the Angle Mode. Enter Aux3 in the channel and adjust the range to cover the top section of the control range as shown in the pic below.
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Change_Profiles_3.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Change_Profiles_3.png) 
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Stability_3.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Stability_3.png)
 
-**Step 4:** Go to the **Profiles** tab and test and confirm that changing the switch position results in changing of the current Profile.
+**Step 4:** Test and confirm the switch position enables and disables modes as required These values are added to the Profile so will result in (e.g. SwC down = No mode active = Acro, SwC middle = Horizon Mode, SwC up = Angle Mode).     
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Change_Profiles_4.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Change_Profiles_4.png) 
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Stability_4.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Stability_4.png)
+
+### Calibrating stability modes
+#### ## Warning ## - do not use your transmitter trims!!
+Your Roll, Pitch and Yaw should all be trimmed to 1500 at centre stick always 
+
+Stability modes will try to stabilise to the calibrated flight controller level. This is rarely perfectly aligned with the actual helicopters attitude where there is no drift (least drift.... there will always be some due to wind etc). In order to calibrate this in-flight we have 3 methods  
+
+- Stick controls (needs more work)
+- via the ***Adjustments*** tab (seems to be missing)
+- via Lua (see more info [rotorflight-lua-scripts](https://github.com/rotorflight/rotorflight-lua-scripts))
+
+If your radio supports Lua scripting you can add the Rotorflight Lua Script from the latest snapshot. After loading chose Accelerometer Trims from the menu. Test fly the heli, with sticks at centre if the heli drifts Left; increase roll trim. If it is Backwards; increase pitch trim. Each time you make a change to the trims long press the wheel/roller. The Page menu should now pop up. Select Save page. Adjust trims until the heli flies hands off without any pronounced drift in any direction.    
+
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Stability_5.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Stability_5.png)
+  
