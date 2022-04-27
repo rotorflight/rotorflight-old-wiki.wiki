@@ -8,17 +8,17 @@ Looking at the picture below showing a helicopter with zero feed forward configu
 ### Method
 1.  From a hover, roll the helicopter to one side (maybe 45 degrees) letting it fly a few meters before transitioning back the other way. Fly 10 or more transitions like this then do the same in the pitch direction.  
 
-2.  It's time to look at your logs. I like to plot the following parameters for each axis, with seperate graphs for pitch and roll. 
+2.  It's time to look at your logs. I like to plot the following parameters for each axis, with separate graphs for pitch and roll. 
 
-In this pic the feed forward has been increased from the original value of zero. The blue line (feed forward) is now providing some control. The integral  does not have to increase and decrease by quite as much as it did in the previous pic. The delay is also slightly reduced.  
+In this pic the feed forward has been increased from the original value of zero. The blue line (feed forward) is now providing some control. As the setpoint (yellow) increases, the integral (orange) also has to increase; however, it does not have to increase by quite as much as it did in the previous pic. The delay is also slightly reduced.  
 
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Tuning/Feedforward_lo.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Tuning/Feedforward_lo.png).
 
-3.  Increase the feed forward and again fly as above. Recheck the logs. You may have to repeat several times. The pic below shows a reasonably flat level of integral as the heli rotates in both directions. There is very little lag and the gyro tracks very close to the setpoint. This means the Feed forward is tuned. 
+3.  Increase the feed forward and again fly as above. Recheck the logs. You may have to repeat several times. The pic below shows a reasonably flat level of integral as the heli rotates in both directions. As the setpoint is going up and down the integral does not have any tendency to move in relation to the setpoint. Integral is just moving around in a random way correcting for external influences (wind). There is very little lag and the gyro tracks very close to the setpoint. This means the Feed forward is tuned. 
 
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Tuning/Feedforward_ok.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Tuning/Feedforward_ok.png)
 
-4.  Stop.. in the pic below you have gone too far. There is now too much feed forward and the helicopter is now rotating greater than the setpoint and the integral now has to wind in the reverse direction to correct.  
+4.  Stop.. in the pic below you have gone too far. There is now too much feed forward and the helicopter is now rotating greater than the setpoint and the integral now has to wind in the reverse direction to correct. This can be shown by when the setpoint (yellow) goes up, the integral (orange) begins to reduce and conversely when the setpoint is going down the integral is increasing.    
 
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Tuning/Feedforward_hi.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Tuning/Feedforward_hi.png)
 
