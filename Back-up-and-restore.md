@@ -28,7 +28,7 @@ Dump hardware will download all of the hardware config. This is information like
 
 After the command is complete click **_[Save to File]_** and store on your computer.  
 
-# Restore Config
+# Load/Restore Config
 You can restore config files to your flight controller you have previously saved or have been shared by other users. There is an [[Examples repository| https://github.com/rotorflight/rotorflight/tree/master/examples/contrib]] (**Please note this needs more work**) which has dump and diff files for a variety of helicopters. These can be used to configure a large portion of your FC. If there is not a config file suitable for your helicopter please ask at the [Discord discussion](https://discord.gg/kSfAWyMz) and we may be able to help.    
 
 ## Step 1.
