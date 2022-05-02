@@ -13,12 +13,20 @@ There are two options for the GHF420AIO.
  
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/GHF420AIO/GHF420AIO(a).png" width=390></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/GHF420AIO/GHF420AIO(a).png)
 
-## FPVM-GHF420AIO(b)
+Download the file below and load into the CLI to configure the servos and motors for option (a).
+
+[GHF420AIO(a) config file](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/GHF420AIO/GHF420AIO(a).config)
+
+## GHF420AIO(b)
  
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/GHF420AIO/GHF420AIO(a).png" width=390></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/GHF420AIO/GHF420AIO(b).png)
 
+Download the file below and load into the CLI to configure the servos and motors for option (b).
+
+[GHF420AIO(b) config file](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/GHF420AIO/GHF420AIO(b).config)
+
 ## GHF420AIO hardware configuration settings
-The GHF420AIO uses the Betaflight FPVM-BETAFLIGHTF4 custom defaults file. This has been modified for Rotorflight and is called FPVM-GHF420AIO(a).config or FPVM-GHF420AIO(b).config [[custom defaults repository | https://github.com/rotorflight/rotorflight-targets/tree/master/configs]]. Select the FPVM-GHF420AIO(a,b) board from the dropdown before flashing rotorflight. After loading "load custom defaults" to configure your hardware (e.g. Servo pins, motor pins, timers, DMA etc).   
+The GHF420AIO uses the Betaflight FPVM-BETAFLIGHTF4 custom defaults file. Flash this target using the Rotorflight flasher and "load custom defaults". After reconnecting go to the CLI and load the desired config file to configure your hardware (e.g. Servo pins, motor pins, timers, DMA etc).   
 
 ## GHF420AIO Heli Specific Configuration Examples
 ## E180?? (Links to Diff's)
