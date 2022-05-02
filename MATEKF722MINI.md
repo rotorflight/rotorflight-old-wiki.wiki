@@ -12,7 +12,7 @@ There are two assignment options for the MATEKF722 MINI. Motorized Tail (MT) and
  
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MATEKF722MINI/MATEKF722MINI(MT).png" width=390></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MATEKF722MINI/MATEKF722MINI(MT).png)
 
-Download the file below and [Load config file](https://github.com/rotorflight/rotorflight/wiki/Back-up-and-restore#loadrestore-config) to configure the servos and motors for the servo tail option.
+Download the file below and [Load config file](https://github.com/rotorflight/rotorflight/wiki/Back-up-and-restore#loadrestore-config) to configure the servos and motors for the Motorised tail option.
 
 [MATEKF722MINI(MT) config file](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MATEKF722MINI/MATEKF722MINI(MT).config)
 
