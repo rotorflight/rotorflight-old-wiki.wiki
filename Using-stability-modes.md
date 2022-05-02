@@ -1,6 +1,7 @@
 ## Purpose
-
+--------------------------------------
 >  6G modes provide self stabilisation/leveling of the helicopter when the sticks are moved to the centre. This is the opposite to the standard Acro mode (used for aerobatics and 3D) which will continue to rotate after sticks are centered and is inherently unstable. These modes are generally used for beginners or those wanting more of a drone feel to their helicopter. 6G modes do not provide position fixing as found with GPS systems so will drift around in the wind.    
+--------------------------------------
 
 ## Aim
 In this example we will configure a 3 position switch (SwC) to select between Stability modes. With the SwC fully down we will have ***Acro*** mode, SwC in the centre will be ***Horizon*** Mode and in the fully up position we will enable ***Angle*** mode.    
@@ -38,7 +39,6 @@ Your Roll, Pitch and Yaw should all be trimmed to 1500 at centre stick always
 Stability modes will try to stabilise to the calibrated flight controller level. This is rarely perfectly aligned with the actual helicopters attitude where there is no drift (least drift.... there will always be some due to wind etc). In order to calibrate this in-flight we have 3 methods  
 
 - Stick controls (needs more work)
-- via the ***Adjustments*** tab (seems to be missing)
 - via Lua (see more info [rotorflight-lua-scripts](https://github.com/rotorflight/rotorflight-lua-scripts))
 
 If your radio supports Lua scripting you can add the Rotorflight Lua Script from the latest snapshot. After loading chose Accelerometer Trims from the menu. Test fly the heli, with sticks at centre if the heli drifts Left; increase roll trim. If it is Backwards; increase pitch trim. Each time you make a change to the trims long press the wheel/roller. The Page menu should now pop up. Select Save page. Adjust trims until the heli flies hands off without any pronounced drift in any direction.    
