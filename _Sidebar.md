@@ -13,6 +13,7 @@
 # Configuration
  - [Overview](Manual-Setup)
  - [Back-up and restore](Back-up-and-restore)
+ - [Servo Wiring](Servo-Wiring)
  - [Custom Defaults](Custom-Defaults)
  - [Custom defaults remapping spreadsheet](Custom-defaults-remapping-spreadsheet)
  - [Receiver Setup](Setup-Receiver)
@@ -61,16 +62,22 @@
  - [Contributing](Contributing)
 
 # Boards and Configuration Files
- - [DarwinFPV 15A](DarwinFPV-15A)
- - [Foxeer F7 mini](Foxeer-F7)
+#### 16mm
  - [Fullspeed TeenyF4](Fullspeed-TeenyF4)
- - [JHEMCU F7-XSD](JHEMCU-F7-XSD)
+ - [TeenyF4 Pro](Teeny-F4-Pro)
+ - [JHEMCU GF16](GF16)
+ - [Tiny Talon F7](Tiny-Talon)
  - [JHEMCU GHF13AIO](GHF13AIO)
- - [JHEMCU GHF420AIO](GHF420AIO)
+#### Whoop
  - [JHEMCU Play F4](Play-F4)
  - [JHEMCU RuiBet F4 AIO 12A](RuiBet-F4-AIO-12A)
- - [MATEK F722-WPX](Matek-f722-wpx)
+ - [DarwinFPV 15A](DarwinFPV-15A)
+#### 20mm
+ - [JHEMCU GHF420AIO](GHF420AIO)
+ - [Foxeer F7 mini](Foxeer-F7)
+ - [JHEMCU F7-XSD](JHEMCU-F7-XSD)
  - [MATEK F722-mini](MATEKF722MINI)
- - [TeenyF4 Pro](Teeny-F4-Pro)
- - [Tiny Talon F7](Tiny-Talon)
- - [Servo Wiring](Servo-Wiring)
+#### Wing
+ - [MATEK F722-WPX](Matek-f722-wpx)
+
+
