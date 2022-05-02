@@ -1,4 +1,9 @@
-> ***IMPORTANT:*** Please make sure your trims on all channels (Roll, Pitch, Yaw) are all zero. Once your receiver is connected to your flight controller make sure that centre stick is at 1500µs as shown in the picture below. If using stability modes (ANGLE, HORIZON etc) do not trim with your transmitter. This ***MUST*** be done via the accelerometer trims. 
+--------------------------------------
+> ***IMPORTANT:*** Please make sure your trims on all channels (Roll, Pitch, Yaw) are all zero. Once your receiver is connected to your flight controller make sure that centre stick is at 1500µs as shown in the picture below. If using stability modes (ANGLE, HORIZON etc) do not trim with your transmitter. This ***MUST*** be done via the [accelerometer trims](https://github.com/rotorflight/rotorflight/wiki/Using-stability-modes/_edit#calibrating-stability-modes).
+ 
+> ![Receiver tab](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Reciever_1.png)
+
+--------------------------------------
 
 One of the first things you should do is connect a receiver to the FC.
 * DSM2/DMSX/IBUS/TBS need to be connected to a free UART RX. 
