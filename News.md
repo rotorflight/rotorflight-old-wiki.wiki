@@ -1,3 +1,36 @@
+## Rotorflight Release Candidate 1.0.0-RC1 is ready!
+
+**NOTE!** It is MANDATORY to update all components of Rotorflight at the same time!
+
+**NOTE!** This is the first release candidate. All Rotorflight users are encouraged to update!
+
+- The Configurator is available for download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The Blackbox is available for download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+- The Transmitter LUA scripts are available for download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
+
+Changes to the firmware:
+
+- Default Rates curve does not have any expo
+- normalization_min_ratio parameter added (CLI only)
+- Mixer code improvements
+
+Changes to the Configurator:
+
+- German and Dutch locales updated
+- Changed Rates default to 360&deg/s no expo
+- CLI Advanced Autocomplete disabled (until fixed properly)
+
+Changes to the Blackbox:
+
+- Changelog updated
+
+Changes to the LUA Scripts:
+
+- Add gov TTA filter parameter
+- Fix Rescue parameter limits
+
+***
+
 ## Rotorflight snapshot 20220419 is ready
 
 **NOTE!** It is MANDATORY to update all components of Rotorflight at the same time!
