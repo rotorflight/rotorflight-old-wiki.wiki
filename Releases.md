@@ -1,3 +1,16 @@
-## Currently there are NO RELEASES available
+# Rotorflight 1.0
 
-You can try the [current snapshot](https://github.com/rotorflight/rotorflight/wiki/Snapshots). Feel free to test it out and give us feedback on the Discord: [Rotorflight Chat Invition](https://discord.gg/FyfMF4RwSA)
+Rotorflight 1.0.x is intended to be the go-to version in 2022.
+
+All users are encouraged to install/upgrade to the latest 1.0 release, which can be found below.
+
+Please see [Installing Rotorflight Firmware](Installing-Rotorflight-Firmware) for instructions how to get started.
+
+
+## 4/5/2022 - Rotorflight 1.0.0-RC1 (LATEST)
+
+The first Release Candidate was released on 4th May 2022.
+
+- The Configurator is available for download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The Blackbox is available for download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+- The Transmitter LUA scripts are available for download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
