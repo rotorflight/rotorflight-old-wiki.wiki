@@ -18,7 +18,7 @@ Please see [Contributing](https://github.com/rotorflight/rotorflight/wiki/Contri
 
 # Download Latest Version
 
-Currently there are no releases available.
+The latest release can be found on [Releases](https://github.com/rotorflight/rotorflight/wiki/Releases) page.
 
 For development snapshots, please see [News](https://github.com/rotorflight/rotorflight/wiki/News) for details and download links.
 
