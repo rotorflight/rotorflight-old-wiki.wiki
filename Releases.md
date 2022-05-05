@@ -11,6 +11,6 @@ Please see [Installing Rotorflight Firmware](Installing-Rotorflight-Firmware) fo
 
 The first Release Candidate was released on 4th May 2022.
 
-- The Configurator is available for download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
-- The Blackbox is available for download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
-- The Transmitter LUA scripts are available for download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
+- The Configurator is available for download [here](https://github.com/rotorflight/rotorflight-configurator/releases/tag/release%2F1.0.0-RC1).
+- The Blackbox is available for download [here](https://github.com/rotorflight/rotorflight-blackbox/releases/tag/release%2F1.0.0-RC1).
+- The Transmitter LUA scripts are available for download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases/tag/release%2F1.0.0-RC1).
