@@ -30,6 +30,7 @@
  - [Adjustments](RC-Adjustments) 
 
 # Tuning
+ - [Governor Tuning](Governor-Tuning)
  - [Initial Tuning](Initial-Tuning)
  - [PID Tuning](PID-Tuning)
  - [Tuning on the Field with Lua Scripts](Lua-scripts)
