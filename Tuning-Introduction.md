@@ -1,5 +1,3 @@
-# Tuning Overview
-
 So your contraption flies. Now it's time to tune it with the Rotorflight Blackbox Explorer. Use the headspeed you'll use most for flying.
 - Start with [tuning the governor](Governor-Tuning), if you're using it. A perfectly tuned governor will maintain a constant headspeed under all circumstances. That's not always ideal, because a tuned governor might generate too much torque for the tail to counteract. If that's the case, you might need to detune the governor.
 - After this you can start tuning [cyclic PIDFs](Initial-tuning). Ideally the feed forward term should do most of the work, while the P-term is only used for quick minor corrections. The I-term will maintain your craft's attitude over time, e.g. when it's windy.
