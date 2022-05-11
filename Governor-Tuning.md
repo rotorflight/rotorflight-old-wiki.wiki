@@ -4,7 +4,7 @@ Our goal here is to have a more or less constant headspeed, without any motor os
 
 - If you're using TTA, disable it by setting *TTA gain* to 0 on the *Profiles* tab. You can enable it again once you're done with tuning the governor.
 - Set *Blackbox debug mode* to *Governor* and *Blackbox logging rate* to *1kHz* on the *Blackbox* tab.
-- Set governor *P-Gain* to 10 and *I-gain* to 15. Spool up might now take a bit longer.
+- Start with governor *P-Gain* and *I-gain* really low, e.g. 10 for P and 15 for I. Spool up might now take a bit longer.
 
 ## Tuning steps
 
