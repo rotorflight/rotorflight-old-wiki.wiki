@@ -36,12 +36,14 @@ We need to assign a spare channel to your 3 position switch (SwC) (can be any ch
 #### ## Warning ## - do not use your transmitter trims!!
 Your Roll, Pitch and Yaw should all be trimmed to 1500 at centre stick always 
 
-Stability modes will try to stabilise to the calibrated flight controller level. This is rarely perfectly aligned with the actual helicopters attitude where there is no drift (least drift.... there will always be some due to wind etc). In order to calibrate this in-flight we have 3 methods  
+Stability modes will try to stabilise to the calibrated flight controller level. This is rarely perfectly aligned with the actual helicopters attitude where there is no drift (least drift... there will always be some due to wind etc). In order to calibrate this in-flight we have 2 methods:
 
 - Stick controls (needs more work)
-- via Lua (see more info [rotorflight-lua-scripts](https://github.com/rotorflight/rotorflight-lua-scripts))
+- Using the [Rotorflight Lua Scripts](Lua-Scripts)
 
-If your radio supports Lua scripting you can add the Rotorflight Lua Script from the latest snapshot. After loading chose Accelerometer Trims from the menu. Test fly the heli, with sticks at centre if the heli drifts Left; increase roll trim. If it is Backwards; increase pitch trim. Each time you make a change to the trims long press the wheel/roller. The Page menu should now pop up. Select Save page. Adjust trims until the heli flies hands off without any pronounced drift in any direction.    
+#### Calibration using Lua Scripts
+
+Select *Accelerometer Trims* from the Rotorflight main menu. Test fly the heli tail-in, with sticks at centre. If the heli drifts left, increase roll trim. If it drifts backwards, increase pitch trim. Each time you make a change to the trims long press the wheel/roller. The Page menu should now pop up. Select Save page. Adjust trims until the heli flies hands off without any pronounced drift in any direction.    
 
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Stability_5.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Stability_5.png)
   
