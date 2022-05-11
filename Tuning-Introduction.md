@@ -7,4 +7,4 @@ Rotorflight does automatically scale PIDF-terms when the requested headspeed is 
 
 You can get a perfectly good flying heli with just one profile and using 80/90/100% throttle for IU1/2/3. If you tune the heli in IU2, then IU1 and IU3 should be ok as well. This is by far the easiest setup and is recommended if you're new to tuning.
 
-If you don't want to use automatic scaling and need full control over every PIDF-term at any headspeed, you might want to consider different profiles for different headspeeds. This also allows you to use different rescue climb rates for different headspeeds - for example. For this to work you'll also have to set up [profile switching](Profile-switching-example). This setup is more complex.
+If you don't want to use automatic scaling and need full control over every PIDF-term at any headspeed, you might want to consider different profiles for different headspeeds. This also allows you to use different rescue climb rates for different headspeeds - for example. For this to work you'll have to set up [profile switching](Profile-switching-example). This setup is obviously more complex.
