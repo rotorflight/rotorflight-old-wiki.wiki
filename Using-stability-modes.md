@@ -41,6 +41,8 @@ Stability modes will try to stabilise to the calibrated flight controller level.
 - Stick controls (needs more work)
 - Using the [Rotorflight Lua Scripts](Lua-Scripts)
 
+Note that it's also possible to adjust accelerometer trim values in the *Configuration* tab of the Configurator, though it's not recommended to do this in-flight.
+ 
 #### Calibration using Lua Scripts
 
 Select *Accelerometer Trims* from the Rotorflight main menu. Test fly the heli tail-in in either Angle or Horizon mode, with sticks at centre. If the heli drifts left, increase roll trim. If it drifts backwards, increase pitch trim. Each time you make a change to the trims long press the wheel/roller. The Page menu should now pop up. Select Save page. Adjust trims until the heli flies hands off without any pronounced drift in any direction.    
