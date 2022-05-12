@@ -22,7 +22,7 @@ If the F-gain is too high, the headspeed will be temporarily too high.
 ![f-gain too high](https://github.com/rotorflight/rotorflight/blob/master/wiki/gov-tuning/f-gain-too-high.png)
 
 ### 2. Tune I-gain
-Now increase the I-gain until it starts playing up, then reduce it with 1/3. Here you can see an I-gain value which is too high, since there are some slow oscillations during and/or after the pitch pump.
+After you have found and set the best value for F-gain you can increase the I-gain until it starts playing up, then reduce it with 1/3. Here you can see an I-gain value which is too high, since there are some slow oscillations during and/or after the pitch pump.
 
 ![i-gain too high](https://github.com/rotorflight/rotorflight/blob/master/wiki/gov-tuning/i-gain-too-high.png)
 
