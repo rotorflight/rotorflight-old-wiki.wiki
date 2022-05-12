@@ -27,7 +27,7 @@ After you have found and set the best value for F-gain you can increase the I-ga
 ![i-gain too high](https://github.com/rotorflight/rotorflight/blob/master/wiki/gov-tuning/i-gain-too-high.png)
 
 ### 3. Tune P-gain
-Increase the P-gain till there are slight oscillations, then reduce it with 1/3. Here is an example of a P-gain that is clearly too high and introduces fast oscillations.
+After setting the optimal value for I-gain start increasing the P-gain till there are slight oscillations, then reduce it with 1/3. Here is an example of a P-gain that is clearly too high and introduces fast oscillations.
 
 ![p-gain too high](https://github.com/rotorflight/rotorflight/blob/master/wiki/gov-tuning/p-gain-too-high.png)
 
