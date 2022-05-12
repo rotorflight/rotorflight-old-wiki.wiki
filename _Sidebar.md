@@ -34,6 +34,7 @@
  - [Governor Tuning](Governor-Tuning)
  - [Initial Tuning](Initial-Tuning)
  - [PID Tuning](PID-Tuning)
+ - [Tail Tuning](Tail-Tuning)
  - [Tuning on the Field with Lua Scripts](Lua-scripts)
  - [Blackbox Logging](Blackbox-Logging)
  - [Working with Blackbox Explorer](TODO)
