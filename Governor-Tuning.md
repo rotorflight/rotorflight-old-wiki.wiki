@@ -2,31 +2,43 @@ Our goal here is to have a more or less constant headspeed, without any motor os
 
 ## Preparation
 
-- If you're using TTA, disable it by setting *TTA gain* to 0 on the *Profiles* tab. You can enable it again once you're done with tuning the governor.
+- If you're using TTA, disable it by setting *TTA gain* to 0 on the *Profiles* tab. You can enable it again once you're done tuning the governor.
 - Set *Blackbox debug mode* to *Governor* and *Blackbox logging rate* to *1kHz* on the *Blackbox* tab.
-- Start with governor *P-Gain* and *I-gain* really low, e.g. 10 for P and 20 for I. Spool up might now take a bit longer.
+- Start with governor *P-gain* and *I-gain* really low, e.g. 10 for P and 20 for I. Spool up might now take a bit longer.
 
 ## Tuning steps
 
-### 1. Tune F-gain
-Cyclic and collective precompensation determine the feedforward term, together with the feedforward gain. Start with a feedforward gain of 15 and do some pitch pumps while logging. Increase the gain to 20 using theLua scripts and repeat. Increase to 25 and repeat again. Then look in the Blackbox Explorer to see what gain works best.
+When you're using the (Rotorflight Lua scripts)[Lua-scripts], you can change all gain values on the field. My routine is to make logs of 3 or 4 different values around the default value for one specific gain. Example: the governor F-gain has a default value of 15, so try 10, 15, 20 and 25. Start with 10, do some pitch pumps and disarm. Change the value to 15 and save, arm, do some pitch pumps, and so on. The result will be one log file with 4 partial logs, which you can select with the dropdown in the right-upper corner of the Blackbox Explorer. Then look in the Blackbox Explorer to see what gain value works best. If you think might need higher or lower values for a specific gain, make a new log with adjusted values.
 
-Here's an example where the F-gain is too low, since the headspeed drops quite a bit when doing a pitch pump.
+Try increments of 5 for the F-gain, increments of 10 for the P-gain and increments of 25 for the I-gain.
+
+### 1. Tune the F-gain
+The F-gain determines the feedforward term, together with cyclic and collective precompensation. As stated, the better the F-gain is tuned, the less the PID-loop has to correct. Here's an example where the F-gain is too low, since the headspeed drops quite a bit when doing pitch pumps.
+
 ![f-gain too low](https://github.com/rotorflight/rotorflight/blob/master/wiki/gov-tuning/f-gain-too-low.png)
 
-If the F-gain is too high, the headspeed will be too high temporarily.
+If the F-gain is too high, the headspeed will be temporarily too high.
+
 ![f-gain too high](https://github.com/rotorflight/rotorflight/blob/master/wiki/gov-tuning/f-gain-too-high.png)
 
 ### 2. Tune I-gain
-Now increase I until it starts playing up, then reduce it with 1/3. Here you can see an I-gain which is too high, since there are some oscillations after the pitch pump.
+Now increase the I-gain until it starts playing up, then reduce it with 1/3. Here you can see an I-gain value which is too high, since there are some slow oscillations after the pitch pump.
+
 ![i-gain too high](https://github.com/rotorflight/rotorflight/blob/master/wiki/gov-tuning/i-gain-too-high.png)
 
 ### 3. Tune P-gain
-Increase P close to oscillation, then pull back 1/3
+Increase the P-gain till there are slight oscillations, then reduce it with 1/3. Here is an example of a P-gain that is clearly too high and introduces fast oscillations.
+
 ![p-gain too high](https://github.com/rotorflight/rotorflight/blob/master/wiki/gov-tuning/p-gain-too-high.png)
 
 ### 4. Tune D-gain 
-Unless you're flying a 500+ heli you probably won't need D, since there's hardly any momentum in the rotor. 
+Unless you're flying a 500+ heli you probably won't need D, since there's hardly any momentum in the rotor.
 
 ## The result
+This is the result of tuning a Scorpion HKII-2208 3600KV motor in a Gaui X2.
+
+![Result](https://github.com/rotorflight/rotorflight/blob/master/wiki/gov-tuning/result-graph.png)
+
+And these are the gain values found for this heli:
+
 ![Result](https://github.com/rotorflight/rotorflight/blob/master/wiki/gov-tuning/result.png)
