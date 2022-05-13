@@ -1,4 +1,6 @@
-Our goal here is to have a more or less constant headspeed, without any motor oscillations. Ideally the feedforward term should do most of the work, while the P-term is only used for quick corrections. The I-term should maintain the headspeed over time.
+Our goal here is to have a more or less constant headspeed, without any motor oscillations. Ideally the feedforward term should do most of the work, while the P-term is only used for quick corrections. The I-term should maintain the headspeed over time. 
+
+But beware: a well tuned governor might generate too much torque for the tail to counteract. If that's the case, you might need to detune the governor a bit.
 
 ## Preparation
 
