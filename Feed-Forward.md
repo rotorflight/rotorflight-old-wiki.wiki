@@ -30,7 +30,7 @@ Looking at the picture below showing a helicopter with zero feed forward configu
 ## Interactions
 Make sure you fly and view the logs on Roll and Pitch independently. When flying the test in one axis try to avoid any control input for the other axis. This is because there will be cross interactions due to things such as [Translational lift](https://en.wikipedia.org/wiki/Translational_lift) and [Dissymmetry of lift](https://en.wikipedia.org/wiki/Dissymmetry_of_lift). Plot the roll and pitch axis on 2 separate graphs. In the picture below you will see the test is being conducted on the Pitch axis (the lower graph) as the setpoint (red) and gyro (yellow) signals are moving up and down. No commands are being done on the Roll axis (the top graph) however, the integral is having to wind up and down to maintain the neutral roll rate. This is normal. 
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Tuning/Feedforward_interraction.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Tuning/Feedforward_interraction.png)
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Tuning/Feedforward_interaction.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Tuning/Feedforward_interaction.png)
 
 What does that mean for our Feed Forward tuning? It means that if we are changing both axis at the same time we will cover up or distort the integral value we are using to gauge how accurate our feed forward gain is. The only way to avoid this is to avoid inputs on the axis we are not testing.      
 
