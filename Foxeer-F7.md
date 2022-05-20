@@ -5,7 +5,7 @@ The Foxeer F722 V2 is an F722 based FC that runs on 2S to 6S. It is a 20x20mm mo
 [<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/FoxeerF722V2/Foxeer722_wiring.jpg" width=390 align=right>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/FoxeerF722V2/Foxeer722_wiring.jpg)
 
 # Assignment Options
-There are two assignment options for the Foxeer F722 V2. Motorized Tail (MT) and Servo Tail (ST). 
+The FoxeerF722V2 uses the FoxeerF722V2 Target. Flash Rotorflight using this target and select 'Load Custom Defaults' before applying the remapping files shown below. There are two assignment options for this board. Motorized Tail (MT) and Servo Tail (ST). 
 
 ## FOXE-FOXEERF722V2(MT)
 
