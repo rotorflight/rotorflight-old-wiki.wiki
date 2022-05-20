@@ -3,7 +3,7 @@ The Tiny Talon F7 is an F722 based FC that runs on 2S to 4S. It is a 16x16mm mou
 ![Tiny-Talon Specs](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/Tiny-Talon/TinyTalon_Specs.png)
 
 # Tiny Talon F7 hardware configuration settings
-The Tiny Talon F7 uses the TalonF7V2 Target. Flash Rotorflight using this target and select 'Load Custom Defaults' before applying the remapping files shown below. 
+The Tiny Talon F7 uses the TalonF7V2 Target. [Flash Rotorflight](https://github.com/rotorflight/rotorflight/wiki/Installing-Rotorflight-Firmware) using this target and select 'Load Custom Defaults' before applying the remapping files shown below. 
 
 # Assignment Options
 There are three assignment options for the Tiny Talon F7. Two Motorized Tail versions (MT)(A) and (MT)(B) and a Servo Tail (ST). 
