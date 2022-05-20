@@ -21,7 +21,7 @@ Servo Tail option
  
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/TeenyF4pro/TEENYF4PRO(ST).png" width=390></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/TeenyF4pro/TEENYF4PRO(ST).png)
 
-Download the file below and [Load config file](https://github.com/rotorflight/rotorflight/wiki/Back-up-and-restore#loadrestore-config) to configure the servos and motors for the Motorised tail option.
+Download the file below and [Load config file](https://github.com/rotorflight/rotorflight/wiki/Back-up-and-restore#loadrestore-config) to configure the servos and motors for the Servo tail option.
 
 [TeenyF4(ST) config file](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/TeenyF4pro/TEENYF4PRO(ST).config)
 
