@@ -3,7 +3,7 @@ The Teeny F4 Pro is an F405 based FC that runs on 1S or 2S. It is a 16x16mm moun
 ![TeenyF4 Specifications](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/TeenyF4pro/Teeny-F4-Pro-Specs.png)
 
 # Assignment Options
-There are two assignment options for the TeenyF4Pro. Motorized Tail (MT) and Servo Tail (ST). Load the OMNIBUSF4ST while flashing and then load the Motorised tail or Variable tail configuration shown below. 
+There are two assignment options for the TeenyF4Pro. Motorized Tail (MT) and Servo Tail (ST). Load the OMNIBUSF4ST target while [flashing Rotorflight](https://github.com/rotorflight/rotorflight/wiki/Installing-Rotorflight-Firmware) and then load the Motorised tail or Variable tail configuration shown below. 
 
 ## AIRB-TEENYF4PRO(MT)
 
