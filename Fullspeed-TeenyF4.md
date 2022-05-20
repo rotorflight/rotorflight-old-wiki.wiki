@@ -5,14 +5,14 @@ The Teeny F4 is an F411 based FC that runs on 1S or 2S. It is a 16x16mm mounting
 # Assignment Options
 There are two assignment options for the TeenyF4. Motorized Tail (MT) and Servo Tail (ST). 
 
-## FULSPEEDF411(MT)
+## FULLSPEEDF411(MT)
 
 Motorized Tail option
  
 [<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/TeenyF4/TEENYF4(MT).png" width=390>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/TeenyF4/TEENYF4(MT).png)
 
 
-## FULSPEEDF411(ST)
+## FULLSPEEDF411(ST)
 
 Servo Tail option
  
