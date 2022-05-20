@@ -7,7 +7,8 @@ The GHF420AIO and comes in 2 current versions, 25A and 35A. It is F405 based AIO
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/GHF420AIO/GHF420AIO_Reciever.png" width=390></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/GHF420AIO/GHF420AIO_Reciever.png)
 
 # Assignment Options
-There are two options for the GHF420AIO.
+The GHF420AIO uses the BetaflightF4 Target. [Flash Rotorflight](https://github.com/rotorflight/rotorflight/wiki/Installing-Rotorflight-Firmware) using this target and select 'Load Custom Defaults' before applying the remapping files shown below. 
+There are two options for this board.
 
 ## FPVM-GHF420AIO(a)
  
