@@ -20,7 +20,7 @@ Download the file below and [Load config file](https://github.com/rotorflight/ro
 
 ## GHF420AIO(b)
  
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/GHF420AIO/GHF420AIO(a).png" width=390></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/GHF420AIO/GHF420AIO(b).png)
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/GHF420AIO/GHF420AIO(b).png" width=390></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/GHF420AIO/GHF420AIO(b).png)
 
 Download the file below and [Load config file](https://github.com/rotorflight/rotorflight/wiki/Back-up-and-restore#loadrestore-config) to configure the servos and motors for option (b).
 
