@@ -1,4 +1,4 @@
-The Maytek F722 WPX is an F722 based FC that runs on 2S to 6S. It is a wing type FC usually used for fixed wing aircraft. It has 2 motor outputs designed for individual external ESC's. This controller has 2 onboard BEC's for onboard power as well as a select-able 5-6V 5A for powering the servos. This makes it ideal for 450 sized helicopters and above.  
+The Matek F722 WPX is an F722 based FC that runs on 2S to 6S. It is a wing type FC usually used for fixed wing aircraft. It has 2 motor outputs designed for individual external ESC's. This controller has 2 onboard BEC's for onboard power as well as a select-able 5-6V 5A for powering the servos. This makes it ideal for 450 sized helicopters and above.  
 
 [<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX-Specs.png">](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX-Specs.png)
 
@@ -8,13 +8,13 @@ The Maytek F722 WPX is an F722 based FC that runs on 2S to 6S. It is a wing type
 
 
 
-# Maytek F722 WPX hardware configuration settings
+# Matek F722 WPX hardware configuration settings
 The F722-WPX uses the MTKS-MATEKF722WPX custom defaults. These are located in the [[custom defaults repository | https://github.com/rotorflight/rotorflight-targets/tree/master/configs]]. Select MTKS-MATEKF722WPX from the dropdown before flashing rotorflight. After loading "load custom defaults" to configure your hardware (e.g. Servo pins, motor pins, timers, DMA etc). 
 
 # Assignment Options
 There is only one layout required for this board as the tail motor and tail servo are assigned to different pins.
 
-## Maytek F722 WPX
+## Matek F722 WPX
 
 #### Motorized Tail
 <kbd>[<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX(MT).png" width=390>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX(MT).png)</kbd>
@@ -22,7 +22,7 @@ There is only one layout required for this board as the tail motor and tail serv
 #### Servo Tail
 <kbd>[<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX(ST).png" width=390>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX(ST).png)</kbd>
 
-Maytek F722 WPX Examples
+Matek F722 WPX Examples
 ## 450 and larger 
 . The configuration Diff file for this helicopter is located in the [[Examples repository| https://github.com/rotorflight/rotorflight/tree/master/examples/contrib]].
    
