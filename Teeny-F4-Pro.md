@@ -11,6 +11,10 @@ Motorized Tail option
  
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/TeenyF4pro/TEENYF4PRO(MT).png" width=390></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/TeenyF4pro/TEENYF4PRO(MT).png)
 
+Download the file below and [Load config file](https://github.com/rotorflight/rotorflight/wiki/Back-up-and-restore#loadrestore-config) to configure the servos and motors for the Motorised tail option.
+
+[JHEMCU GF16(MT) config file](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/Teeny-F4-Pro/TEENYF$PRO(ST).config)
+
 ~~~
 # Servo Tail (ST) ####################################################
 # remove resources
