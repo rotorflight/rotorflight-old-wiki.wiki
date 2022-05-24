@@ -1,3 +1,57 @@
+## Rotorflight Release Candidate 1.0.0-RC2 is ready!
+
+**NOTE!** All Rotorflight users are encouraged to update!
+
+- The Configurator is available for download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The Blackbox is available for download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+- The Transmitter LUA scripts are available for download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
+
+### PID Gain Normalization Removed
+
+This RC removes the PID gain normalization functionlity. Unfortunately it was not working as intended, as was causing more confusion than helping.
+
+**IF YOU ARE USING THE GOVERNOR, AND LESS THAN 100% THROTTLE FOR SETTING THE HEADSPEED**, please read on:
+
+Based on the throttle level (RPM) used, please multiple your PID gains with the following:
+
+|Throttle|Scale|
+|--------|-----|
+| 100%   | 1.00|
+|  95%   | 1.11|
+|  90%   | 1.23|
+|  85%   | 1.38|
+|  80%   | 1.56|
+|  75%   | 1.78|
+|  70%   | 2.04|
+
+The exact equation is 1 / (Throttle * Throttle).
+
+### Changes since RC1
+
+Changes to the firmware:
+
+- PID normalization removed
+- Support for Winbond W25Q64 Blackbox flash chip added
+
+Changes to the Configurator:
+
+- Configurator version checked fixed
+- Virtual FC removed (disabled)
+- PID Normalization options removed
+- Added warning about Profile Copy / Reset
+- Added warning about headspeed change effect on PIDs
+- Improved German and Dutch translations
+
+Changes to the Blackbox:
+
+- Log date/time added to Log Legend
+
+Changes to the LUA Scripts:
+
+- PID Normalization settings removed
+
+***
+
 ## Rotorflight Release Candidate 1.0.0-RC1 is ready!
 
 **NOTE!** It is MANDATORY to update all components of Rotorflight at the same time!
