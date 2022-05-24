@@ -10,7 +10,7 @@
 
 This RC removes the PID gain normalization functionlity. Unfortunately it was not working as intended, as was causing more confusion than helping.
 
-**IF YOU ARE USING THE GOVERNOR, AND LESS THAN 100% THROTTLE FOR SETTING THE HEADSPEED**, please read on:
+**IF YOU ARE USING THE FC GOVERNOR, AND LESS THAN 100% THROTTLE FOR SETTING THE HEADSPEED**, please read on:
 
 Based on the throttle level (RPM) used, please multiple your PID gains with the following:
 
