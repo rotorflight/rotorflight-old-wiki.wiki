@@ -70,16 +70,16 @@
  - [Fullspeed TeenyF4](Fullspeed-TeenyF4)
  - [TeenyF4 Pro](Teeny-F4-Pro)
  - [JHEMCU GF16](GF16)
- - [Tiny Talon F7](Tiny-Talon)
- - [JHEMCU GHF13AIO](GHF13AIO)
+ - [Tiny Talon F7 (TALONF7V2)](Tiny-Talon)
+ - [JHEMCU GHF13AIO (MATEKF411)](GHF13AIO)
 #### Whoop
- - [JHEMCU Play F4](Play-F4)
- - [JHEMCU RuiBet F4 AIO 12A](RuiBet-F4-AIO-12A)
- - [DarwinFPV 15A](DarwinFPV-15A)
+ - [JHEMCU Play F4 (NOX)](Play-F4)
+ - [JHEMCU RuiBet F4 AIO 12A (JHEF411)](RuiBet-F4-AIO-12A)
+ - [DarwinFPV 15A (MATEKF411)](DarwinFPV-15A)
 #### 20mm
  - [JHEMCU GHF420AIO](GHF420AIO)
  - [Foxeer F7 mini](Foxeer-F7)
- - [JHEMCU F7-XSD](JHEMCU-F7-XSD)
+ - [JHEMCU F7-XSD (JHEF7DUAL)](JHEMCU-F7-XSD)
  - [MATEK F722-mini](MATEKF722MINI)
 #### Wing
  - [MATEK F722-WPX](Matek-f722-wpx)
