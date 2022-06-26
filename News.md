@@ -1,3 +1,39 @@
+## Rotorflight Release 1.0 is ready!!!
+
+**NOTE!** All Rotorflight users are encouraged to update!
+
+- The Configurator is available for download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The Blackbox is available for download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+- The Transmitter LUA scripts are available for download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
+
+**NOTE!** Due to github build issues, there is no actual 1.0.0 version of the blackbox available. Please use the RC2 for the time being.
+
+### Changes since RC2
+
+Changes to the firmware:
+
+- Fix RPM sensor on F4
+- Fix I-term windup in PASSTHRU mode
+- Fix blackbox throttle with bidir tail motors
+- Fix battery voltage requirement in governor
+- Fix DFU detection on slow systems
+- Change default motor PWM rate to 250Hz
+
+Changes to the Configurator:
+
+- Receiver tab Save & Reboot fixed
+- Warning added about changing settings while armed
+
+Changes to the Blackbox:
+
+- NONE
+
+Changes to the LUA Scripts:
+
+- NONE
+
+***
+
 ## Rotorflight Release Candidate 1.0.0-RC2 is ready!
 
 **NOTE!** All Rotorflight users are encouraged to update!
