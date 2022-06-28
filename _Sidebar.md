@@ -42,7 +42,7 @@
 
 # Walk-throughs
  - [K110 with Play F4](K110-with-Play-F4)
- - [Profile switching example](Profile-switching-example)
+ - [Profile (Bank) switching example](Profile-switching-example)
  - [Using stability modes (6G)](Using-stability-modes)
 
 # Various
