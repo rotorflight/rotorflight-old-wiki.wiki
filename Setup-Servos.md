@@ -10,7 +10,7 @@ If possible, do this initial setup before installing servos to the frame. This p
 
     To be added: Explanation of servo_pwm_rate.
 
-Connect the Servos to the correct pads in the flight controller. Small servos can usually be powered by the FC onboard BEC, but for larger servos you might need a separate BEC. Setup the servo mixer as required for your particular helicopter. See [this page](https://github.com/rotorflight/rotorflight/wiki/Mixers-for-different-swashplate-types) for servo configurations for different type of swashplates.
+Connect the Servos to the correct pads in the flight controller. Small servos can usually be powered by the FC onboard BEC, but for larger servos you might need a separate BEC. Setup the servo mixer as required for your particular helicopter. See [this page](https://github.com/rotorflight/rotorflight/wiki/CLI-Mixer-Setup) for servo configurations for different type of swashplates.
 
 You should start the initial set up with standard settings and adjust those values later. Use the save bottom often to not lose any adjustments you made.
 
