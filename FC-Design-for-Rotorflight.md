@@ -1,0 +1,61 @@
+There has been lots of talk about creating a Flight Controller design especially for Rotorflight.
+
+While this is a great idea, there are a few things to consider before firing up your favourite CAE tool.
+
+## Background
+
+One of the key targets of Rotorflight is the ability to use affordable drone flight controllers with helis.
+Even with the current chip shortage, the market is saturated with fully loaded FCs with very little money.
+All these FCs have far more features than a typical FBL gyro has.
+
+Rotorflight is based on [Betaflight](https://github.com/betaflight), and thus can use most of the FCs designed for BF. 
+By using the Betaflight hardware 'platform', Rotorflight project has been able to replace only the flight stabilisation and 
+control features, while leaving the hardware drivers as-is. In fact, there are no hardware developers currently 
+in the RF project. We simply don't do the hardware support at all. This allows us to dedicate our time to heli specific features.
+
+## Considerations
+
+For a new FC design to be compatible with Rotorflight, it has to be supported by Betaflight.
+Without going into the hardware details, this means only using components that have existing support in BF.
+There is very little hope getting the Rotorflight project to add hardware support for any new components. 
+We simply don't have the experience to do it.
+
+For reference, Betaflight has a large database of [configuration files](https://github.com/betaflight/unified-targets) 
+that detail the important hardware choices and configurations. The safest bet would be to use an existing configuration, 
+and just design a new form factor around it.
+
+## Target group
+
+Rotorflight users are generally coming from two very different backgrounds: existing helicopter pilots, and multirotor pilots.
+Understandably, heli pilots would compare Rotorflight FC to the existing commercial FBL gyros, while multirotor pilots
+would compare to drone Flight Controllers, including Betaflight itself.
+
+The existing FBL gyros are far simpler than drone FCs, and thus the expectation from heli pilots is likely a more basic design.
+Likely no barometer, no compass, no GPS, no LED lights, no buzzers, etc. On the other hand, these features are standard in drone FCs.
+
+Then there is the question about size. Many Rotorflight pilots are flying micros, like OMP M1 and M2. These would require a very small
+flight controller, likely with integrated ESCs. On the other end, some people are using Rotorflight on 700 size helicopters, with 12S power systems and separate BECs, etc.
+
+Evidently, one design really can't satisfy all these user groups and use cases.
+
+Considering all this, the market for one specific design is very small.
+
+## Pricing
+
+Nearly all multirotor flight controllers are manufactured in China. The fact is, it is not possible to compete with them, especially with very low volume products. Any new design, simple or not, would likely cost more than the existing China made flight controllers.
+
+For any new FC design to be attractive, we think the price should not exceed $100 USD. The best Betaflight flight controllers fall into this price bracket. Like the superb Mateksys [H743-WLITE](http://www.mateksys.com/?portfolio=h743-wlite).
+
+
+## Other advice
+
+Electronics hardware design can be an error prone process. Lots of FCs in the market have had issues and bugs. Some of them are already on their third or fourth iteration, and are finally becoming trustworthy. The same kind of issues can be expected with any new design, especially if made by someone who's not a professional in the field.
+
+
+## Conclusion
+
+...
+
+
+
+
