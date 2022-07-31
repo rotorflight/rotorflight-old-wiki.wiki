@@ -72,7 +72,7 @@ flight controller, likely with integrated ESCs. On the other end, some people ar
 
 Evidently, one design really can't satisfy all these user groups and use cases.
 
-Considering all this, the market for one specific design is very small.
+Considering all this, the market for one specific design becomes even smaller.
 
 ## Pricing
 
