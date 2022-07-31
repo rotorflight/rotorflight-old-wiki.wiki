@@ -87,11 +87,26 @@ For any new FC design to be attractive, we think the price should not exceed $10
 
 Electronics hardware design can be an error prone process. Lots of FCs in the market have had issues and bugs. Some of them are already on their third or fourth iteration, and are finally becoming trustworthy. The same kind of issues can be expected with any new design, especially if made by someone who's not a professional in the field.
 
+This will add extra burden of making prototype batches, testing and fixing, and so on.
+
+
+## Reference Design
+
+It may be unfeasible to start producing and selling Rotorflight FCs by ourselves.
+
+However, someone else may find this feasible, and it would help them massively to get started
+if we had a _reference design_. I.e. the schematics for the FC, with all the hard choices
+readily made. 
+
+As it doesn't have to be a final functional product, many details can be left out.
+What should be included are the things that matter with the compatibility and such.
+
 
 ## Conclusion
 
-...
+It would be really great to have a Flight Controller designed especially for Rotorflight.
 
-
+Considering all that is said on this page, there are many decisions to make.
+Hopefully somebody will get interested and will bite the bullet!
 
 
