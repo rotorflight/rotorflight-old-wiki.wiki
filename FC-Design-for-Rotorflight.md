@@ -15,7 +15,7 @@ in the RF project. We simply don't do any hardware support at all. This allows u
 
 ## Issues with Drone FCs
 
-The drone FCs are designed for multirotors, and thus are not exact match for helicopter use.
+The drone FCs are designed for multirotors, and thus are not an exact match for helicopter use.
 
 Some work is needed to decide how the available pins are used (remapping) and generally 
 how the FC and the whole helicopter is wired. This is more work than required with a typical FBL gyro.
