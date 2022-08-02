@@ -25,6 +25,10 @@ Changes to the Blackbox:
 - All packages upgraded
 - Servo graph shows full range 0..2200us
 
+Changes to the LUA Scripts:
+- NONE
+
+***
 
 ## Rotorflight Release 1.0 is ready!!!
 
