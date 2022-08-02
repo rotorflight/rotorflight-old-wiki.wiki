@@ -1,3 +1,31 @@
+## Rotorflight snapshot 20220801 is ready
+
+**NOTE!** This is a minor update on the 1.0.0 release
+
+- The Configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+- The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
+
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+
+Changes to the firmware:
+- motor_pwm_rate range extended to 50..8000Hz
+- Interpolated setpoint functionality removed
+- Collective-to-pitch precompensation added (CLI only)
+- Swash phasing added (CLI only)
+- OSR4 mode enabled with BMI270
+- ICM42605 and ICM42688 gyro support added
+
+Changes to the Configurator:
+- Upgraded to Node.js 16.15.1 and NW.js 0.60.0
+- All packages upgraded
+
+Changes to the Blackbox:
+- Upgraded to Node.js 16.15.1 and NW.js 0.62.2
+- All packages upgraded
+- Servo graph shows full range 0..2200us
+
+
 ## Rotorflight Release 1.0 is ready!!!
 
 **NOTE!** All Rotorflight users are encouraged to update!
