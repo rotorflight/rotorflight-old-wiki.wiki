@@ -33,7 +33,6 @@
  - [Introduction](Tuning-Introduction)
  - [Initial Tuning](Initial-Tuning)
  - [Governor Tuning](Governor-Tuning)
- - [PID Tuning](PID-Tuning)
  - [Feed forward Tuning](Feed-forward)
  - [Tail Tuning](Tail-Tuning)
  - [Tuning on the Field with Lua Scripts](Lua-scripts)
