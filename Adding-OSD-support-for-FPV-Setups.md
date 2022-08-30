@@ -29,7 +29,8 @@ Comment out these lines by putting "//" in front of the entire line. See the exa
 > //#undef  USE_MAX7456
 
 **ONLY COMMENT OUT THESE TWO LINES!!! DO NOT CHANGE ANYTHING ELSE!!!**
-Save your changes and
+
+Save your changes and move on to compiling the code.
 
 
 # Compile Firmware with edited Target
