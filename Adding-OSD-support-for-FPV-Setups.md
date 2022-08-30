@@ -51,6 +51,8 @@ You'll need to find the three following lines from the original Betaflight Targe
 
 > set max7456_spi_bus = 3
 
+Take these lines and copy them over to the Rotorflight target. Put them under their respective headers.
+
 ### NOTE
 **For the #RESOURCE and #MASTER you will need to copy YOUR exact line. DO NOT COPY AND PASTE THE EXAMPLE ABOVE!!!** Each Flight Controller is different.
 
