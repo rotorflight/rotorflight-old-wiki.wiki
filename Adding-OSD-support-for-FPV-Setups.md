@@ -11,6 +11,8 @@ Unless there was already a version of the firmware which was compiled for your *
 # Fork the code
 First step is to Fork the code of the firmware version we want. Usually the latest stable release is recommended, but Release Candidates are also fine. Using your GitHub Account, make a fork of the main Rotorflight Repository
 
+Main Rotorflight Repository: [Rotorflight Code Repository](https://github.com/rotorflight/rotorflight)
+
 # Edit unified target "target.h" to enable OSD
 The file "target.h" is located at following file path in your forked code: _**src/main/target/STM32_UNIFIED/target.h**_
 
