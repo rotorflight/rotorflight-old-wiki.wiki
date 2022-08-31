@@ -39,4 +39,6 @@ Please see [News](https://github.com/rotorflight/rotorflight/wiki/News) for deta
 
 Please get in touch in Discord: [Rotorflight Chat Invition](https://discord.gg/FyfMF4RwSA)
 
+Also feel free to join the discussion on the Official Rotorflight RCGroups Thread: [Official Rotorflight RCGroups Thread](https://www.rcgroups.com/forums/showthread.php?4000345-Rotorflight-Flight-Control-%28FBL%29-Software-Official-discussion)
+
 
