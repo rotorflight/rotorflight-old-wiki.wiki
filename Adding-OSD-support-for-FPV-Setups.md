@@ -6,7 +6,7 @@ For those Pilots wanting to add a FPV camera setup to their helicopters, this is
 
 **This WALK-THROUGH is for STM32 Processor Flight Controllers ONLY**
 
-Unless there was already a version of the firmware which was compiled for your **Flight Controller & Processor**, you can skip needing to fork and compile the code yourself. These steps are for an advanced user though. ...Unless It will require using features of GitHub to fork the current code and compile said code.
+Unless there was already a version of the firmware which was compiled for your **Flight Controller & Processor**, you can skip needing to fork and compile the code yourself.
 
 # Fork the code
 First step is to Fork the code of the firmware version we want. Usually the latest stable release is recommended, but Release Candidates are also fine. Using your GitHub Account, make a fork of the main Rotorflight Repository
