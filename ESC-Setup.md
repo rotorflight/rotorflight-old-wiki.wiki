@@ -20,4 +20,4 @@ KISS ESCs, like the [KISS 24A](https://www.rcgroups.com/forums/showthread.php?25
 Some Hobbywing ESCs also have telemetry output, see for example the Developers Guide in the [Platinum 50A/100A V3 user manual](https://www.hobbywing.com/products/enpdf/Platinum50AV3-100AV3.pdf). This signal can't be used for RPM filtering, since it crawls at 50Hz. 
 
 # 3. Frequency Sensor
-If your ESC doesn't support bidirectional DSHOT or KISS telemetry, you can use an RPM sensor. [Hobbywing has one](https://www.hobbywingdirect.com/products/rpm-sensor) for brushless motors. Also, some Hobbywing ESCs have a frequency sensor built in: the yellow wire transmits the RPM pulse signal. [This page](Frequency-Sensor) describes how to configure it.
+If your ESC doesn't support bidirectional DSHOT or KISS telemetry, you can use an RPM sensor. [Hobbywing has one](https://www.hobbywingdirect.com/products/rpm-sensor) for brushless motors. Also, some Hobbywing ESCs like the [Platinum 60A V4](https://www.hobbywing.com/products/enpdf/Platinum60AV4.pdf) have a frequency sensor built in: the yellow wire transmits the RPM pulse signal. [This page](Frequency-Sensor) describes how to configure it.
