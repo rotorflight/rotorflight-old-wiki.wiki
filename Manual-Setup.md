@@ -1,5 +1,6 @@
 > Rotorflight Configurator GUI is now fully functional. CLI commands are only required to load the custom default file.
 
+You can ask for assistance on the [Discord discussion](https://discord.gg/kSfAWyMz) if required. 
 ## Setup Steps
 
 1. Select your hardware:
@@ -9,17 +10,16 @@
     * ESC
     * BEC
 
-2, Backup your firmware as supplied (original Betaflight)
-    * [Back-up and restore](Back-up-and-restore)
+2. Backup your firmware as supplied (original Betaflight)
+    * See [Back-up and restore](Back-up-and-restore)
 
 3. Flash the firmware
     * See [Firmware Flashing](https://github.com/rotorflight/rotorflight/wiki/Installing-Rotorflight-Firmware)
 
 4. Chose a Rotorflight-target configuration file (custom default) 
-    * Check out the [Rotorflight Custom Defaults](https://github.com/rotorflight/rotorflight/wiki/Custom-Defaults). If a custom default exists for your board then you are in luck. Download the file with the pin configuration that best suits your requirement.
+    * Check out the Rotorflight Boards already documented. If you are using one of these boards then you can use the supplied config file.
+    * If using a different board then you will need to use the [Custom defaults remapping spreadsheet](Custom-defaults-remapping-spreadsheet)
     * Load the config with the CLI / Load From File   
-
-#### Note #### If a config file does not exist for your board you will have to build one yourself (from a betaflight Unified-Target) or ask for assistance on the [Discord discussion](https://discord.gg/kSfAWyMz). 
 
 5. Smoke test your setup
     * FC LED is blinking
