@@ -1,16 +1,16 @@
-> At the moment, setup must partly be done via the CLI. Rotorflight Configurator GUI is not fully functional yet.
+> Rotorflight Configurator GUI is now fully functional. CLI commands are only required to load the custom default file.
 
 ## Setup Steps
 
-1. Build your hardware:
+1. Select your hardware:
     * Flight controller
     * Receiver
     * Servos
     * ESC
     * BEC
 
-2. Download the firmware
-    * Rotorflight snapshots are [here](Snapshots)
+2, Backup your firmware as supplied (original Betaflight)
+    * [Back-up and restore](Back-up-and-restore)
 
 3. Flash the firmware
     * See [Firmware Flashing](https://github.com/rotorflight/rotorflight/wiki/Installing-Rotorflight-Firmware)
@@ -49,13 +49,13 @@
     * Maintain the file throughout testing (possibly in git)
     * It's easier to share your config when it's well maintained!
 
-7. Bench Test
+8. Bench Test
     * Calibrate the accelerometer
     * Check all functions on the bench
     * Fire up without blades
     * Check vibrations (blackbox log)
 
-8. Flight Test
+9. Flight Test
     * Test everything!
     * Rebuild after crashing...
 
