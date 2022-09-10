@@ -66,6 +66,8 @@
  - [Contributing](Contributing)
 
 # Boards and Configuration Files
+ - [What board should I get?](What-board-should-I-get%3F)
+
 #### 16mm
  - [Fullspeed TeenyF4](Fullspeed-TeenyF4)
  - [TeenyF4 Pro](Teeny-F4-Pro)
