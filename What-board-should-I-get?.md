@@ -11,8 +11,11 @@ The latest Betaflight is at release 4.3 but Rotorflight is built on the Betaflig
 We need to have pads available on the board to connect to our devices such as Servos, Motors, Frequency input, External logger, Receiver etc.
 
 These will need:
+
 Receiver: RX and TX (this will be documented by the manufacturer) 
+
 Logger: RX 
+
 Servos, Motor, Frequency: RX, TX, SDA, SCL, LED, Motor      
 
 
