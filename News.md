@@ -2,6 +2,8 @@
 
 **NOTE!** This is a minor update for testing the BMI270 gyro. 
 
+**NOTE!** There are NO NEW VERSIONS of the PC software available. The latest versions can be downloaded below.
+
 - The Configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
 - The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
