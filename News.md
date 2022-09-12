@@ -10,7 +10,7 @@ Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorf
 
 Changes to the firmware:
 - Yaw CW/CCW stop gain range changed to 25..250
-- BMI270 gyro enabled in F722 and F405 targets
+- BMI270 gyro enabled in F722 and F411 targets
 - Motor RPM for all motors added to blackbox
 - Tail motor idle applied earlier in spool-up
 - ABSOLUTE_CONTROL disabled
