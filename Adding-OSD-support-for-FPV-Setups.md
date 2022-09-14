@@ -4,7 +4,7 @@ For those Pilots wanting to add a FPV camera setup to their helicopters, this is
 ### Disclaimer...
 **This is for FPV setups that have the Video Signal running THROUGH the Flight Controller**
 
-**This WALK-THROUGH is for STM32 Processor Flight Controllers ONLY**
+**This WALK-THROUGH is for STM32 Processor Flight Controllers ONLY with ANALOG FPV systems**
 
 Unless there was already a version of the firmware which was compiled for your **Flight Controller & Processor**, you can skip needing to fork and compile the code yourself.
 
