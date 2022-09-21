@@ -4,6 +4,7 @@
 * Decrease I-term on on all axis to 50%
 * Keep FF as it is on pitch and roll
 * Set FF on yaw to 0
+
 You should be able to fly this, but it won't have much stabilization. Just direct stick to swash control, like a heli without FBL.
 
 ## Tune FF on Pitch and Roll
