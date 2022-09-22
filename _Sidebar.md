@@ -1,7 +1,6 @@
 # [Home](/rotorflight/rotorflight/wiki)
 
 # Release Notes
-
  - [News](News)
  - [Current Status](Status)
  - [Rotorflight Releases](Releases)
@@ -38,6 +37,9 @@
  - [Tuning on the Field with Lua Scripts](Lua-scripts)
  - [Blackbox Logging](Blackbox-Logging)
  - [Working with Blackbox Explorer](TODO)
+
+# Fault finding
+ - [My rotor won't spool up](My-rotor-won't-spool-up)
 
 # Walk-throughs
  - [K110 with Play F4](K110-with-Play-F4)
