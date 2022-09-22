@@ -4,7 +4,7 @@ You can ask for assistance on the [Discord discussion](https://discord.gg/kSfAWy
 ## Setup Steps
 
 1. Select your hardware:
-    * Flight controller
+    * Flight controller. Check out [What board should I get?](What-board-should-I-get%3F) for some hints.
     * Receiver
     * Servos
     * ESC
