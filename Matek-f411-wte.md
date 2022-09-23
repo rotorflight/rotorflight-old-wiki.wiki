@@ -17,7 +17,7 @@ The F411 WTE does not have a Betaflight target (only iNAV). This means you canno
 
 After loading the firmware, reconnect and load the Rotorflight config file (MATEKF411WTE.config) following the restore process [Back-up and restore](Back-up-and-restore). 
 
-[MATEKF411WTE.config](MatekF411TE.config)
+[MATEKF411WTE.config](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF411_WTE/MatekF411TE.config)
 
 # Assignment Options
 Motorised tail and Servo tail are on different pins. Wire your board with either a tail Servo (S4) or Tail motor. 
@@ -27,9 +27,11 @@ Motorised tail and Servo tail are on different pins. Wire your board with either
 
 #### Motorized Tail
 
+[MATEKF411WTE.config](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF411_WTE/MatekF411TE(MT).txt)
 
 #### Servo Tail
 
+[MATEKF411WTE.config](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF411_WTE/MatekF411TE(ST).txt)
 
 Matek F411 WTE Examples
 ##    
