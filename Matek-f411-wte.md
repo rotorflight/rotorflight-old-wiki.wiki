@@ -2,9 +2,9 @@ The Matek F411 WTE is an F411 based FC that runs on 2S to 6S. It is a wing type 
 
 [<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX-Specs.png">](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/F411_WTE/F411_WTE-Specs.png)
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/F411_WTE/F411_WTE_layout.jpg" width=250 align=right></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/F411_WTE/F411 WTE_layout.jpg)
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/F411_WTE/F411_WTE_layout.png" width=250 align=right></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/F411_WTE/F411_WTE_layout.png)
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/F411_WTE/F411_WTE_Wiring.jpg" width=250 align=center></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/F411_WTE/F411_WTE_Wiring.jpg)
+[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/F411_WTE/F411_WTE_layout2.png" width=250 align=center></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/F411_WTE/F411_WTE_Wiring.png)
 
 
 
