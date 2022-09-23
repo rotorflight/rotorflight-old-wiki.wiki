@@ -87,5 +87,6 @@
  - [MATEK F722-mini](MATEKF722MINI)
 #### Wing
  - [MATEK F722-WPX](Matek-f722-wpx)
+ - [MATEK F411-Wte](Matek-f411-wte)
 
 
