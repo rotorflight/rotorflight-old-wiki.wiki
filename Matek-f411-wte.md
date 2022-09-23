@@ -33,6 +33,13 @@ Motorised tail and Servo tail are on different pins. Wire your board with either
 
 [MatekF411TE(ST).txt](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF411_WTE/MatekF411TE(ST).txt) File to be confirmed!!!
 
-Matek F411 WTE Examples
-##    
+# Matek F411 WTE Examples
+## These are pics of Saydals heli with MatekF411WTE    
+<kbd>[<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF411_WTE/saydals_1.jpg" width=390>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF411_WTE/saydals_1.jpg)</kbd>
+
+<kbd>[<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF411_WTE/saydals_2.jpg" width=390>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF411_WTE/saydals_2.jpg)</kbd>
+
+Saydals modified the pin headers to 3 rows and connected the top to the receiver and Logger to make connections more compact.
+
+<kbd>[<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF411_WTE/saydals_3.jpg" width=390>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF411_WTE/saydals_3.jpg)</kbd>
 
