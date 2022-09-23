@@ -27,11 +27,11 @@ Motorised tail and Servo tail are on different pins. Wire your board with either
 
 #### Motorized Tail
 
-[MATEKF411WTE.config](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF411_WTE/MatekF411TE(MT).txt)
+[MatekF411TE(MT).txt](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF411_WTE/MatekF411TE(MT).txt) File to be confirmed!!!
 
 #### Servo Tail
 
-[MATEKF411WTE.config](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF411_WTE/MatekF411TE(ST).txt)
+[MatekF411TE(ST).txt](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF411_WTE/MatekF411TE(ST).txt) File to be confirmed!!!
 
 Matek F411 WTE Examples
 ##    
