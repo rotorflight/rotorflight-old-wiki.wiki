@@ -27,6 +27,8 @@ If you would like to switch between profile 4/5/6 using the 3-position switch, s
 
 Note that the *Profile Selection* function is always active, since the range is from 900us to 2100us.
 
+You can find step by step instructions for this setup in the [profile switching walk-through](https://github.com/rotorflight/rotorflight/wiki/Profile-switching-example).
+
 ### Advanced example
 In this example AUX2 activates the *PID Profile Selection* function when it's between 1000us and 1100us. If the function is active, AUX3 defines which PID profile should be selected: 1, 2 or 3.
  
