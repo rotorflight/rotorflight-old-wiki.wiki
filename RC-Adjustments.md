@@ -1,6 +1,6 @@
 > ## With RC Adjustments it's possible to assign RC channels to configuration parameters
 
-The RC Adjustments feature can be configured with the Configurator in the _Adjustments_ tab, or with the [CLI command](https://github.com/rotorflight/rotorflight/wiki/CLI-Commands#adjfunc) `adjfunc`. 
+The RC Adjustments feature can be configured with the Configurator in the _Adjustments_ tab. 
 
 There are total 32 adjustment slots, each assigning an AUX channel to _a configuration parameter_ or _a special function_. An adjustment _slot_ consist of an enabling condition, an adjustment function, and parameter limits.
 
