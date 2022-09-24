@@ -1,8 +1,6 @@
 > ## With RC Adjustments it's possible to assign RC channels to configuration parameters
 
-The RC Adjustments feature can be configured with the Configurator GUI in the _Adjustments_ tab, or with the [CLI command](https://github.com/rotorflight/rotorflight/wiki/CLI-Commands#adjfunc) `adjfunc`. Enable *Expert Mode* to see the *Adjustments* tab.
-
-![expert-mode](https://github.com/rotorflight/rotorflight/blob/master/screenshots/expert-mode.png)
+The RC Adjustments feature can be configured with the Configurator in the _Adjustments_ tab, or with the [CLI command](https://github.com/rotorflight/rotorflight/wiki/CLI-Commands#adjfunc) `adjfunc`. 
 
 There are total 32 adjustment slots, each assigning an AUX channel to _a configuration parameter_ or _a special function_. An adjustment _slot_ consist of an enabling condition, an adjustment function, and parameter limits.
 
@@ -13,7 +11,24 @@ Any changes are taking effect immediately, and are saved in the configuration.
 
 ## Example - Select a PID Profile In-Flight
 
-Being able to switch between PID profiles in-flight can help with PID tuning. In this example AUX2 activates the *PID Profile Selection* function when it's between 1000us and 1100us. If the function is active, AUX3 defines which PID profile should be selected: 1, 2 or 3.
+Being able to switch between PID profiles in-flight can help with PID tuning. 
+
+### Simple example
+
+Here we use AUX2 only for *Profile Selection*. Assign AUX2 to a 3-position switch on the TX, so that the switch can output 1000/15000/2000us. 
+
+![adjust-pid-profile](https://github.com/rotorflight/rotorflight/blob/master/screenshots/adjust-pid-profile-simple.png)
+
+The *minimum value* for *Profile Selection* is 1 (profile 1). Since we're using a 3-postition switch, the *maximum value* is set to 3. *Step size* isn't used here, so that's set to 0.
+
+You can test *Profile Selection* by going to the *Profiles* tab in the Configurator and use the 3-position switch. You should now be able to switch the profile tab using the 3-position switch.
+
+If you would like to switch between profile 4/5/6 using the 3-position switch, specify 4 for the *minimum value* and 6 for the *maximum value*.
+
+Note that the *Profile Selection* function is always enabled, since the range is from 900us to 2100us.
+
+### Advanced example
+In this example AUX2 activates the *PID Profile Selection* function when it's between 1000us and 1100us. If the function is active, AUX3 defines which PID profile should be selected: 1, 2 or 3.
  
 ![adjust-pid-profile](https://github.com/rotorflight/rotorflight/blob/master/screenshots/adjust-pid-profile.png)
 
