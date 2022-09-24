@@ -15,7 +15,7 @@ Being able to switch between PID profiles in-flight can help with PID tuning.
 
 ### Simple example
 
-Here we use AUX2 only for *Profile Selection*. Assign AUX2 to a 3-position switch on the TX, so that the switch can output 1000/15000/2000us. 
+Here we use AUX2 only for *Profile Selection*. Assign AUX2 to a 3-position switch on the TX, so that the switch outputs 1000/1500/2000us. 
 
 ![adjust-pid-profile](https://github.com/rotorflight/rotorflight/blob/master/screenshots/adjust-pid-profile-simple.png)
 
