@@ -13,7 +13,7 @@ Any changes are taking effect immediately, and are saved in the configuration.
 
 ## Example - Select a PID Profile In-Flight
 
-Being able to switch between PID profiles in-flight can help with PID tuning. In this example AUX2 activates the *PID Profile Selection* function when it's between 1000us and 1100us. If the function is active, AUX3 defines which PID profile should be selected: 0, 1 or 2 (1/2/3 in the Configurator).
+Being able to switch between PID profiles in-flight can help with PID tuning. In this example AUX2 activates the *PID Profile Selection* function when it's between 1000us and 1100us. If the function is active, AUX3 defines which PID profile should be selected: 1, 2 or 3.
  
 ![adjust-pid-profile](https://github.com/rotorflight/rotorflight/blob/master/screenshots/adjust-pid-profile.png)
 
