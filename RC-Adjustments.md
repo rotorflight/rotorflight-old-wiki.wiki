@@ -9,9 +9,9 @@ Once active, a control AUX channel will cause a parameter value adjustment, base
 
 Any changes are taking effect immediately, and are saved in the configuration.
 
-## Example - Select a PID Profile In-Flight
+## Example - Select a Profile In-Flight
 
-Being able to switch between PID profiles in-flight can help with PID tuning. 
+Being able to switch between profiles in-flight allows you to use different headspeeds with differently tuned PIDs. It can also help with PID tuning, since it makes A/B testing possible with the flick of a switch. 
 
 ### Simple example
 
