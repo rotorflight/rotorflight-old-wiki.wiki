@@ -19,7 +19,7 @@ Here we use only one channel -AUX2- for *Profile Selection*. Assign AUX2 to a 3-
 
 ![adjust-pid-profile](https://github.com/rotorflight/rotorflight/blob/master/screenshots/adjust-pid-profile-simple.png)
 
-The *minimum value* for *Profile Selection* is 1 (profile 1). Since we're using a 3-postition switch, the *maximum value* is set to 3. *Step size* isn't used here, so that's set to 0.
+The *minimum value* for *Profile Selection* is 1 (profile 1). Since we're using a 3-postition switch, the *maximum value* is set to 3 (profile 3). *Step size* isn't used here, so that's set to 0.
 
 You can test *Profile Selection* by going to the *Profiles* tab in the Configurator and use the 3-position switch. You should now be able to switch the profile tab using the 3-position switch.
 
