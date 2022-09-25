@@ -41,7 +41,7 @@ On the Motors Tab an additional area will now be displayed. Using the Switch **e
 
 **Note**: If you use the slider, make sure you *release the mouse button*. Nothing changes as long as you hold the mouse button down!
 
-**Note**: The *Test motors* function in BLHeliSuite32 doesn't work. It will give an error like 'Initialization of Motor Test Mode failed! Please check current Unknown rev 4.2.13 support for this application function!'.
+**Note**: The *Test motors* function in BLHeliSuite32 doesn't work when using Rotorflight. It will give an error like 'Initialization of Motor Test Mode failed! Please check current Unknown rev 4.2.13 support for this application function!'.
 
 ### Motor and ESC Status
 **`Throttle`** - This is the command being sent from the flight controller to the ESC.
