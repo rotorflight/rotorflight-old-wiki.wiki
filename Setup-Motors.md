@@ -35,7 +35,7 @@ Motor Override functionality is provided to test the operation of each motor dir
 
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Motor_3.png" width=500></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Motor_3.png)    
 
-On the Motors Tab an additional area will now be displayed. Using the Switch **enable** the override for the Motor you wish to test. Either move the slider or enter a value in the **Throttle**
+On the Motors Tab an additional area will now be displayed. Using the Switch **enable** the override for the Motor you wish to test. Either move the slider or enter a value in the **Throttle**. If you use the slider, make sure you release the mouse button. As long as you hold the mouse button down, the motor won't spool up!
 
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Motor_6.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Motor_6.png) 
 
