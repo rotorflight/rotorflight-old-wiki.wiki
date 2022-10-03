@@ -20,4 +20,4 @@ KISS ESCs, like the [KISS 24A](https://www.rcgroups.com/forums/showthread.php?25
 Other ESCs may also have telemetry output. The [MSRC project lists a few](https://github.com/dgatf/msrc#available-esc-telemetry). However, the rate of those protocols is too slow for governing or RPM filtering. For example, the Hobbywing Platinum V3/4/5 telemetry update rate crawls at 50Hz.
 
 # 3. Frequency Sensor
-If your ESC doesn't support bidirectional DSHOT or KISS telemetry, you can use an RPM sensor. [Hobbywing has one](https://www.hobbywingdirect.com/products/rpm-sensor) for brushless motors. Also, some ESCs like the Hobbywing Platinum V3/V4/V5 have a frequency sensor built in: the yellow wire transmits the RPM pulse signal. [This page](Frequency-Sensor) describes how to configure it.
+If your ESC doesn't support bidirectional DSHOT or KISS telemetry, you can use an RPM sensor. [Hobbywing has one](https://www.hobbywingdirect.com/products/rpm-sensor) for brushless motors. Also, some ESCs like the Hobbywing Platinum V3/4/5 have a frequency sensor built in: the yellow wire transmits the RPM pulse signal. [This page](Frequency-Sensor) describes how to configure it.
