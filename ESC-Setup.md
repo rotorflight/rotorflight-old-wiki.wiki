@@ -17,7 +17,7 @@ For BLHeli_S ESC you will need to update the firmware to Bluejay in order to use
 # 2. KISS ESC Telemetry
 KISS ESCs, like the [KISS 24A](https://www.rcgroups.com/forums/showthread.php?2555162-KISS-ESC-24A-Race-Edition-Flyduino-32bit-ESC) and most BLHeli_32 ESCs support KISS telemetry over a seperate wire from the ESCs to the FC. The [protocol](https://www.rcgroups.com/forums/showatt.php?attachmentid=8524039&d=1450424877) has frames of 80 bytes and communicates with the FC at 115200 baud, enabling a maximum rate of 1KHz. That's enough for governing and RPM filtering. Here's more info on [how to set this up](https://oscarliang.com/esc-telemetry-betaflight/).
 
-Other ESCs may also have telemetry output. The [MSRC project lists a few](https://github.com/dgatf/msrc#available-esc-telemetry). However, the rate of those protocols is too slow for RPM filtering. For example, the Hobbywing Platinum V3/4/5 telemetry update rate crawls at 50Hz.
+Other ESCs may also have telemetry output. The [MSRC project lists a few](https://github.com/dgatf/msrc#available-esc-telemetry). However, the rate of those protocols is too slow for governing or RPM filtering. For example, the Hobbywing Platinum V3/4/5 telemetry update rate crawls at 50Hz.
 
 # 3. Frequency Sensor
 If your ESC doesn't support bidirectional DSHOT or KISS telemetry, you can use an RPM sensor. [Hobbywing has one](https://www.hobbywingdirect.com/products/rpm-sensor) for brushless motors. Also, some ESCs like the Hobbywing Platinum V3/V4/V5 have a frequency sensor built in: the yellow wire transmits the RPM pulse signal. [This page](Frequency-Sensor) describes how to configure it.
