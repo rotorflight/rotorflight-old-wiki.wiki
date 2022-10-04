@@ -195,7 +195,7 @@ I-term rotation can be used as some form of pirouette compensation. It works qui
 
 ### Rescue
 
-Rescue will level the heli to the nearest orientation -be it upright or inverted- and will then apply collective. The *Initial Climb Collective Boost* will be added to *Rescue Climb Collective* for the duration of *Initial Climb Duration*. After the initial climb the heli will roll itself upright *if* it is inverted.
+Rescue will level the heli to the nearest orientation -be it upright or inverted- and will then apply collective. The *Initial Climb Collective Boost* will be added to *Rescue Climb Collective* for the duration of *Initial Climb Duration* seconds. After the initial climb the heli will roll itself upright *if* it is inverted.
 
 ![rescue settings](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/rescue-settings.png)
 
