@@ -3,7 +3,7 @@ One of the first things you should do is connect a receiver to the FC. Your FC h
 * SBUS also needs to be connected to a free UART RX. However, it's an inverted signal, so `set serialrx_inverted = ON` if you have an F7 processor. If you're using an F4, read [this](F4-and-Inverted-Signals).
 * SBUS + SmartPort need to be connected to an RX + TX. Both signals are inverted.
 * FPort can be connected to just a TX. It's also an inverted signal.
-* ELSR needs an RX and a TX on the same UART. 
+* ELRS needs an RX and a TX on the same UART. 
 
 Note: you can't connect two different devices to the same UART (for example an SBUS receiver to RX1 and OpenLager to TX1).
 
