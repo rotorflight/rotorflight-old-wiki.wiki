@@ -1,11 +1,9 @@
 One of the first things you should do is connect a receiver to the FC. Your FC has several UARTs, and each UART has an RX and a TX. A receiver needs to be connected to an RX and/or TX pad, depending on the kind of receiver.
 * DSM2/DMSX/IBUS/TBS need to be connected to a free UART RX. 
-* SBUS also needs to be connected to a free UART RX. However, it's an inverted signal, so `set serialrx_inverted = ON` if you have an F7 processor. If you're using an F4, read [this](F4-and-Inverted-Signals).
-* [SBUS with SmartPort](https://oscarliang.com/sbus-smartport-telemetry-naze32/) needs to be connected to a free UART RX and a TX of *another free UART*. Both signals are inverted.
-* FPort can be connected to just a TX. It's also an inverted signal.
+* SBUS also needs to be connected to a RX pad. However, it's an inverted signal, so `set serialrx_inverted = ON` if you have an F7 processor. If you're using an F4, use the SBUS pad and read [this](F4-and-Inverted-Signals).
+* FPort can be connected to a TX pad. It's also an inverted signal.
 * [ELRS](https://www.expresslrs.org/2.0/quick-start/receivers/wiring-up/) needs an RX and a TX on the same UART. 
-
-Note: you can't connect two different devices to the same UART (for example an SBUS receiver to RX1 and OpenLager to TX1).
+* [SBUS with SmartPort](https://oscarliang.com/sbus-smartport-telemetry-naze32/) needs to be connected to a free UART RX and a TX of *another free UART*. Both signals are inverted.
 
 Please see the documentation for your FC for more details on how to connect your receiver. 
 
@@ -38,7 +36,11 @@ The channel mid- and endpoints can be set on the *Output* page of your model.
 
 ### But... my transmitter can't set endpoints!
 Some old transmitters can't adjust endpoints. In that case you could use the `rxrange` CLI command to scale the output of your transmitter to 1000-2000µs. [Oscar](https://oscarliang.com/adjust-tx-channel-mid-end-point/) can show you how.
- 
+
 ### Calibrating Stability Mode
 
 The stability modes (Angle, Horizon or Rescue) can be calibrated so that the heli doesn't drift much when using such a mode. This can only be done via the [accelerometer trims](https://github.com/rotorflight/rotorflight/wiki/Using-stability-modes/_edit#calibrating-stability-modes). Do not use trim on your transmitter.
+
+### I'm just using RX1 for my receiver. Can I use TX1 for something else?
+
+No. You can't connect two different devices to the same UART. So you can't connect an SBUS receiver to RX1 and OpenLager to TX1, for example.
