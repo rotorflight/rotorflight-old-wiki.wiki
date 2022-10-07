@@ -33,7 +33,7 @@ Set *RC deadband* and *Yaw deadband* to the smallest possible value that doesn't
 
 The channel mid- and endpoints can be set on the *Output* page of your model. 
 - Set *Min* so that full left/down stick indicates 1000µs (e.g. -97.8).
-- Set *Max* so that full right/up shows 2000µs (e.g. 97.8).
+- Set *Max* so that full right/up shows 2000µs.
 - Set *PPM Center* to 1500.
 
 ### But... my transmitter can't set endpoints!
