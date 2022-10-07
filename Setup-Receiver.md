@@ -17,7 +17,7 @@ Connect the FC to your computer and go to the *Receiver* tab in Rotorflight Conf
 - Make sure that centre stick is at 1500µs. You might need to recalibrate your transmitter now and then.
 - Set channel endpoints to 1000µs and 2000µs.
 - Do not use trim for Roll, Pitch or Yaw on your transmitter. 
-- You can use trim on Collective to adjust zero collective pitch.
+- You can use trim for Collective to adjust zero collective pitch.
 
 You should end up with something like this:
 
