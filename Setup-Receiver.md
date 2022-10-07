@@ -1,20 +1,41 @@
---------------------------------------
-> ***IMPORTANT:*** Please make sure your trims on all channels (Roll, Pitch, Yaw) are all zero. Once your receiver is connected to your flight controller make sure that centre stick is at 1500µs as shown in the picture below. If using stability modes (ANGLE, HORIZON etc) do not trim with your transmitter. This ***MUST*** be done via the [accelerometer trims](https://github.com/rotorflight/rotorflight/wiki/Using-stability-modes/_edit#calibrating-stability-modes).
- 
-> ![Receiver tab](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Reciever_1.png)
+## Connect a receiver
 
---------------------------------------
-
-One of the first things you should do is connect a receiver to the FC.
+One of the first things you should do is connect a receiver to the FC. Your FC has several UARTs, and each UART has an RX and a TX. A receiver needs to be connected to an RX and/or TX pad.
 * DSM2/DMSX/IBUS/TBS need to be connected to a free UART RX. 
 * SBUS also needs to be connected to a free UART RX. However, it's an inverted signal, so `set serialrx_inverted = ON` if you have an F7 processor. If you're using an F4, read [this](F4-and-Inverted-Signals).
 * SBUS + SmartPort need to be connected to an RX + TX. Both signals are inverted.
 * FPort can be connected to just a TX. It's also an inverted signal.
+* ELSR needs an RX and a TX on the same UART. 
+
+Note: you can't connect two different devices to the same UART (for example an SBUS receiver to RX1 and OpenLager to TX1).
 
 Please see the documentation for your FC for more details on how to connect your receiver. 
 
-Connect the FC to your computer and go to the *Receiver* tab in Rotorflight Configurator and configure your receiver. This is essentially the same procedure as in Betaflight. 
-
-Now check *Channel Map* and make sure the *Receiver Channels* respond as expected. Revert channels on your transmitter if a channel responds the wrong way around. Also make sure not to use any trim on your transmitter. 
-
 ![Receiver tab](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Reciever.png)
+
+## Configure your receiver
+
+Connect the FC to your computer and go to the *Receiver* tab in Rotorflight Configurator to configure your receiver.
+- Check *Channel Map* and make sure the *Receiver Channels* respond as expected.
+- Revert channels on your transmitter if a channel responds the wrong way around. 
+- Make sure that centre stick is at 1500µs. You might need to recalibrate your TX now and then.
+- Set channel endpoints to 1000µs and 2000µs.
+- Do not use trim for Roll, Pitch or Yaw on your transmitter. 
+- You can use trim on Collective to adjust zero collective pitch.
+
+![Receiver tab](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/tx-output-calibrated.gif)
+
+### Deadband
+
+Set *RC deadband* and *Yaw deadband* to the smallest possible value that doesn't make your model drift in the preview window.
+
+### OpenTX / EdgeTX
+
+The channel mid- and endpoints can be set on the *Output* page of your model. 
+- Set *Min* so that it full left/down stick indicates 1000µs.
+- Set *Max* so that it full right/up shows 2000µs.
+- Set *PPM Center* to 1500.
+
+### Calibrating Stability Mode
+
+The stability modes (Angle, Horizon or Rescue) can be calibrated so that the heli doesn't drift much when using such a mode. This can only be done via the [accelerometer trims](https://github.com/rotorflight/rotorflight/wiki/Using-stability-modes/_edit#calibrating-stability-modes). Do not use trim on your transmitter.
