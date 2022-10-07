@@ -21,3 +21,5 @@ Other ESCs may also have telemetry output. The [MSRC project lists a few](https:
 
 # 3. Frequency Sensor
 If your ESC doesn't support bidirectional DSHOT or KISS telemetry, you can use an RPM sensor. [Hobbywing has one](https://www.hobbywingdirect.com/products/rpm-sensor) for brushless motors. Also, some ESCs like the Hobbywing Platinum V3/4/5 have a frequency sensor built in: the yellow wire transmits the RPM pulse signal. [This page](Frequency-Sensor) describes how to configure it.
+
+Note that the Hobbywing RPM sensor only works safe with 3.3V. If you're using 5V to power it, [it will also output 5V](https://www.rcgroups.com/forums/showpost.php?p=49211225&postcount=172). And that might damage MCU pins that can't handle 5V (all FC pins can handle 3.3V). This is only an issue with the Hobbywing RPM sensor, the RPM signal from the Hobbywing ESCs is always 3.3V.
