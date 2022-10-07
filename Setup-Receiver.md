@@ -16,7 +16,7 @@ Please see the documentation for your FC for more details on how to connect your
 Connect the FC to your computer and go to the *Receiver* tab in Rotorflight Configurator to configure your receiver.
 - Check *Channel Map* and make sure the *Receiver Channels* respond as expected.
 - Revert channels on your transmitter if a channel responds the wrong way around. 
-- Make sure that centre stick is at 1500µs. You might need to recalibrate your TX now and then.
+- Make sure that centre stick is at 1500µs. You might need to recalibrate your transmitter now and then.
 - Set channel endpoints to 1000µs and 2000µs.
 - Do not use trim for Roll, Pitch or Yaw on your transmitter. 
 - You can use trim on Collective to adjust zero collective pitch.
