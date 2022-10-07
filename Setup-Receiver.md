@@ -37,10 +37,11 @@ The channel mid- and endpoints can be set on the *Output* page of your model.
 ### But... my transmitter can't set endpoints!
 Some old transmitters can't adjust endpoints. In that case you could use the `rxrange` CLI command to scale the output of your transmitter to 1000-2000µs. [Oscar](https://oscarliang.com/adjust-tx-channel-mid-end-point/) can show you how.
 
+### I'm only using RX1 for my receiver. Can I use TX1 for something else?
+
+No. You can't connect two different devices to the same UART. So you can't connect an SBUS receiver to RX1 and OpenLager to TX1, for example.
+
 ### Calibrating Stability Mode
 
 The stability modes (Angle, Horizon or Rescue) can be calibrated so that the heli doesn't drift much when using such a mode. This can only be done via the [accelerometer trims](https://github.com/rotorflight/rotorflight/wiki/Using-stability-modes/_edit#calibrating-stability-modes). Do not use trim on your transmitter.
 
-### I'm just using RX1 for my receiver. Can I use TX1 for something else?
-
-No. You can't connect two different devices to the same UART. So you can't connect an SBUS receiver to RX1 and OpenLager to TX1, for example.
