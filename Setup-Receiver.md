@@ -32,11 +32,11 @@ Set *RC deadband* and *Yaw deadband* to the smallest possible value that doesn't
 ### OpenTX / EdgeTX
 
 The channel mid- and endpoints can be set on the *Output* page of your model. 
-- Set *Min* so that it full left/down stick indicates 1000µs.
-- Set *Max* so that it full right/up shows 2000µs.
+- Set *Min* so that full left/down stick indicates 1000µs.
+- Set *Max* so that full right/up shows 2000µs.
 - Set *PPM Center* to 1500.
 
-### My transmitter can't set endpoints
+### But... my transmitter can't set endpoints!
 Some old transmitters can't adjust endpoints. In that case you could use the `rxrange` CLI command to scale the output of your transmitter to 1000-2000µs. [Oscar](https://oscarliang.com/adjust-tx-channel-mid-end-point/) can show you how.
  
 ### Calibrating Stability Mode
