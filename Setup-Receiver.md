@@ -1,5 +1,3 @@
-## Connect a receiver
-
 One of the first things you should do is connect a receiver to the FC. Your FC has several UARTs, and each UART has an RX and a TX. A receiver needs to be connected to an RX and/or TX pad.
 * DSM2/DMSX/IBUS/TBS need to be connected to a free UART RX. 
 * SBUS also needs to be connected to a free UART RX. However, it's an inverted signal, so `set serialrx_inverted = ON` if you have an F7 processor. If you're using an F4, read [this](F4-and-Inverted-Signals).
