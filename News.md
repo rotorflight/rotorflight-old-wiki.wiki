@@ -1,3 +1,31 @@
+## Rotorflight firmware snapshot 20221010 is ready
+
+**NOTE!** This is a minor update for fixing a few very minor bugs
+
+- The Configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+- The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
+
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+
+Changes to the firmware:
+- Fix iterm_decay = 0 bug
+- Fix mixer saturation check
+- Don't log motor RPMs - it takes too much bandwidth
+
+Changes to the Configurator:
+- NW.js updated to 0.62.2
+- RPM Filter Notch Q parsing fixed on Gyro tab
+- Tail CW & CCW stop gain range changed to 25..250
+
+Changes to the Blackbox:
+- NOT RELEASED
+
+Changes to the LUA Scripts:
+- NOT RELEASED
+
+***
+
 ## Rotorflight firmware snapshot 20220912 is ready
 
 **NOTE!** This is a minor update for testing the BMI270 gyro. 
