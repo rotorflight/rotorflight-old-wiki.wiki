@@ -1,4 +1,4 @@
-## Rotorflight firmware snapshot 20221010 is ready
+## Rotorflight snapshot 20221010 is ready
 
 **NOTE!** This is a minor update for fixing a few very minor bugs
 
