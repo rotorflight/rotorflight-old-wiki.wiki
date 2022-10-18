@@ -12,7 +12,7 @@
 # Configuration
  - [Overview](Manual-Setup)
  - [Back-up and restore](Back-up-and-restore)
- - [Servo Wiring](Servo-Wiring)
+ - [Servo Wiring and adapter boards](Servo-Wiring)
  - [Custom Defaults](Custom-Defaults)
  - [Custom defaults remapping spreadsheet](Custom-defaults-remapping-spreadsheet)
  - [Receiver Setup](Setup-Receiver)
