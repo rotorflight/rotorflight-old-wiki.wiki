@@ -31,19 +31,43 @@ A neater way of accepting servo inputs is to use a "top hat" PCB designed for yo
 # Adapter boards
 The following boards can all be found https://github.com/pkaig/rotorflight-boards.
 
-* 16x16mm - 
+## 16x16mm - 
+This is a very compact board that has:
+* 5x 3pin headers for the motor/servos
+* 4 pin header for a receiver with telemetry
+* 2 pin header for BEC
+* Vbatt for flight pack voltage
 <img alt="16x16mm, pin header" src="https://github.com/pkaig/rotorflight-boards/blob/main/RF_16mm_2.54/RF_16mm_V1.0.png" height="400" />
 <img alt="16x16mm Top, pin header" src="https://github.com/pkaig/rotorflight-boards/blob/main/RF_16mm_2.54/RF_16mm_Top.png" height="250" />
 
-* 20x20mm - Simple version
-<img alt="20x20mm - Simple, pin header" src="https://github.com/pkaig/rotorflight-boards/blob/main/RF_20mm_2.54%20-%20Simple/RF_20mm_Simple_V1.0.png" height="400" />
+## 20x20mm - Simple version
+* 5x 3pin headers for the motor/servos
+* 4 pin header for a receiver with telemetry
+* 2 pin header for BEC
+* Vbatt for flight pack voltage
+* 2x 3pin headers for Aux signals such as Openlarger 
+ <img alt="20x20mm - Simple, pin header" src="https://github.com/pkaig/rotorflight-boards/blob/main/RF_20mm_2.54%20-%20Simple/RF_20mm_Simple_V1.0.png" height="400" />
 <img alt="20x20mm Simple Top, pin header" src="https://github.com/pkaig/rotorflight-boards/blob/main/RF_20mm_2.54%20-%20Simple/RF_20mm_Top.png" height="250" />
 
-* 20x20mm -
+## 20x20mm -
+* 5x 3pin headers for the motor/servos
+* 4 pin header for a receiver with telemetry
+* 2 pin header for BEC
+* Vbatt for flight pack voltage
+* 2x 3pin headers for Aux signals such as Openlarger
+* 2x extra signals as required. Maybe GPS in future?
 <img alt="20x20mm - pin header" src="https://github.com/pkaig/rotorflight-boards/blob/main/RF_20mm_2.54/RF_20mm_V1.0.png" height="400" />
 <img alt="20x20mm Top, pin header" src="https://github.com/pkaig/rotorflight-boards/blob/main/RF_20mm_2.54/RF_20mm_Top.png" height="250" />
 
-* 32x32mm -
+## 30x30mm -
+* 4x 3pin headers for the motor/servos
+* M1 4 pin header with telemetry
+* 4 pin header for a receiver with telemetry
+* 2 hole header for XT30 for BEC.
+* Vbatt for flight pack voltage
+* 2x 4pin headers for full UARTS as required
+* 2x 3pin headers
+
 <img alt="30x30mm - pin header" src="https://github.com/pkaig/rotorflight-boards/blob/main/RF_30.5mm/RF_30.5mm.png" height="400" />
 <img alt="30x30mm Top, pin header" src="https://github.com/pkaig/rotorflight-boards/blob/main/RF_30.5mm/RF_30.5mm_Top.png" height="250" />
 
