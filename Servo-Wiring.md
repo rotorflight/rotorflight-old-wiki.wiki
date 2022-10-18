@@ -14,7 +14,10 @@ Next, using some hookup wire, solder wires to each of the control pins, as well 
 
 You may wish to use a cable tie to secure the loom together, alternatively you can carefully use CA to glue the connectors together and create a block.
 
-# "Top Hat" PCB
+# Rotorflight PCB's
+Adapter board and Top hat PCB's make for a very tidy install. There are many PCB fabrication workshops throughout the world (an example is https://jlcpcb.com). The following designs are provided in Greber file format which generally can be loaded to the manufacturers website, viewed and purchased. 
+ 
+## "Top Hat" PCB
 
 <img alt="Top hat servo board" src="/rotorflight/rotorflight/blob/master/images/top-hat.jpg" height="400" />
 <img alt="Top hat servo board" src="/rotorflight/rotorflight/blob/master/images/top-hat-wired.jpg" height="400" />
@@ -25,6 +28,22 @@ A neater way of accepting servo inputs is to use a "top hat" PCB designed for yo
 * 20x20mm, motorized tail: https://github.com/robhaswell/heli-servo-board-20mm
 * There is also a version with 5 servos and Futaba connectors, this can be printed with: https://github.com/robhaswell/heli-servo-board-20mm/blob/master/gerber-5-servos.zip
 
-Please note that ordering these PCBs can take up to 3 weeks, so a degree of planning or patience is required!
+# Adapter boards
+The following boards can all be found https://github.com/pkaig/rotorflight-boards.
 
-Once you have received your board, it is recommended that you wire up connectors for your servo control wires and power, so that the board can be removed from the flight controller without desoldering.
+* 16x16mm - 
+<img alt="16x16mm, pin header" src="https://github.com/pkaig/rotorflight-boards/blob/main/RF_16mm_2.54/RF_16mm_V1.0.png" height="400" />
+<img alt="16x16mm Top, pin header" src="https://github.com/pkaig/rotorflight-boards/blob/main/RF_16mm_2.54/RF_16mm_Top.png" height="250" />
+
+* 20x20mm - Simple version
+<img alt="20x20mm - Simple, pin header" src="https://github.com/pkaig/rotorflight-boards/blob/main/RF_20mm_2.54%20-%20Simple/RF_20mm_Simple_V1.0.png" height="400" />
+<img alt="20x20mm Simple Top, pin header" src="https://github.com/pkaig/rotorflight-boards/blob/main/RF_20mm_2.54%20-%20Simple/RF_20mm_Top.png" height="250" />
+
+* 20x20mm -
+<img alt="20x20mm - pin header" src="https://github.com/pkaig/rotorflight-boards/blob/main/RF_20mm_2.54/RF_20mm_V1.0.png" height="400" />
+<img alt="20x20mm Top, pin header" src="https://github.com/pkaig/rotorflight-boards/blob/main/RF_20mm_2.54/RF_20mm_Top.png" height="250" />
+
+* 32x32mm -
+<img alt="30x30mm - pin header" src="https://github.com/pkaig/rotorflight-boards/blob/main/RF_30.5mm/RF_30.5mm.png" height="400" />
+<img alt="30x30mm Top, pin header" src="https://github.com/pkaig/rotorflight-boards/blob/main/RF_30.5mm/RF_30.5mm_Top.png" height="250" />
+
