@@ -18,11 +18,11 @@ If possible, do this initial setup before installing servos to the frame. This m
 
     Set servo #1 position to -50%: `servo override 1 -500`
 
-- Adjust trim to center the arms
+- Adjust servo center to level the arms
 
     Force all servos to center: `servo override 0`
 
-    Adjust servo #1 trim to -10: `servo trim 1 -10 `
+    E.g. servo #1 arm is level at 1450us: `servo 1 1450 -500 500 500 0 0`
 
 - OPTIONAL: Check correct scale, 100% should give 60deg deflection, or 50% should give 30deg.
 
@@ -30,7 +30,7 @@ If possible, do this initial setup before installing servos to the frame. This m
 
     Measure deflection - adjust multiplier if needed:
 
-    Set scale to 490: `servo 1 1520 -500 500 490 -10 0`
+    Set scale to 490: `servo 1 1450 -500 500 490 0 0`
 
 - Install servos to the frame
 
@@ -42,7 +42,13 @@ If possible, do this initial setup before installing servos to the frame. This m
 
 - Check free movement range - adjust limits
 
-    Set limits to +/-400: `servo 1 1520 -400 400 -490 -10 0`
+    Set limits to +/-400: `servo 1 1450 -400 400 -490 0 0`
+
+- OPTIONAL: use servo trim to level the swashplate
+
+    Do this only if you don't have adjustable servo to swash linkages
+    
+    Set servo #1 trim to -30: `servo trim 1 -30 `
 
 - Save new settings
 
