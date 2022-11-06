@@ -1,3 +1,52 @@
+## Rotorflight Release 1.0.1 is ready!!!
+
+**NOTE!** All Rotorflight users are encouraged to update!
+
+This release is a bug-fix and feature update to the 1.0.0 release in May 2022.
+
+- The Configurator is available for download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The Blackbox is available for download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+- The Transmitter LUA scripts are available for download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
+
+### Changes since 1.0.0
+
+Changes to the Firmware:
+
+- Collective to Pitch (Elevator) pre-compensation added (CLI only)
+- Swash phase setting added (CLI only)
+- ICM42688P gyro support added
+- BMI270 gyro support added
+- OSR4 mode added for BMI270
+- Extra blackbox headers added
+- Tail idle fixed in early spool up
+- iterm_decay = 0 bug fixed
+- Mixer saturation bug fixed
+- Yaw CW/CCW stop gain range extended to 25..250
+- Motor PWM rate range extended to 50..480
+- RC interpolation disabled
+- Absolute control disabled
+
+Changes to the Configurator:
+
+- Node upgraded to 16.5.1
+- NW.js upgraded to 0.62.2
+- New adjustment functions added to match the firmware
+- Yaw stop gain range changed to match the firmware
+- RPM Filter Q value parsing fixed in the Gyro tab
+- Version info display fixed in the Flasher
+
+Changes to the Blackbox:
+
+- Node upgraded to 16.5.1
+- NW.js upgraded to 0.62.2
+- Servo graph range extended to 0..2200
+
+Changes to the LUA Scripts:
+
+- Latest updates merged from Betaflight
+
+***
+
 ## Rotorflight snapshot 20221010 is ready
 
 **NOTE!** This is a minor update for fixing a few very minor bugs
