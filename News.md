@@ -2,7 +2,7 @@
 
 **NOTE!** All Rotorflight users are encouraged to update!
 
-This release is a bug-fix and feature update to the 1.0.0 release in May 2022.
+This release is a bug-fix and feature update to the 1.0.0 release in June 2022.
 
 - The Configurator is available for download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
 - The Blackbox is available for download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
