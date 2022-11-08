@@ -5,6 +5,7 @@ This page collects the hardware requirements for FC design for Rotorflight.
 Three servos are required for cyclic.
 
 The servo pins should be selected so that they are on the same timer.
+DMA is not required for servos, but the pins should have it available if anybody wants to use them for motors.
 
 The servo header is a 3-pin JST. It's common to have all servo headers side-by-side, as a 3x3 or 4x3 block.
 
@@ -13,7 +14,7 @@ The servo header is a 3-pin JST. It's common to have all servo headers side-by-s
 The tail servo pin should be selected so that it can be configured to the same timer as the cyclic servos,
 or on another timer for motor use.
 
-The servo header is a 3-pin JST, or 4-pin with telemetry input.
+The servo header is a 3-pin JST.
 
 # Main ESC (motor)
 
