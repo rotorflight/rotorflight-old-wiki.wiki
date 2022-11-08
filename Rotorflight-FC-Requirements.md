@@ -68,8 +68,17 @@ It can be provided on a multi-function port, with the pin selected so that it ca
 
 The physical connector can be a 3-pin JST.
 
-
 # SWD
 
 It is preferred to have SWD pins PA13 and PA14 exposed on test pads, along with GND and +3.3V test pads.
+
+
+# VX Power Bus
+
+The servos are powered from the BEC, which can be a separate device, or be integrated in the ESC.
+
+The ESC headers and servo headers are usually side-by-side, with the center (VX) pins connected.
+
+It is also possible to have an extra connector (XT30) for the VX input, for large helis.
+
 
