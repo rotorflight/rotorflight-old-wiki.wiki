@@ -1,6 +1,6 @@
-This page collects the hardware requirements for FC design for Rotorflight.
+This page collects the hardware requirements for an FC design for Rotorflight.
 
-## Cyclic Servos (3)
+## Cyclic Servos
 
 Three servos are required for cyclic.
 
