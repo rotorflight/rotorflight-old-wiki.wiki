@@ -7,43 +7,39 @@ Three servos are required for cyclic.
 The servo pins should be selected so that they are on the same timer.
 DMA is not required for servos, but the pins should have it available if anybody wants to use them for motors.
 
-The servo header is a 3-pin JST. It's common to have all servo headers side-by-side, as a 3x3 or 4x3 block.
+The servo header is a standard 3-pin JST. It's common to have all servo headers side-by-side, as a 3x3 or 4x3 block.
 
 ## Tail servo / Tail ESC (motor)
 
 The tail servo pin should be selected so that it can be configured to the same timer as the cyclic servos,
-or on another timer for motor use.
+or on another timer for motor use. For motor use, DMA must be available without conflicts.
 
-The servo header is a 3-pin JST.
+## Main ESC/motor
 
-## Main ESC (motor)
+Main ESC/motor pin should be selected so that it can be configured to the same timer as the tail ESC/motor.
+The ESC/motor pins must have DMA available without conflicts.
 
-Main motor pin should be selected so that it can be configured to the same timer as the tail motor.
-The motor pins should have DMA available without conflicts.
-
-The motor header is a 3-pin JST, or 4-pin with telemetry input.
+The ESC/motor header is a 3-pin JST.
 
 ## ESC telemetry
 
 The ESC telemetry pin can be any UART Rx.
 
-If a combined ESC telemetry and RPM input pin is preferred, then the pin should be selected so that it can act as a UART Rx, or a Timer input. A 32bit timer is preferred for the RPM input. TIM2 and TIM5 are such timers. For example, PA1 and PA3 are suitable pins.
+If a combined ESC telemetry and RPM input pin is preferred, then the pin should be selected so that it can act as a UART Rx, and a timer input.
 
-Physically the telemetry pin can be the fourth pin on the motor JST header. Or on a separate 3-pin header.
+The alternatives for the main ESC + telemetry headers are:
 
-Larger ESCs usually have two three-way wires, GND-VX-PWM and GND-VX-TELE, for doubling the current capacity from the BEC.
-Smaller ESCs can have GND-VX-PWM and TELE, or just GND-PWM-TELE.
-
-The alternatives for the main ESC header are:
-
-- 1x4 GND-VX-PWM-TELE
-- 2x3 GND-VX-PWM and GND-VX-TELE
-- 1x3 GND-VX-PWM (telemetry on a generic UART socket)
+- 2x3 GND-VX-PWM and GND-VX-TELE/RPM
+- 1x3 GND-VX-PWM + telemetry on a generic UART socket
 
 ## RPM input
 
 The RPM input requires a free timer. The timer can't be shared with other functions.
+
 This is the same requirement as the LED strip has on Betaflight FCs.
+
+A 32-bit timer is preferred for the RPM input. TIM2 and TIM5 are such timers.
+
 
 ## UARTs
 
@@ -64,21 +60,27 @@ This is optional, as most people use Rotorflight with other Rx systems.
 
 Led strip is optional, but a nice-to-have feature.
 
-It can be provided on a multi-function port, with the pin selected so that it can be used as LED-STRIP, CAMERA-CONTROL, RPM input, extra servo or motor, etc.
+It can be provided on a multi-function JST header, with the pin selected so that it can be used as LED-STRIP, CAMERA-CONTROL, RPM input, extra servo or motor, etc.
 
-The physical connector can be a 3-pin JST.
+The physical connector could be a 3-pin JST, with GND-5V-SIGNAL.
 
 ## SWD
 
-It is preferred to have SWD pins PA13 and PA14 exposed on test pads, along with GND and +3.3V test pads.
+It is preferred to have SWD pins PA13 and PA14 exposed on test pads, along with GND and +3.3V pads.
 
 
 ## VX Power Bus
 
-The servos are powered from the BEC, which can be a separate device, or be integrated in the ESC.
+The servos are powered from the BEC, which can be a separate device, or part of the main ESC.
+On really small helis, the BEC can be in the FC too.
+
+Larger ESCs usually have two three-way wires, GND-VX-PWM and GND-VX-TELE, for doubling the current capacity from the BEC.
+Smaller ESCs can have GND-VX-PWM and TELE, or just GND-PWM-TELE.
 
 The ESC headers and servo headers are usually side-by-side, with the center (VX) pins connected.
+Typically the VX power is not used for anything else, as powering the servos makes it rather noisy and unreliable.
 
-It is also possible to have an extra connector (XT30) for the VX input, for large helis.
+If the VX power is used for powering the FC, care must be taken to protect the FC from voltage spikes and noise.
 
+For very large helis, it may be reasonable to have an extra connector (XT30) for the VX power input.
 
