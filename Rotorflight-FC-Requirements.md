@@ -1,5 +1,13 @@
 This page collects the hardware requirements for an FC design for Rotorflight.
 
+## Connections
+
+A helicopter Flight Controller typically have two kinds of connectors. The servo and motor connectors are on 3-pin headers, with 6V-8.4V power on the center pin. The power is usually provided by the BEC in the ESC. The other connectors are usually UARTS or multi-function connectors, with 5V power. Most commonly these are JST type connectors (XH,PA,GH,etc).
+
+It is also very common to have the motor/servo headers on one end of the FC, and the other connectors on the other.
+This helps to understand that the other side has BEC (>6V) voltage, and the other side has 5V.
+
+
 ## Cyclic Servos
 
 Three servos are required for cyclic.
@@ -72,7 +80,7 @@ It is preferred to have SWD pins PA13 and PA14 exposed on test pads, along with 
 ## VX Power Bus
 
 The servos are powered from the BEC, which can be a separate device, or part of the main ESC.
-On really small helis, the BEC can be in the FC too.
+On really small helis, the BEC can be in the FC too, or powered directly from the 1S battery.
 
 Larger ESCs usually have two three-way wires, GND-VX-PWM and GND-VX-TELE, for doubling the current capacity from the BEC.
 Smaller ESCs can have GND-VX-PWM and TELE, or just GND-PWM-TELE.
