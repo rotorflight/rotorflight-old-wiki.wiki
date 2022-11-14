@@ -1,5 +1,17 @@
 This page collects the hardware requirements for an FC design for Rotorflight.
 
+## Peripherals
+
+The following peripherals are required:
+
+- Gyro & ACC (SPI)
+- Barometer (I2C)
+- Blackbox (flash or SD card)
+- A power LED (on 3.3V)
+- Two LEDs on GPIOs
+- 5V regulator for external peripherals
+
+
 ## Connections
 
 A helicopter Flight Controller typically have two kinds of connectors. The servo and motor connectors are on 3-pin headers, with 6V-8.4V power on the center pin. The power is usually provided by the BEC in the ESC. The other connectors are usually UARTS or multi-function connectors, with 5V power. Most commonly these are JST type connectors (XH,PA,GH,etc).
@@ -80,7 +92,7 @@ It is preferred to have SWD pins PA13 and PA14 exposed on test pads, along with 
 ## VX Power Bus
 
 The servos are powered from the BEC, which can be a separate device, or part of the main ESC.
-On really small helis, the BEC can be in the FC too, or powered directly from the 1S battery.
+On really small helis, the BEC can be in the FC too, or everything can be powered directly from a 1S battery.
 
 Larger ESCs usually have two three-way wires, GND-VX-PWM and GND-VX-TELE, for doubling the current capacity from the BEC.
 Smaller ESCs can have GND-VX-PWM and TELE, or just GND-PWM-TELE.
@@ -91,4 +103,3 @@ Typically the VX power is not used for anything else, as powering the servos mak
 If the VX power is used for powering the FC, care must be taken to protect the FC from voltage spikes and noise.
 
 For very large helis, it may be reasonable to have an extra connector (XT30) for the VX power input.
-
