@@ -1,3 +1,16 @@
+## Rotorflight Configurator Snapshot 1.0.2-20221218 is ready!!!
+
+This snapshot is for a limited audience, to whoever is testing the Rotorflight specific Unified Configurations.
+
+- The Configurator is available for download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+
+### Changes since 1.0.1 Release
+
+- Use Rotorflight repo for unified configurations
+- Fix CLI scrollbar bug
+
+***
+
 ## Rotorflight Release 1.0.1 is ready!!!
 
 **NOTE!** All Rotorflight users are encouraged to update!
