@@ -84,10 +84,17 @@ It can be provided on a multi-function JST header, with the pin selected so that
 
 The physical connector could be a 3-pin JST, with GND-5V-SIGNAL.
 
+## Buzzer
+
+Lots of conditions are indicated with a buzzer beep. It would be very advantageous to have a built-int buzzer, or a socket for an external buzzer.
+
 ## SWD
 
 It is preferred to have SWD pins PA13 and PA14 exposed on test pads, along with GND and +3.3V pads.
 
+## DFU button
+
+There MUST be a bootloader DFU button on the PCB, preferably usable without opening any cases etc.
 
 ## VX Power Bus
 
