@@ -2,37 +2,36 @@ This page collects the hardware requirements for an FC design for Rotorflight.
 
 ## Peripherals
 
-The following peripherals are required:
+The following peripherals are mandatory
 
 - Gyro & ACC (SPI)
 - Barometer (I2C)
 - Blackbox (flash or SD card)
-- A power LED (on 3.3V)
-- Two LEDs on GPIOs
-- 5V regulator for external peripherals
+- LEDs (3.3V, GPIO)
+- DFU button
 
 
 ## Connections
 
 A helicopter Flight Controller typically have two kinds of connectors. The servo and motor connectors are on 3-pin headers, with 6V-8.4V power on the center pin. The power is usually provided by the BEC in the ESC. The other connectors are usually UARTS or multi-function connectors, with 5V power. Most commonly these are JST type connectors (XH,PA,GH,etc).
 
-It is also very common to have the motor/servo headers on one end of the FC, and the other connectors on the other.
-This helps to understand that the other side has BEC (>6V) voltage, and the other side has 5V.
+It is also very useful to have the motor/servo headers on one end of the FC, and the other connectors on the other.
+This helps to remember that the other side has BEC (>6V) voltage, and the other side has 5V.
 
 
 ## Cyclic Servos
 
 Three servos are required for cyclic.
 
-The servo pins should be selected so that they are on the same timer.
-DMA is not required for servos, but the pins should have it available if anybody wants to use them for motors.
+The servo pins should be selected so that they are _on the same timer_.
+DMA is not required for servos, but the pins should have it available for future purposes.
 
 The servo header is a standard 3-pin JST. It's common to have all servo headers side-by-side, as a 3x3 or 4x3 block.
 
 ## Tail servo / Tail ESC (motor)
 
 The tail servo pin should be selected so that it can be configured to the same timer as the cyclic servos,
-or on another timer for motor use. For motor use, DMA must be available without conflicts.
+or for motor use. For motor use, DMA and a timer must be available without conflicts.
 
 ## Main ESC/motor
 
@@ -65,7 +64,7 @@ A 32-bit timer is preferred for the RPM input. TIM2 and TIM5 are such timers.
 
 It is preferable to have as many UARTs available as possible.
 
-The physical connector can be (for example) JST GH with 4 pins [GND, 5V, RX, TX]
+The physical connector can be (for example) JST-GH with 4 pins [GND, 5V, RX, TX]
 
 If possible, one of the UART headers can be a shared UART/I2C header.
 
@@ -80,13 +79,11 @@ This is optional, as most people use Rotorflight with other Rx systems.
 
 Led strip is optional, but a nice-to-have feature.
 
-It can be provided on a multi-function JST header, with the pin selected so that it can be used as LED-STRIP, CAMERA-CONTROL, RPM input, extra servo or motor, etc.
-
-The physical connector could be a 3-pin JST, with GND-5V-SIGNAL.
+It can be provided on a multi-function header, with the pin selected so that it can be used as LED-STRIP, CAMERA-CONTROL, RPM input, extra servo or motor, etc.
 
 ## Buzzer
 
-Lots of conditions are indicated with a buzzer beep. It would be very advantageous to have a built-int buzzer, or a socket for an external buzzer.
+Lots of conditions are indicated with a buzzer beep. It would be very advantageous to have a built-int buzzer, or a socket for an external buzzer. With enough multi-purpose AUX sockets (UART/I2C/timer), buzzer can be connected to one of them too.
 
 ## SWD
 
@@ -94,7 +91,7 @@ It is preferred to have SWD pins PA13 and PA14 exposed on test pads, along with 
 
 ## DFU button
 
-There MUST be a bootloader DFU button on the PCB, preferably usable without opening any cases etc.
+There MUST be a bootloader DFU button on the PCB, preferably usable without opening the FC case.
 
 ## VX Power Bus
 
