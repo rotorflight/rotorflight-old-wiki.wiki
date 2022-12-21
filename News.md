@@ -1,3 +1,18 @@
+
+## Rotorflight Firmware Snapshot 4.2.14-20221221 is ready!
+
+This snapshot is fixing the bugs found since the previous release.
+
+This firmware is available directly in the Configurator Flasher.
+
+### Changes since 4.2.13 Release
+
+- Save settings after disarm, if changed with the Adjustment Functions
+
+- Don't scale D-term with tail stop gains
+
+***
+
 ## Rotorflight Configurator Snapshot 1.0.2-20221218 is ready!!!
 
 This snapshot is for a limited audience, to whoever is testing the Rotorflight specific Unified Configurations.
