@@ -1,4 +1,4 @@
-This walk-through shows you how you can configure your K110 with a brushless tail and a Play F4 FC. You can follow it for other brushless tail helicopters as well, but then you'll need another FC/ESC.
+This walk-through shows you how you can configure your K110 with a brushless tail and a Play F4 FC. You can follow it for other brushless tail helicopters as well if the ESC supports BLHeli_S or BLHeli_32.
 
 The Play F4 is an F4 based FC with a built in BLHeli_S 5A 4-in-1 ESC. 5A is not much, but it will fly OK with not too much power. On tail I'm using an Emax 0802 19000KV motor that brings loads of tail authority.
 
