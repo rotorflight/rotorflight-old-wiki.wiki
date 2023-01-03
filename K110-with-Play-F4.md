@@ -111,6 +111,8 @@ This was the result.
 
 This is also a good moment to set 0deg collective. Set all angles to 0deg, attach rotor blades, fold them both backwards and adjust linkages till swash is level and collective is 0deg.
 
+Note: if your helicopter has fixed length linkages, your swash plate should be more or less level. Use servo *Trim* to set 0 collective. In this case the trim value should be the same for all servos. However, you might need different trim values for each servo if your swash isn't level.
+
 # Configure the Mixer
 
 The K110 has a main and a tail motor and uses a [120deg 3-servo CP swash](https://github.com/rotorflight/rotorflight/wiki/CLI-Mixer-Setup#120deg-3-servo-cp-swash). Go to the *Mixer* tab and configure the rotors like this:
