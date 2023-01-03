@@ -30,7 +30,7 @@ save
 
 Go to the *Configuration* tab. 
 * Give the heli a *Craft name*. 
-* Set *PID loop frequency* to *4.00 kHz*. 
+* Set *PID loop frequency* to *2.67 kHz*. 
 * Enable the features *Governor* and *RPM Filter* and disable the others.
 * Set *Roll Degrees* to 180.
 * Set *Yaw Degrees* to 135. 
