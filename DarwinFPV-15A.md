@@ -10,16 +10,22 @@ There are three options for the Darwin 15A.
  
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/DarwinFPV-15A/DARWIN15A(a).png" width=390></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/DarwinFPV-15A/DARWIN15A(a).png)
 
+[MTKS DARWIN15A(a) config file](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/DarwinFPV-15A/MTKS-DARWIN15A_a.config)
+
 ## MTKS-DARWIN15A_b
  
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/DarwinFPV-15A/DARWIN15A(b).png" width=390></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/DarwinFPV-15A/DARWIN15A(b).png)
+
+[MTKS DARWIN15A(b) config file](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/DarwinFPV-15A/MTKS-DARWIN15A_b.config)
 
 ## MTKS-DARWIN15A_c
  
 [<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/DarwinFPV-15A/DARWIN15A(c).png" width=390></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/DarwinFPV-15A/DARWIN15A(c).png)
 
+[MTKS DARWIN15A(c) config file](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/DarwinFPV-15A/MTKS-DARWIN15A_c.config)
+
 ## Darwin 15A hardware configuration settings
-The Darwin 15A uses the Betaflight Maytek411 custom defaults file. This has been modified for Rotorflight and is called MTKS-DARWIN15A_a.config, MTKS-DARWIN15A_b.config or MTKS-DARWIN15A_c.config [[custom defaults repository | https://github.com/rotorflight/rotorflight-targets/tree/master/configs]]. Select the MTKS-DARWIN15A board from the dropdown before flashing rotorflight. After loading "load custom defaults" to configure your hardware (e.g. Servo pins, motor pins, timers, DMA etc).   
+The Darwin 15A uses the Betaflight Maytek411 custom defaults file. Select the MTKS-MATEKF411 board from the dropdown before flashing rotorflight. After loading "load custom defaults" to configure your hardware. Then from the CLI, load your chosen layout file from above (a, b or c). This will configure your Motors and servos (e.g. Servo pins, motor pins, timers, DMA etc).   
 
 ## Darwin 15A Heli Specific Configuration Examples
 ## K110?? (Links to Diff's)
