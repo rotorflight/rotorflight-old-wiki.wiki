@@ -101,7 +101,7 @@ timer B07 AF2
 - Go to the *Servos* tab, set the *Servo update rate* to 333 and click *Save*.
 - Reverse servo 3 and click *Save*.
 - Connect a lipo to the FC and enable *Servo Override* for servo 1, 2 and 3.
-- Level the servo arms by adjusting *Center*. Start with a small value, like `50` and press *Enter*. Reverse sign if the servo moves in the wrong direction. Click *Save*.
+- Level the servo arms by adjusting *Center*. Start with a small change, like `50`. Click *Save*.
 - Now specify an angle of `30` for servo #1 under *Servo Override* and press enter. Servo 1 should now move to 30deg. If it's less, increase the *Rate* for that servo. If it's more, decrease it. Repeat for the other two servos.
 - You can limit or extend the servo movement range by adjusting *Min* or *Max*. Do this only if there's a mechanical issue, like servo binding. Use the mixer to limit roll/pitch/collective.
 
