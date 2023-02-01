@@ -178,7 +178,7 @@ JST 3-pin headers pointing outwards, all with VX power.
 |      |      |      |
 | GND  | VX   | M1   |
 | GND  | VX   | TELE |
-| GND  | VX   | RPM  |
+| GND  | VX   | RX   |
 
 
 
@@ -222,6 +222,8 @@ The STM32 pin selection and resoure allocation could be done like this.
 | UART6 Tx      | PC6    | T8Ch1 ||| T8 only when BitBang not used |
 | UART6 Rx      | PC7    | T8Ch2 ||| T8 only when BitBang not used |
 |               |        |
+| RECEIVER      | PC10   |||| Optional: dedicated receiver port |
+|               |        |
 | LED STRIP     | PA8    |||| Optional: dedicated LED strip |
 |               |        |
 | NSS1          | PA4    |||| Gyro SPI NSS |
@@ -257,7 +259,7 @@ The STM32 pin selection and resoure allocation could be done like this.
 | Free          | PC4    |
 | Free          | PC8    |
 | Free          | PC9    |
-| Free          | PC10   |
+| Free          | PC10   |||| Free if receiver port not used |
 | Free          | PC11   |
 | Free          | PC12   |||| Free if Tx5 not used |
 | Free          | PC13   |||| Free if Beeper not used |
