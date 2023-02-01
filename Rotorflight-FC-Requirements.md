@@ -4,7 +4,7 @@ This page collects the hardware requirements for a Flight Controller design for 
 
 Rotorflight is based on Betaflight, and thus has the same basic requirements for the hardware.
 
-Please read the Design Guidelines for [Betaflight](https://github.com/betaflight/betaflight/blob/master/docs/Manufacturer%20Design%20Guidelines.md)
+Please read the Design Guidelines for [Betaflight](https://github.com/betaflight/betaflight/blob/4.4.0-RC5/docs/Manufacturer%20Design%20Guidelines.md)
 first.
 
 ## Features
@@ -204,10 +204,10 @@ The STM32 pin selection and resoure allocation could be done like this.
 | Servo1        | PB4    |
 | Servo2        | PB5    |
 | Servo3        | PB0    |
-| Servo4        | PB1    |||| Fourth cyclic servo |
-| Motor1        | PB6    |||| Main motor          |
-| Motor2/Servo  | PB7    |||| Tail motor / servo  |
-| RPM           | PA15   |||| Optional: dedicated RPM input |
+| Servo4        | PB1    |||| Optional: Fourth cyclic servo |
+| Tail          | PB3    |||| Tail servo or ESC |
+| Motor1        | PB6    |||| Main motor |
+| Motor2        | PB7    |||| Optional: Second motor |
 |               |        |
 | UART1 Tx      | PA9    | T1Ch3 ||| LEDs, Camera Control |
 | UART1 Rx      | PA10   | T1Ch2 ||| LEDs, Camera Control |
@@ -228,7 +228,7 @@ The STM32 pin selection and resoure allocation could be done like this.
 | SCK1          | PA5    |||| Gyro SPI SCK |
 | MISO1         | PA6    |||| Gyro SPI MISO |
 | MOSI1         | PA7    |||| Gyro SPI MOSI |
-| GEXTI         | PB2    |||| Gyro INT (PA8,PA15,PB3 if free) |
+| GEXTI         | PA15   |||| Gyro INT |
 |               |        |
 | NSS2          | PB12   |||| FLASH SPI NSS |
 | SCK2          | PB13   |||| FLASH SPI SCK |
@@ -243,9 +243,9 @@ The STM32 pin selection and resoure allocation could be done like this.
 | ADC3          | PC2    |||| Extra ADC input |
 | ADC4          | PC3    |||| Extra ADC input |
 |               |        |
-| LED1          | PC13   |||| Green status LED1  |
-| LED2          | PC14   |||| Red status LED2 |
-| BEEPER        | PC15   |||| Optional buzzer |
+| BEEPER        | PC13   |||| Optional: buzzer |
+| LED1          | PC14   |||| Green status LED1 |
+| LED2          | PC15   |||| Red status LED2 |
 |               |        |
 | USB DM        | PA11   |||| USB data- |
 | USB DP        | PA12   |||| USB data+ |
@@ -253,13 +253,12 @@ The STM32 pin selection and resoure allocation could be done like this.
 | SWDIO         | PA13   |||| Debugger test pad |
 | SWCLK         | PA14   |||| Debugger test pad |
 |               |        |
-| Free          | PA8    |||| Free if no dedicated LED strip |
-| Free          | PA15   |||| Free if no dedicated RPM input |
-| Free          | PB3    |
+| Free          | PB2    |
 | Free          | PC4    |
 | Free          | PC8    |
 | Free          | PC9    |
 | Free          | PC10   |
 | Free          | PC11   |
 | Free          | PC12   |||| Free if Tx5 not used |
+| Free          | PC13   |||| Free if Beeper not used |
 |               |        |
