@@ -12,17 +12,16 @@ first.
 The following features and peripherals are mandatory:
 
 - Gyro & ACC
-- Barometer
 - Blackbox (flash chip or SD card)
-- Indicator LEDs (Power, GPIOs)
+- Indicator LEDs (Power, GPIO)
 - DFU button
 - USB socket
-- Regulated +5V for external devices (GPS, Compass, LED strips, etc.)
+- Regulated +5V for external devices (RPM sensor, GPS, Compass, LED strips, etc.)
 - Voltage sensor (ADC) for Vx and +5V
 
 Optional peripherals and features:
 
-- Buzzer (onboard or external)
+- Barometer
 - Extra voltage/current sensors (ADC)
 
 
@@ -122,19 +121,14 @@ Note! The external I2C can't be shared with the internal barometer, as this woul
 
 An external GPS connects to any of the UART (multi-function) headers.
 
+If a GPS specific header is preferred, a 6-pin socket with [GND,SDA,SCL,TX,RX,5V] can be added.
+(Pixhawk compatible)
+
 ### LED STRIP
 
 The LED strip requires a GPIO pin with a timer and DMA capability.
 
 It can be provided on one of the multi-function headers.
-
-### Buzzer
-
-Lots of conditions are indicated with a buzzer beep.
-
-The buzzer can be controlled by a plain GPIO, or a PWM (servo) output.
-
-A buzzer can be connected to any one of the multi-function headers.
 
 
 ## Other Features
