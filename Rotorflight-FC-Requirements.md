@@ -87,12 +87,13 @@ Possible functions for the AUX headers are:
 - Camera control
 - Voltage measurement (ADC)
 
+The physical connector should be 4-pin JST-GH [GND, 5V, RX, TX], or other JST style polarised connector.
+
 
 ### UARTs
 
 It is preferable to have as many UARTs available as possible.
 
-The physical connector should be  4 pin JST-GH [GND, 5V, RX, TX]
 
 ### Receiver
 
@@ -128,18 +129,19 @@ If a GPS specific header is preferred, a 6-pin socket with [GND,SDA,SCL,TX,RX,5V
 
 The LED strip requires a GPIO pin with a timer and DMA capability.
 
-It can be provided on one of the multi-function headers.
+It can be provided on one of the multi-function header (shared with UART etc.)
 
 
 ## Other Features
+
+### Boot/DFU button
+
+There MUST be a bootloader DFU button on the PCB, accessible _without_ opening the FC case.
 
 ### SWD
 
 It is preferred to have SWD pins PA13 and PA14 exposed on test pads, along with GND and +3.3V pads.
 
-### DFU button
-
-There MUST be a bootloader DFU button on the PCB, accessible _without_ opening the FC case.
 
 ## Power
 
@@ -149,14 +151,115 @@ Most internal components require 3.3V power. It is preferred to have a separate 
 
 The system is usually powered from a VX Power bus, but a small heli version could be powered directly from the battery. If the FC has a 5V LDO, the minimum voltage for the VX bus is likely around 6V.
 
-### VX Power Bus
+### Servo Power / VX
 
 The servos are powered from the BEC, which can be a separate device, or part of the main ESC.
 
 On really small helis, the BEC can be integrated in the FC, or everything can be powered directly from a 1S battery.
 
-Larger ESCs usually have two three-way wires, for doubling the current capacity from the BEC.
+Larger ESCs usually have two pairs of BEC power wires, for doubling the current capacity. The FC should have power inputs for both.
 
-For very large helis, it may be reasonable to have an extra connector (XT30) for the VX power input.
+For very large helis, it may be reasonable to have a separate connector (XT30) for the VX power input.
 
 
+## AN EXAMPLE FC DESIGN
+
+
+### Servos and Motors
+
+JST 3-pin headers pointing outwards, all with VX power.
+
+| Pin1 | Pin2 | Pin3 |
+| ---- | ---- | ---- |
+| GND  | VX   | S1   |
+| GND  | VX   | S2   |
+| GND  | VX   | S3   |
+| GND  | VX   | ST/M2 |
+|      |      |      |
+| GND  | VX   | M1   |
+| GND  | VX   | TELE |
+| GND  | VX   | RPM  |
+
+
+
+### AUX Connectors
+
+JST GH 4-pin connectors, pointing upwards. Up to 5 connectors.
+
+| Pin1 | Pin2 | Pin3 | Pin4 |
+| ---- | ---- | ---- | ---- |
+| GND  | 5V   | RX1  | TX1  |
+| GND  | 5V   | RX2  | TX2  |
+| GND  | 5V   | RX3  | TX3  |
+| GND  | 5V   | RX4  | TX4  |
+| GND  | 5V   | RX5  | TX5  |
+
+
+### Resource Allocation
+
+The STM32 pin selection and resoure allocation could be done like this.
+
+| Function      | PIN    | ALT1    | ALT2   | ALT3   | Notes              |
+| ------------- | ------ | ------- | ------ | ------ | -------------------|
+| Servo1        | PB4    |
+| Servo2        | PB5    |
+| Servo3        | PB0    |
+| Servo4        | PB1    |||| Fourth cyclic servo |
+| Motor1        | PB6    |||| Main motor          |
+| Motor2/Servo  | PB7    |||| Tail motor / servo  |
+| RPM           | PA15   |||| Optional: dedicated RPM input |
+|               |        |
+| UART1 Tx      | PA9    | T1Ch3 ||| LEDs, Camera Control |
+| UART1 Rx      | PA10   | T1Ch2 ||| LEDs, Camera Control |
+| UART2 Tx      | PA2    | T2Ch3 | T5Ch3 | ADC2 | RPM, ADC, LEDs |
+| UART2 Rx      | PA3    | T2Ch4 | T5Ch4 | ADC3 | RPM, ADC, LEDs |
+| UART3 Tx      | PB10   | I2C2  | T2Ch3 || Compass, RPM, LEDs |
+| UART3 Rx      | PB11   | I2C2  | T2Ch4 || Compass, RPM, LEDs |
+| UART4 Tx      | PA0    | T2Ch1 | T5Ch1 | ADC0 | RPM, ADC, LEDs |
+| UART4 Rx      | PA1    | T2Ch2 | T5Ch2 | ADC1 | RPM, ADC, LEDs |
+| UART5 Tx      | PC12   |||| Not used with ESC telemetry |
+| UART5 Rx      | PD2    |||| Dedicated ESC Telemetry |
+| UART6 Tx      | PC6    | T8Ch1 ||| T8 only when BitBang not used |
+| UART6 Rx      | PC7    | T8Ch2 ||| T8 only when BitBang not used |
+|               |        |
+| LED STRIP     | PA8    |||| Optional: dedicated LED strip |
+|               |        |
+| NSS1          | PA4    |||| Gyro SPI NSS |
+| SCK1          | PA5    |||| Gyro SPI SCK |
+| MISO1         | PA6    |||| Gyro SPI MISO |
+| MOSI1         | PA7    |||| Gyro SPI MOSI |
+| GEXTI         | PB2    |||| Gyro INT (PA8,PA15,PB3 if free) |
+|               |        |
+| NSS2          | PB12   |||| FLASH SPI NSS |
+| SCK2          | PB13   |||| FLASH SPI SCK |
+| MISO2         | PB14   |||| FLASH SPI MISO |
+| MOSI2         | PB15   |||| FLASH SPI MOSI |
+|               |        |
+| SCL1          | PB8    |||| Internal baro SCL |
+| SDA1          | PB9    |||| Internal baro SDA |
+|               |        |
+| ADC1          | PC0    |||| Vx ADC input |
+| ADC2          | PC1    |||| 5V ADC input |
+| ADC3          | PC2    |||| Extra ADC input |
+| ADC4          | PC3    |||| Extra ADC input |
+|               |        |
+| LED1          | PC13   |||| Green status LED1  |
+| LED2          | PC14   |||| Red status LED2 |
+| BEEPER        | PC15   |||| Optional buzzer |
+|               |        |
+| USB DM        | PA11   |||| USB data- |
+| USB DP        | PA12   |||| USB data+ |
+|               |        |
+| SWDIO         | PA13   |||| Debugger test pad |
+| SWCLK         | PA14   |||| Debugger test pad |
+|               |        |
+| Free          | PA8    |||| Free if no dedicated LED strip |
+| Free          | PA15   |||| Free if no dedicated RPM input |
+| Free          | PB3    |
+| Free          | PC4    |
+| Free          | PC8    |
+| Free          | PC9    |
+| Free          | PC10   |
+| Free          | PC11   |
+| Free          | PC12   |||| Free if Tx5 not used |
+|               |        |
