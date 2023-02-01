@@ -1,112 +1,266 @@
-There has been lots of talk about creating a Flight Controller design especially for Rotorflight.
+This page collects the hardware requirements for a Flight Controller design for Rotorflight.
 
-While this is a great idea, there are a few things to consider before firing up your favourite CAE tool.
+## General
 
-## Background
+Rotorflight is based on Betaflight, and thus has the same basic requirements for the hardware.
 
-One of the key targets of Rotorflight is the ability to use affordable drone flight controllers with helicopters.
-Even with the current chip shortage, the market is saturated with fully loaded FCs with very little money.
-All these FCs have far more features than a typical FBL gyro has.
+Please read the Design Guidelines for [Betaflight](https://github.com/betaflight/betaflight/blob/4.4.0-RC5/docs/Manufacturer%20Design%20Guidelines.md)
+first.
 
-Rotorflight is based on [Betaflight](https://github.com/betaflight), and thus can use most of the FCs designed for it.
-By using the Betaflight hardware 'platform', Rotorflight project has been able to replace only the flight stabilisation and 
-control features, while leaving the hardware drivers as-is. In fact, there are no hardware developers currently 
-in the RF project. We simply don't do any hardware support at all. This allows us to dedicate our time to heli specific features.
+## Features
 
-## Issues with Drone FCs
+The following features and peripherals are mandatory:
 
-The drone FCs are designed for multirotors, and thus are not an exact match for helicopter use.
+- Gyro & ACC
+- Blackbox (flash chip or SD card)
+- Indicator LEDs (Power, GPIO)
+- DFU button
+- USB socket
+- Regulated +5V for external devices (RPM sensor, GPS, Compass, LED strips, etc.)
+- Voltage sensor (ADC) for Vx and +5V
 
-Some work is needed to decide how the available pins are used (remapping) and generally 
-how the FC and the whole helicopter is wired. This is more work than required with a typical FBL gyro.
+Optional peripherals and features:
 
-Also, the drone FC form factor differs from a typical FBL gyro. Rather than having pin headers, they
-usually just have solder pads. Some kind of adapter board or pin header is needed for connecting the 
-servos and motors etc.
-
-Finally, the FCs never come with a case, so finding or designing a case may be needed.
+- Barometer
+- Extra voltage/current sensors (ADC)
 
 
-## Requirements for a heli FC
+## Connectors
 
-A new design for helicopters should consider these requirements:
+A helicopter Flight Controller typically have two kinds of connectors. The servo and motor connectors are on 3-pin JST headers, with 6V-8.4V power on the center pin. The power is usually provided by a BEC in the ESC. The other connectors are usually UARTs or multi-function connectors, with 5V power. Most commonly these are JST type connectors (XH,PA,GH,etc).
 
-- Pin headers for
-  - 4 servos and motor(s)
-  - receiver (4 pins needed with many modern receivers)
-  - 2-3 UART headers for peripherals (Logger, GPS, Bluetooth)
-  - I2C header (maybe shared with one of the UART headers above)
-  - ESC telemetry (possibly an extra pin in the motor header)
-  - RPM sensor header
-  - Buzzer (highly suggested - lots of errors are indicated with beeps)
-  - LED lights (Very nice to have)
-  - ADC input header (measuring voltages and currents)
-- Can run from external BEC or main battery
-- SD Card or Flash chip for Blackbox
-- Compatible with case or grommet mount
-- PLUS all the usual stuff on every FC
+It is also very useful to have the motor/servo headers on one end of the FC, and the other connectors on the other.
+This helps to remember that the other side has BEC (>6V) voltage, and the other side has 5V.
 
+## Servo and Motor Outputs
 
-## Compatibility
+### Cyclic Servos
 
-For a new FC design to be compatible with Rotorflight, it has to be supported by Betaflight.
-Without going into the hardware details, this means using only components that have existing support in BF.
-There is very little hope getting the Rotorflight project to add hardware support for any new components. 
-We simply don't have the experience to do it.
+Three servos are required for cyclic.
 
-For reference, Betaflight has a large database of [configuration files](https://github.com/betaflight/unified-targets) 
-that detail the important hardware choices and configurations. The safest bet would be to use an existing configuration, 
-and just design a new form factor around it.
+The servo pins should be selected so that they are _on the same timer_.
+DMA is not required for servos, but the pins should have it available for future use.
 
-## Target group
+The servo header is a standard 3-pin JST. It's common to have the cyclic servo headers side-by-side, as a 3x3 block.
 
-Rotorflight users are generally coming from two very different backgrounds: existing helicopter pilots, and multirotor pilots.
-Understandably, heli pilots would compare Rotorflight FC to the existing commercial FBL gyros, while multirotor pilots
-would compare to drone Flight Controllers, including Betaflight itself.
+### Tail servo / ESC
 
-The existing FBL gyros are far simpler than drone FCs, and thus the expectation from heli pilots is likely a more basic design.
-Likely no barometer, no compass, no GPS, no LED lights, no buzzers, etc. On the other hand, these features are standard in drone FCs.
+The tail servo pin should be selected so that it is on a different timer than the cyclic servos. For ESC/motor use, DMA must also be available without conflicts (refer to BF documentation).
 
-Then there is the question about size. Many Rotorflight pilots are flying micros, like OMP M1 and M2. These would require a very small
-flight controller, likely with integrated ESCs. On the other end, some people are using Rotorflight on 700 size helicopters, with 12S power systems and separate BECs, etc.
+The tail servo / ESC header is a 3-pin JST.
 
-Evidently, one design really can't satisfy all these user groups and use cases.
+### Main ESC
 
-Considering all this, the market for one specific design becomes even smaller.
+Main ESC/motor pin should be selected so that it can be configured to the same timer as the tail ESC/motor.
+The ESC/motor pins must have DMA available without conflicts. The pin and timer selection should allow BITBANG DSHOT.
 
-## Pricing
+The ESC/motor header is a 3-pin JST.
 
-If a new design are planned to be sold, there may be an issue with the pricing.
+### ESC telemetry / RPM
 
-Nearly all multirotor flight controllers are manufactured in China. The fact is, it is not possible to compete with them, especially with very low volume products. Any new design, simple or not, would likely cost more than the existing China made flight controllers.
+The ESC telemetry pin can be an Rx on any UART.
 
-For any new FC design to be attractive, we think the price should not exceed $100 USD. The best Betaflight flight controllers fall into this price bracket. Like the superb Mateksys [H743-WLITE](http://www.mateksys.com/?portfolio=h743-wlite).
+If a combined ESC telemetry and RPM input pin is preferred, then the pin should be selected so that it can act as a UART Rx, and a timer input.
+
+The RPM input requires a free timer. The timer can't be shared with other functions.
+Only one RPM input can be connected to any one timer.
+
+A 32-bit timer is preferred for the RPM input. TIM2 and TIM5 are such timers.
+
+The ESC telemetry/RPM header is a 3-pin JST, usually next to the main ESC header:
 
 
-## Other advice
+## AUX Connections
 
-Electronics hardware design can be an error prone process. Lots of FCs in the market have had issues and bugs. Some of them are already on their third or fourth iteration, and are finally becoming trustworthy. The same kind of issues can be expected with any new design, especially if made by someone who's not a professional in the field.
+The AUX connection headers are for any extra peripherals.
 
-This will add extra burden of making prototype batches, testing and fixing, and so on.
+The AUX headers are primarily for UARTs, but because of the STM32 flexibility, they can be configured for other functions too.
+
+Possible functions for the AUX headers are:
+
+- UART
+- I2C
+- RPM input
+- LED strip
+- Extra PWM (servo) output
+- Extra Dshot (motor) output
+- Camera control
+- Voltage measurement (ADC)
+
+The physical connector should be 4-pin JST-GH [GND, 5V, RX, TX], or other JST style polarised connector.
 
 
-## Reference Design
+### UARTs
 
-It may be unfeasible to start producing and selling Rotorflight FCs by ourselves.
-
-However, someone else may find this feasible, and it would help them massively to get started
-if we had a _reference design_. I.e. the schematics for the FC, with all the hard choices
-readily made. 
-
-As it doesn't have to be a final functional product, many details can be left out.
-What should be included are the things that matter with the compatibility and such.
+It is preferable to have as many UARTs available as possible.
 
 
-## Conclusion
+### Receiver
 
-It would be really great to have a Flight Controller designed especially for Rotorflight.
+Typically, any of the UART connectors can be used for connecting the receiver.
 
-Considering all that is said on this page, there are many decisions to make.
-Hopefully somebody will get interested and will bite the bullet!
+#### DSM
 
+Spektrum DSM can't be connected to a "standard" UART socket, as it requires 3.3V.
+The DSM socket is standardised.
+
+The options for connecting a DSM receiver are:
+
+- Provide a standard DSM socket [3.3V, GND, DATA]
+- Connect to a generic UART socket with 3.3V power (instead of 5V)
+- Connect to a generic UART socket with an adapter, converting 5V to 3.3V
+
+### Compass
+
+An external compass connects to an I2C interface, which can be one of the multi-function headers (UART/I2C/...)
+
+Usually a compass is integrated into an external GPS unit.
+
+Note! The external I2C can't be shared with the internal barometer, as this would not allow using that pin header for anything else than I2C.
+
+### GPS
+
+An external GPS connects to any of the UART (multi-function) headers.
+
+If a GPS specific header is preferred, a 6-pin socket with [GND,SDA,SCL,TX,RX,5V] can be added.
+(Pixhawk compatible)
+
+### LED STRIP
+
+The LED strip requires a GPIO pin with a timer and DMA capability.
+
+It can be provided on one of the multi-function header (shared with UART etc.)
+
+
+## Other Features
+
+### Boot/DFU button
+
+There MUST be a bootloader DFU button on the PCB, accessible _without_ opening the FC case.
+
+### SWD
+
+It is preferred to have SWD pins PA13 and PA14 exposed on test pads, along with GND and +3.3V pads.
+
+
+## Power
+
+### Power Domains
+
+Most internal components require 3.3V power. It is preferred to have a separate regulator for the devices (sensors) that are sensitive to noise.
+
+The system is usually powered from a VX Power bus, but a small heli version could be powered directly from the battery. If the FC has a 5V LDO, the minimum voltage for the VX bus is likely around 6V.
+
+### Servo Power / VX
+
+The servos are powered from the BEC, which can be a separate device, or part of the main ESC.
+
+On really small helis, the BEC can be integrated in the FC, or everything can be powered directly from a 1S battery.
+
+Larger ESCs usually have two pairs of BEC power wires, for doubling the current capacity. The FC should have power inputs for both.
+
+For very large helis, it may be reasonable to have a separate connector (XT30) for the VX power input.
+
+
+## AN EXAMPLE FC DESIGN
+
+
+### Servos and Motors
+
+JST 3-pin headers pointing outwards, all with VX power.
+
+| Pin1 | Pin2 | Pin3 |
+| ---- | ---- | ---- |
+| GND  | VX   | S1   |
+| GND  | VX   | S2   |
+| GND  | VX   | S3   |
+| GND  | VX   | ST/M2 |
+|      |      |      |
+| GND  | VX   | M1   |
+| GND  | VX   | TELE |
+| GND  | VX   | RPM  |
+
+
+
+### AUX Connectors
+
+JST GH 4-pin connectors, pointing upwards. Up to 5 connectors.
+
+| Pin1 | Pin2 | Pin3 | Pin4 |
+| ---- | ---- | ---- | ---- |
+| GND  | 5V   | RX1  | TX1  |
+| GND  | 5V   | RX2  | TX2  |
+| GND  | 5V   | RX3  | TX3  |
+| GND  | 5V   | RX4  | TX4  |
+| GND  | 5V   | RX5  | TX5  |
+
+
+### Resource Allocation
+
+The STM32 pin selection and resoure allocation could be done like this.
+
+| Function      | PIN    | ALT1    | ALT2   | ALT3   | Notes              |
+| ------------- | ------ | ------- | ------ | ------ | -------------------|
+| Servo1        | PB4    |
+| Servo2        | PB5    |
+| Servo3        | PB0    |
+| Servo4        | PB1    |||| Fourth cyclic servo |
+| Motor1        | PB6    |||| Main motor          |
+| Motor2/Servo  | PB7    |||| Tail motor / servo  |
+| RPM           | PA15   |||| Optional: dedicated RPM input |
+|               |        |
+| UART1 Tx      | PA9    | T1Ch3 ||| LEDs, Camera Control |
+| UART1 Rx      | PA10   | T1Ch2 ||| LEDs, Camera Control |
+| UART2 Tx      | PA2    | T2Ch3 | T5Ch3 | ADC2 | RPM, ADC, LEDs |
+| UART2 Rx      | PA3    | T2Ch4 | T5Ch4 | ADC3 | RPM, ADC, LEDs |
+| UART3 Tx      | PB10   | I2C2  | T2Ch3 || Compass, RPM, LEDs |
+| UART3 Rx      | PB11   | I2C2  | T2Ch4 || Compass, RPM, LEDs |
+| UART4 Tx      | PA0    | T2Ch1 | T5Ch1 | ADC0 | RPM, ADC, LEDs |
+| UART4 Rx      | PA1    | T2Ch2 | T5Ch2 | ADC1 | RPM, ADC, LEDs |
+| UART5 Tx      | PC12   |||| Not used with ESC telemetry |
+| UART5 Rx      | PD2    |||| Dedicated ESC Telemetry |
+| UART6 Tx      | PC6    | T8Ch1 ||| T8 only when BitBang not used |
+| UART6 Rx      | PC7    | T8Ch2 ||| T8 only when BitBang not used |
+|               |        |
+| LED STRIP     | PA8    |||| Optional: dedicated LED strip |
+|               |        |
+| NSS1          | PA4    |||| Gyro SPI NSS |
+| SCK1          | PA5    |||| Gyro SPI SCK |
+| MISO1         | PA6    |||| Gyro SPI MISO |
+| MOSI1         | PA7    |||| Gyro SPI MOSI |
+| GEXTI         | PB2    |||| Gyro INT (PA8,PA15,PB3 if free) |
+|               |        |
+| NSS2          | PB12   |||| FLASH SPI NSS |
+| SCK2          | PB13   |||| FLASH SPI SCK |
+| MISO2         | PB14   |||| FLASH SPI MISO |
+| MOSI2         | PB15   |||| FLASH SPI MOSI |
+|               |        |
+| SCL1          | PB8    |||| Internal baro SCL |
+| SDA1          | PB9    |||| Internal baro SDA |
+|               |        |
+| ADC1          | PC0    |||| Vx ADC input |
+| ADC2          | PC1    |||| 5V ADC input |
+| ADC3          | PC2    |||| Extra ADC input |
+| ADC4          | PC3    |||| Extra ADC input |
+|               |        |
+| LED1          | PC13   |||| Green status LED1  |
+| LED2          | PC14   |||| Red status LED2 |
+| BEEPER        | PC15   |||| Optional buzzer |
+|               |        |
+| USB DM        | PA11   |||| USB data- |
+| USB DP        | PA12   |||| USB data+ |
+|               |        |
+| SWDIO         | PA13   |||| Debugger test pad |
+| SWCLK         | PA14   |||| Debugger test pad |
+|               |        |
+| Free          | PA8    |||| Free if no dedicated LED strip |
+| Free          | PA15   |||| Free if no dedicated RPM input |
+| Free          | PB3    |
+| Free          | PC4    |
+| Free          | PC8    |
+| Free          | PC9    |
+| Free          | PC10   |
+| Free          | PC11   |
+| Free          | PC12   |||| Free if Tx5 not used |
+|               |        |
 
