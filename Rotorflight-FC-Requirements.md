@@ -175,9 +175,9 @@ JST 3-pin "servo" headers, all with VX power.
 
 | Pin1 | Pin2 | Pin3 | Resource |
 | ---- | ---- | ---- | -------- |
-| GND  | VX   | S1   |  PB4     |
-| GND  | VX   | S2   |  PB5     |
-| GND  | VX   | S3   |  PB0     |
+| GND  | VX   | S1   |  PB0     |
+| GND  | VX   | S2   |  PB1     |
+| GND  | VX   | S3   |  PB4     |
 | GND  | VX   | TAIL |  PB3     |
 |      |      |      |          |
 | GND  | VX   | ESC  |  PB6     |
@@ -211,10 +211,10 @@ The STM32 pin selection and resoure allocation could be done like this.
 
 | Function      | PIN    | ALT1    | ALT2   | ALT3   | Notes              |
 | ------------- | ------ | ------- | ------ | ------ | -------------------|
-| Servo1        | PB4    |
-| Servo2        | PB5    |
-| Servo3        | PB0    |
-| Servo4        | PB1    |||| Optional: Fourth cyclic servo |
+| Servo1        | PB0    |
+| Servo2        | PB1    |
+| Servo3        | PB4    |
+| Servo4        | PB5    |||| Optional: Fourth cyclic servo |
 | Tail          | PB3    |||| Tail servo or ESC |
 | Motor1        | PB6    |||| Main motor |
 | Motor2        | PB7    |||| Optional: Second motor |
