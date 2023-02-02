@@ -172,30 +172,36 @@ For very large helis, it may be reasonable to have a separate connector (XT30) f
 
 JST 3-pin headers pointing outwards, all with VX power.
 
-| Pin1 | Pin2 | Pin3 |
-| ---- | ---- | ---- |
-| GND  | VX   | S1   |
-| GND  | VX   | S2   |
-| GND  | VX   | S3   |
-| GND  | VX   | TAIL |
-|      |      |      |
-| GND  | VX   | ESC  |
-| GND  | VX   | TELE |
-| GND  | VX   | RX   |
+| Pin1 | Pin2 | Pin3 | Resource |
+| ---- | ---- | ---- | -------- |
+| GND  | VX   | S1   |  PB4     |
+| GND  | VX   | S2   |  PB5     |
+| GND  | VX   | S3   |  PB0     |
+| GND  | VX   | TAIL |  PB3     |
+|      |      |      |          |
+| GND  | VX   | ESC  |  PB6     |
+| GND  | VX   | TELE |  PA3     |
+| GND  | VX   | RPM/RX |  PA2   |
 
 
 
 ### AUX Connectors
 
-JST GH 4-pin connectors, pointing upwards. Up to 5 connectors.
+JST GH 4-pin connectors, pointing upwards. Up to 6 connectors.
 
-| Pin1 | Pin2 | Pin3 | Pin4 |
-| ---- | ---- | ---- | ---- |
-| GND  | 5V   | RX1  | TX1  |
-| GND  | 5V   | RX2  | TX2  |
-| GND  | 5V   | RX3  | TX3  |
-| GND  | 5V   | RX4  | TX4  |
-| GND  | 5V   | RX5  | TX5  |
+| Pin1 | Pin2 | Pin3 | Pin4 | Resource  | Notes                     |
+| ---- | ---- | ---- | ---- | --------- | ------------------------- |
+| GND  | 5V   | RX3  | TX3  | PC10/PC11 | Receiver ELRS,CRSF,S.Port |
+| GND  | 5V   | RX4  | TX4  | PA0/PA1   | UART / RPM / ADC          |
+| GND  | 5V   | RX6  | TX6  | PC6/PC7   | UART / Bluetooth/logging  |
+| GND  | 5V   | RX1  | TX1  | PA9/PA10  | UART / LEDs               |
+
+
+JST GH 6-pin connector for GPS.
+
+| Pin1 | Pin2 | Pin3 | Pin4 | Pin5 | Pin6 | Resource           |
+| ---- | ---- | ---- | ---- | ---- | ---- | ------------------ |
+| GND  | SDA2 | SCL2 | TX5  | RX5  | 5V   | PB11,PB10,PC12,PD2 |
 
 
 ### Resource Allocation
@@ -212,18 +218,18 @@ The STM32 pin selection and resoure allocation could be done like this.
 | Motor1        | PB6    |||| Main motor |
 | Motor2        | PB7    |||| Optional: Second motor |
 |               |        |
-| UART1 Tx      | PA9    | T1Ch3 ||| LEDs, Camera Control |
-| UART1 Rx      | PA10   | T1Ch2 ||| LEDs, Camera Control |
+| UART1 Tx      | PA9    | T1Ch3 ||| LEDs, Camera Control, PWM |
+| UART1 Rx      | PA10   | T1Ch2 ||| LEDs, Camera Control, PWM |
 | UART2 Tx      | PA2    | T2Ch3 | T5Ch3 | ADC2 | RPM, ADC, LEDs |
 | UART2 Rx      | PA3    | T2Ch4 | T5Ch4 | ADC3 | RPM, ADC, LEDs |
 | UART3 Tx      | PB10   | I2C2  | T2Ch3 || Compass, RPM, LEDs |
 | UART3 Rx      | PB11   | I2C2  | T2Ch4 || Compass, RPM, LEDs |
 | UART4 Tx      | PA0    | T2Ch1 | T5Ch1 | ADC0 | RPM, ADC, LEDs |
 | UART4 Rx      | PA1    | T2Ch2 | T5Ch2 | ADC1 | RPM, ADC, LEDs |
-| UART5 Tx      | PC12   |||| Not used with ESC telemetry |
-| UART5 Rx      | PD2    |||| Dedicated ESC Telemetry |
-| UART6 Tx      | PC6    |||| Optional: Dedicated RECEIVER port |
-| UART6 Rx      | PC7    |||| Optional: Dedicated RECEIVER port |
+| UART5 Tx      | PC12   |||||
+| UART5 Rx      | PD2    |||||
+| UART6 Tx      | PC6    |||||
+| UART6 Rx      | PC7    |||||
 |               |        |
 | LED STRIP     | PA8    |||| Optional: dedicated LED strip |
 |               |        |
@@ -244,7 +250,8 @@ The STM32 pin selection and resoure allocation could be done like this.
 | ADC1          | PC0    |||| Vx voltage sensor |
 | ADC2          | PC1    |||| 5V voltage sensor |
 | ADC3          | PC2    |||| Optional: Vx current sensor |
-| ADC4          | PC3    |||| Extra ADC input |
+| ADC4          | PC3    |||| Optional: 5V current sensor |
+| ADC5          | PC4    |||| Extra ADC input |
 |               |        |
 | BEEPER        | PC13   |||| Optional: buzzer |
 | LED1          | PC14   |||| Green status LED1 |
@@ -258,7 +265,6 @@ The STM32 pin selection and resoure allocation could be done like this.
 |               |        |
 | Free          | PA1    |
 | Free          | PB2    |
-| Free          | PC4    |
 | Free          | PC8    |
 | Free          | PC9    |
 | Free          | PC10   |
