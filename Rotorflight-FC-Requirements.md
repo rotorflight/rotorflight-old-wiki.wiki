@@ -180,7 +180,7 @@ JST 3-pin headers pointing outwards, all with VX power.
 | GND  | VX   | TAIL |  PB3     |
 |      |      |      |          |
 | GND  | VX   | ESC  |  PB6     |
-| GND  | VX   | RPM/TELE |  PA3 |
+| GND  | VX   | TELE/RPM |  PA3 |
 | GND  | VX   | RPM/RX   |  PA2 |
 
 
