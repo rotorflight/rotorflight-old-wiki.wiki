@@ -36,7 +36,7 @@ This helps to remember that the other side has BEC (>6V) voltage, and the other 
 
 ### Cyclic Servos
 
-Three servos are required for cyclic. The example design also has a pin for the cyclic fourth servo.
+Three servos are required for cyclic. The example design also has a pin for the fourth cyclic servo.
 
 The servo pins should be selected so that they are _on the same timer_.
 DMA is not required for servos, but the pins should have it available for future use.
@@ -52,8 +52,7 @@ The tail servo/ESC header is a 3-pin JST.
 
 ### Main ESC
 
-Main ESC/motor pin should be selected so that it can be configured to the same timer as the tail ESC/motor.
-The ESC/motor pins must have DMA available without conflicts. The pin and timer selection should allow BITBANG DSHOT.
+Main ESC/motor pin should be selected so that it is on a different timer than the tail motor/servo. The pin must have DMA available without conflicts. The pin and timer selection should allow BITBANG DSHOT.
 
 The ESC/motor header is a 3-pin JST.
 
@@ -68,12 +67,12 @@ Only one RPM input can be connected to any one timer.
 
 A 32-bit timer is preferred for the RPM input. TIM2 and TIM5 are such timers.
 
-The ESC telemetry/RPM header is a 3-pin JST, usually next to the main ESC header:
+The ESC telemetry/RPM header is a 3-pin JST, usually next to the main ESC header.
 
 
 ## AUX Connections
 
-The AUX connection headers are for any extra peripherals.
+The AUX connection headers are for any extra peripherals, including receivers.
 
 The AUX headers are primarily for UARTs, but because of the STM32 flexibility, they can be configured for other functions too.
 
