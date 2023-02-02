@@ -36,7 +36,7 @@ This helps to remember that the other side has BEC (>6V) voltage, and the other 
 
 ### Cyclic Servos
 
-Three servos are required for cyclic.
+Three servos are required for cyclic. The example design also has a pin for the cyclic fourth servo.
 
 The servo pins should be selected so that they are _on the same timer_.
 DMA is not required for servos, but the pins should have it available for future use.
@@ -46,8 +46,9 @@ The servo header is a standard 3-pin JST. It's common to have the cyclic servo h
 ### Tail servo / ESC
 
 The tail servo pin should be selected so that it is on a different timer than the cyclic servos. For ESC/motor use, DMA must also be available without conflicts (refer to BF documentation).
+The pin and timer selection should allow BITBANG DSHOT.
 
-The tail servo / ESC header is a 3-pin JST.
+The tail servo/ESC header is a 3-pin JST.
 
 ### Main ESC
 
@@ -99,6 +100,8 @@ It is preferable to have as many UARTs available as possible.
 
 Typically, any of the UART connectors can be used for connecting the receiver.
 
+If a dedicated receiver port is preferred, any one of the UARTs can be used for that.
+
 #### DSM
 
 Spektrum DSM can't be connected to a "standard" UART socket, as it requires 3.3V.
@@ -140,7 +143,7 @@ There MUST be a bootloader DFU button on the PCB, accessible _without_ opening t
 
 ### SWD
 
-It is preferred to have SWD pins PA13 and PA14 exposed on test pads, along with GND and +3.3V pads.
+It is preferred to have SWD pins PA13 and PA14 exposed on test pads on the PCB, along with GND and +3.3V pads.
 
 
 ## Power
@@ -174,9 +177,9 @@ JST 3-pin headers pointing outwards, all with VX power.
 | GND  | VX   | S1   |
 | GND  | VX   | S2   |
 | GND  | VX   | S3   |
-| GND  | VX   | ST/M2 |
+| GND  | VX   | TAIL |
 |      |      |      |
-| GND  | VX   | M1   |
+| GND  | VX   | ESC  |
 | GND  | VX   | TELE |
 | GND  | VX   | RX   |
 
@@ -219,10 +222,8 @@ The STM32 pin selection and resoure allocation could be done like this.
 | UART4 Rx      | PA1    | T2Ch2 | T5Ch2 | ADC1 | RPM, ADC, LEDs |
 | UART5 Tx      | PC12   |||| Not used with ESC telemetry |
 | UART5 Rx      | PD2    |||| Dedicated ESC Telemetry |
-| UART6 Tx      | PC6    | T8Ch1 ||| T8 only when BitBang not used |
-| UART6 Rx      | PC7    | T8Ch2 ||| T8 only when BitBang not used |
-|               |        |
-| RECEIVER      | PC10   |||| Optional: dedicated receiver port |
+| UART6 Tx      | PC6    |||| Optional: Dedicated RECEIVER port |
+| UART6 Rx      | PC7    |||| Optional: Dedicated RECEIVER port |
 |               |        |
 | LED STRIP     | PA8    |||| Optional: dedicated LED strip |
 |               |        |
@@ -230,7 +231,7 @@ The STM32 pin selection and resoure allocation could be done like this.
 | SCK1          | PA5    |||| Gyro SPI SCK |
 | MISO1         | PA6    |||| Gyro SPI MISO |
 | MOSI1         | PA7    |||| Gyro SPI MOSI |
-| GEXTI         | PA15   |||| Gyro INT |
+| GEXTI         | PB2    |||| Gyro INT |
 |               |        |
 | NSS2          | PB12   |||| FLASH SPI NSS |
 | SCK2          | PB13   |||| FLASH SPI SCK |
@@ -240,9 +241,9 @@ The STM32 pin selection and resoure allocation could be done like this.
 | SCL1          | PB8    |||| Internal baro SCL |
 | SDA1          | PB9    |||| Internal baro SDA |
 |               |        |
-| ADC1          | PC0    |||| Vx ADC input |
-| ADC2          | PC1    |||| 5V ADC input |
-| ADC3          | PC2    |||| Extra ADC input |
+| ADC1          | PC0    |||| Vx voltage sensor |
+| ADC2          | PC1    |||| 5V voltage sensor |
+| ADC3          | PC2    |||| Optional: Vx current sensor |
 | ADC4          | PC3    |||| Extra ADC input |
 |               |        |
 | BEEPER        | PC13   |||| Optional: buzzer |
@@ -255,11 +256,12 @@ The STM32 pin selection and resoure allocation could be done like this.
 | SWDIO         | PA13   |||| Debugger test pad |
 | SWCLK         | PA14   |||| Debugger test pad |
 |               |        |
+| Free          | PA1    |
 | Free          | PB2    |
 | Free          | PC4    |
 | Free          | PC8    |
 | Free          | PC9    |
-| Free          | PC10   |||| Free if receiver port not used |
+| Free          | PC10   |
 | Free          | PC11   |
 | Free          | PC12   |||| Free if Tx5 not used |
 | Free          | PC13   |||| Free if Beeper not used |
