@@ -164,7 +164,9 @@ Larger ESCs usually have two pairs of BEC power wires, for doubling the current 
 For very large helis, it may be reasonable to have a separate connector (XT30) for the VX power input.
 
 
-## AN EXAMPLE FC DESIGN
+## AN EXAMPLE F7 DESIGN
+
+This example design is for STM32F722RET (64 pins LQFP).
 
 
 ### Servos and Motors
@@ -192,8 +194,8 @@ JST GH 4-pin connectors, pointing upwards. Up to 6 connectors.
 | ---- | ---- | ---- | ---- | --------- | ------------------------- |
 | GND  | 5V   | RX3  | TX3  | PC10,PC11 | Receiver ELRS,CRSF,S.Port |
 | GND  | 5V   | RX4  | TX4  | PA0,PA1   | UART / RPM / ADC          |
-| GND  | 5V   | RX6  | TX6  | PC6,PC7   | UART / Bluetooth/logging  |
-| GND  | 5V   | RX1  | TX1  | PA9,PA10  | UART / LEDs               |
+| GND  | 5V   | RX6  | TX6  | PC6,PC7   | UART / CC / LEDS          |
+| GND  | 5V   | RX1  | TX1  | PA9,PA10  | UART                      |
 
 
 JST GH 6-pin connector for GPS.
@@ -217,29 +219,27 @@ The STM32 pin selection and resoure allocation could be done like this.
 | Motor1        | PB6    |||| Main motor |
 | Motor2        | PB7    |||| Optional: Second motor |
 |               |        |
-| UART1 Tx      | PA9    | T1Ch3 ||| LEDs, Camera Control, PWM |
-| UART1 Rx      | PA10   | T1Ch2 ||| LEDs, Camera Control, PWM |
+| UART1 Tx      | PA9    |||||
+| UART1 Rx      | PA10   |||||
 | UART2 Tx      | PA2    | T2Ch3 | T5Ch3 | ADC2 | RPM, ADC, LEDs |
 | UART2 Rx      | PA3    | T2Ch4 | T5Ch4 | ADC3 | RPM, ADC, LEDs |
-| UART3 Tx      | PC10   |||| Dedicated Receiver port |
-| UART3 Rx      | PC11   |||| Dedicated Receiver port |
+| UART3 Tx      | PC10   | TX4 ||| Dedicated Receiver port |
+| UART3 Rx      | PC11   | RX4 ||| Dedicated Receiver port |
 | UART4 Tx      | PA0    | T2Ch1 | T5Ch1 | ADC0 | RPM, ADC, LEDs |
 | UART4 Rx      | PA1    | T2Ch2 | T5Ch2 | ADC1 | RPM, ADC, LEDs |
 | UART5 Tx      | PC12   |||||
 | UART5 Rx      | PD2    |||||
-| UART6 Tx      | PC6    |||||
-| UART6 Rx      | PC7    |||||
+| UART6 Tx      | PC6    | T8Ch1 ||| LEDs, Camera Control, PWM |
+| UART6 Rx      | PC7    | T8Ch2 ||| LEDs, Camera Control, PWM |
 |               |        |
 | SCL2          | PB10   | TX3 ||| Compass, UART3 |
 | SDA2          | PB11   | RX3 ||| Compass, UART3 |
-|               |        |
-| LED STRIP     | PA8    |||| Optional: dedicated LED strip |
 |               |        |
 | NSS1          | PA4    |||| Gyro SPI NSS |
 | SCK1          | PA5    |||| Gyro SPI SCK |
 | MISO1         | PA6    |||| Gyro SPI MISO |
 | MOSI1         | PA7    |||| Gyro SPI MOSI |
-| GEXTI         | PB2    |||| Gyro INT |
+| GEXTI         | PA8    |||| Gyro INT |
 |               |        |
 | NSS2          | PB12   |||| FLASH SPI NSS |
 | SCK2          | PB13   |||| FLASH SPI SCK |
@@ -265,6 +265,7 @@ The STM32 pin selection and resoure allocation could be done like this.
 | SWDIO         | PA13   |||| Debugger test pad |
 | SWCLK         | PA14   |||| Debugger test pad |
 |               |        |
+| Free          | PA15   |
 | Free          | PB2    |
 | Free          | PC8    |
 | Free          | PC9    |
