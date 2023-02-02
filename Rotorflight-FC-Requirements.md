@@ -265,7 +265,6 @@ The STM32 pin selection and resoure allocation could be done like this.
 | SWDIO         | PA13   |||| Debugger test pad |
 | SWCLK         | PA14   |||| Debugger test pad |
 |               |        |
-| Free          | PA1    |
 | Free          | PB2    |
 | Free          | PC8    |
 | Free          | PC9    |
