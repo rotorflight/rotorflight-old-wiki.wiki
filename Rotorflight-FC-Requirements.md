@@ -257,8 +257,8 @@ The STM32 pin selection and resoure allocation could be done like this.
 | ADC5          | PC4    |||| Optional: Gyro 3.3V sensor  |
 |               |        |
 | BEEPER        | PC13   |||| Optional: buzzer |
-| LED1          | PC14   |||| Green status LED1³ |
-| LED2          | PC15   |||| Red status LED2³ |
+| LED1          | PC14   |||| Green status LED³ |
+| LED2          | PC15   |||| Red status LED³ |
 |               |        |
 | USB DM        | PA11   |||| USB data- |
 | USB DP        | PA12   |||| USB data+ |
@@ -273,14 +273,14 @@ The STM32 pin selection and resoure allocation could be done like this.
 |               |        |
 
 
-¹ The optional motors and servos can be solder pads on the PCB
+¹ The optional motors and servos should have solder pads on the PCB.
 
 ² PC10/PC11 can be configured as UART3 or UART4, or a combination of RX3/TX4, allowing S.BUS and S.Port on the same socket. This is ideal for a dedicated receiver socket.
 
-³ A dual color LED is preferred
+³ A dual color LED is preferred.
 
-⁴ For easy debugging, GND,3V3,SWDIO,SWCLK solder pads should be available on the PCB
+⁴ For easy debugging, GND,3V3,SWDIO,SWCLK solder pads should be available on the PCB.
 
-⁵ PA2/PA3 are ideal for a combined ESC telemetry / RPM / Receiver pin header block, for one-wire receivers. For two-wire (UART) receivers, PC10/PC11 is the best choice. 
+⁵ PA2/PA3 are ideal for a combined ESC telemetry / RPM / Receiver pin header block, for one-wire receivers. For two-wire (UART) receivers, PC10/PC11 is the best choice.
 
-⁹ If space permits, all unused/free pins should have a solder pad on the PCB.
+⁹ If space permits, all unused/free pins should have solder pads on the PCB.
