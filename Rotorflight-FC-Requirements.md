@@ -60,7 +60,7 @@ The ESC/motor header is a 3-pin JST.
 
 The ESC telemetry pin can be an Rx on any UART.
 
-If a combined ESC telemetry and RPM input pin is preferred, then the pin should be selected so that it can act as a UART Rx, and a timer input.
+If a combined ESC telemetry and RPM input pin is preferred, then the pin should be selected so that it can act as a UART Rx, and a timer input, for example PA1 or PA3.
 
 The RPM input requires a free timer. The timer can't be shared with other functions.
 Only one RPM input can be connected to any one timer.
@@ -84,8 +84,11 @@ Possible functions for the AUX headers are:
 - LED strip
 - Extra PWM (servo) output
 - Extra Dshot (motor) output
-- Camera control
-- Voltage measurement (ADC)
+- Camera Control
+- Voltage and current measurements (ADC)
+- RSSI input
+- External OSD
+- Video Tx Control (VTX)
 
 The physical connector should be 4-pin JST-GH [GND, 5V, RX, TX], or other JST style polarised connector.
 
@@ -99,7 +102,7 @@ It is preferable to have as many UARTs available as possible.
 
 Typically, any of the UART connectors can be used for connecting the receiver.
 
-If a dedicated receiver port is preferred, any one of the UARTs can be used for that.
+If a dedicated receiver port is preferred, UART3/4 on PC10/PC11 is preferred due its flexibility.
 
 #### DSM
 
@@ -136,6 +139,12 @@ It can be provided on one of the multi-function header (shared with UART etc.)
 
 ## Other Features
 
+### LEDs
+
+At least one power LED and one indicator LED (GPIO) are mandatory.
+
+Preferably, a two colour (green+red) indicator LED on two GPIO pins can be used.
+
 ### Boot/DFU button
 
 There MUST be a bootloader DFU button on the PCB, accessible _without_ opening the FC case.
@@ -151,7 +160,7 @@ It is preferred to have SWD pins PA13 and PA14 exposed on test pads on the PCB, 
 
 Most internal components require 3.3V power. It is preferred to have a separate regulator for the devices (sensors) that are sensitive to noise.
 
-The system is usually powered from a VX Power bus, but a small heli version could be powered directly from the battery. If the FC has a 5V LDO, the minimum voltage for the VX bus is likely around 6V.
+The system is usually powered from a VX Power bus, but a small helicopter version could be powered directly from the battery. If the FC has a 5V LDO, the minimum voltage for the VX bus is likely around 6V.
 
 ### Servo Power / VX
 
@@ -270,7 +279,6 @@ The STM32 pin selection and resoure allocation could be done like this.
 | Free⁹         | PB2    |
 | Free⁹         | PC8    |
 | Free⁹         | PC9    |
-|               |        |
 
 
 ¹ The optional motors and servos should have solder pads on the PCB.
