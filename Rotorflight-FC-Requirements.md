@@ -163,10 +163,11 @@ Larger ESCs usually have two pairs of BEC power wires, for doubling the current 
 
 For very large helis, it may be reasonable to have a separate connector (XT30) for the VX power input.
 
+------
 
-## AN EXAMPLE F7 DESIGN
+# ROTORFLIGHT REFERENCE DESIGN FOR F722
 
-This example design is for STM32F722RET (64 pins LQFP).
+The following design is for STM32F722RET (64 pins LQFP).
 
 
 ### Servos and Motors
@@ -214,17 +215,17 @@ The STM32 pin selection and resoure allocation could be done like this.
 | Servo1        | PB0    |
 | Servo2        | PB1    |
 | Servo3        | PB4    |
-| Servo4        | PB5    |||| Optional: Fourth cyclic servo |
+| Servo4        | PB5    |||| Optional: Fourth cyclic servo¹ |
 | Tail          | PB3    |||| Tail servo or ESC |
 | Motor1        | PB6    |||| Main motor |
-| Motor2        | PB7    |||| Optional: Second motor |
+| Motor2        | PB7    |||| Optional: Second motor¹ |
 |               |        |
 | UART1 Tx      | PA9    |
 | UART1 Rx      | PA10   |
-| UART2 Tx      | PA2    | T2Ch3 | T5Ch3 | ADC2 | RPM, ADC, LEDs |
-| UART2 Rx      | PA3    | T2Ch4 | T5Ch4 | ADC3 | RPM, ADC, LEDs |
-| UART3 Tx      | PC10   | TX4 ||| Dedicated Receiver port |
-| UART3 Rx      | PC11   | RX4 ||| Dedicated Receiver port |
+| UART2 Tx      | PA2    | T2Ch3 | T5Ch3 | ADC2 | RPM, ADC, LEDs⁵ |
+| UART2 Rx      | PA3    | T2Ch4 | T5Ch4 | ADC3 | RPM, ADC, LEDs⁵ |
+| UART3 Tx      | PC10   | TX4 ||| Dedicated Receiver port² |
+| UART3 Rx      | PC11   | RX4 ||| Dedicated Receiver port² |
 | UART4 Tx      | PA0    | T2Ch1 | T5Ch1 | ADC0 | RPM, ADC, LEDs |
 | UART4 Rx      | PA1    | T2Ch2 | T5Ch2 | ADC1 | RPM, ADC, LEDs |
 | UART5 Tx      | PC12   |
@@ -253,20 +254,33 @@ The STM32 pin selection and resoure allocation could be done like this.
 | ADC2          | PC1    |||| 5V voltage sensor |
 | ADC3          | PC2    |||| Optional: Vx current sensor |
 | ADC4          | PC3    |||| Optional: 5V current sensor |
-| ADC5          | PC4    |||| Extra ADC input |
+| ADC5          | PC4    |||| Optional: Gyro 3.3V sensor  |
 |               |        |
 | BEEPER        | PC13   |||| Optional: buzzer |
-| LED1          | PC14   |||| Green status LED1 |
-| LED2          | PC15   |||| Red status LED2 |
+| LED1          | PC14   |||| Green status LED1³ |
+| LED2          | PC15   |||| Red status LED2³ |
 |               |        |
 | USB DM        | PA11   |||| USB data- |
 | USB DP        | PA12   |||| USB data+ |
 |               |        |
-| SWDIO         | PA13   |||| Debugger test pad |
-| SWCLK         | PA14   |||| Debugger test pad |
+| SWDIO         | PA13   |||| Debugger test pad⁴ |
+| SWCLK         | PA14   |||| Debugger test pad⁴ |
 |               |        |
-| Free          | PA15   |
-| Free          | PB2    |
-| Free          | PC8    |
-| Free          | PC9    |
+| Free⁹         | PA15   |
+| Free⁹         | PB2    |
+| Free⁹         | PC8    |
+| Free⁹         | PC9    |
 |               |        |
+
+
+¹ The optional motors and servos can be solder pads on the PCB
+
+² PC10/PC11 can be configured as UART3 or UART4, or a combination of RX3/TX4, allowing S.BUS and S.Port on the same socket. This is ideal for a dedicated receiver socket.
+
+³ A dual color LED is preferred
+
+⁴ For easy debugging, GND,3V3,SWDIO,SWCLK solder pads should be available on the PCB
+
+⁵ PA2/PA3 are ideal for a combined ESC telemetry / RPM / Receiver pin header block, for one-wire receivers. For two-wire (UART) receivers, PC10/PC11 is the best choice. 
+
+⁹ If space permits, all unused/free pins should have a solder pad on the PCB.
