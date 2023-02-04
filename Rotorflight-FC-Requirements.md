@@ -11,7 +11,7 @@ first.
 
 The following features and peripherals are mandatory:
 
-- Gyro & ACC
+- Gyroscope & Accelerometer
 - Blackbox (flash chip or SD card)
 - Indicator LEDs (Power, GPIO)
 - DFU button
@@ -24,6 +24,35 @@ Optional peripherals and features:
 - Barometer
 - Extra voltage/current sensors (ADC)
 
+
+### Gyroscope & Accelerometer
+
+The supported gyro&acc chips are:
+
+- BMI270
+- ICM42688P
+- ICM20689
+- MPU6000
+
+Other models are not supported.
+
+### Barometer
+
+The supported barometer chips are:
+
+- DPS310
+
+Other barometer chips - like BMP280 - are not supported.
+
+### Blackbox Flash
+
+The minimum flash size for the Blackbox is 1Gbit (128Mb x 8).
+
+The supported SPI flash chips are:
+
+- W25N01G
+
+Larger flash chips - like W25N02 and W25N04 - will be supported in the future.
 
 ## Connectors
 
@@ -279,7 +308,6 @@ The STM32 pin selection and resoure allocation could be done like this.
 | Free⁹         | PB2    |
 | Free⁹         | PC8    |
 | Free⁹         | PC9    |
-
 
 ¹ The optional motors and servos should have solder pads on the PCB.
 
