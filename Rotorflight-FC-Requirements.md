@@ -32,6 +32,7 @@ The supported gyro&acc chips are:
 - BMI270
 - ICM42688P
 - ICM20689
+- ICM20602
 - MPU6000
 
 Other models are not supported.
@@ -41,8 +42,9 @@ Other models are not supported.
 The supported barometer chips are:
 
 - DPS310
+- BMP280
 
-Other barometer chips - like BMP280 - are not supported.
+Other barometer models - like BMP388 and BMP390 - will be supported in the future.
 
 ### Blackbox Flash
 
@@ -290,8 +292,8 @@ The STM32 pin selection and resoure allocation could be done like this.
 |               |        |
 | ADC1          | PC0    |||| Vx voltage sensor |
 | ADC2          | PC1    |||| 5V voltage sensor |
-| ADC3          | PC2    |||| Optional: Vx current sensor |
-| ADC4          | PC3    |||| Optional: 5V current sensor |
+| ADC3          | PC2    |||| Optional: Vx current sensor⁸ |
+| ADC4          | PC3    |||| Optional: 5V current sensor⁸ |
 | ADC5          | PC4    |||| Optional: Gyro 3.3V sensor  |
 |               |        |
 | BEEPER        | PC13   |||| Optional: buzzer |
@@ -318,5 +320,7 @@ The STM32 pin selection and resoure allocation could be done like this.
 ⁴ For easy debugging, GND,3V3,SWDIO,SWCLK solder pads should be available on the PCB.
 
 ⁵ PA2/PA3 are ideal for a combined ESC telemetry / RPM / Receiver pin header block, for one-wire receivers. For two-wire (UART) receivers, PC10/PC11 is the best choice.
+
+⁸ A high side current sensor is preferred, like IN139. Low side ground shunts should be avoided.
 
 ⁹ If space permits, all unused/free pins should have solder pads on the PCB.
