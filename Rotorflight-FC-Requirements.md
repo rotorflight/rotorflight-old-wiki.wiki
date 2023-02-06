@@ -59,33 +59,30 @@ Larger flash chips - like W25N02 and W25N04 - will be supported in the future.
 
 ## Connectors
 
-A helicopter Flight Controller typically have two kinds of connectors. The servo and motor connectors are on 3-pin JST headers, with 6V-8.4V power on the center pin. The power is usually provided by a BEC in the ESC. The other connectors are usually UARTs or multi-function connectors, with 5V power. Most commonly these are JST type connectors (XH,PA,GH,etc).
+A helicopter Flight Controller typically have two kinds of connectors. The servo and motors are connected to standard 0.1" pin headers, with 6V-8.4V power on the center pin. The power is usually provided by a BEC in the ESC. The other connectors are usually UARTs or multi-function connectors, with 5V power. Most commonly these are JST type connectors (XH,PA,GH,etc).
 
-It is also very useful to have the motor/servo headers on one end of the FC, and the other connectors on the other.
-This helps to remember that the other side has BEC (>6V) voltage, and the other side has 5V.
+It is also very useful to have the motor/servo headers on one end of the FC, and the other connectors on the other. This helps to remember that the other side has BEC (>6V) voltage, and the other side has 5V.
+
+The standard "JR" style servo plugs are thicker than 0.1", usually 2.65mm. If more than 4 headers are located side by side, an extra gap of 0.5mm is required after every 4x3 header block. Otherwise the servo plugs will not fit in properly.
 
 ## Servo and Motor Outputs
 
 ### Cyclic Servos
 
-Three servos are required for cyclic. The example design also has a pin for the fourth cyclic servo.
+Three servos are required for cyclic. The reference design also has a pin for the fourth cyclic servo, which can be a solder pad on the PCB.
 
 The servo pins should be selected so that they are _on the same timer_.
 DMA is not required for servos, but the pins should have it available for future use.
 
-The servo header is a standard 3-pin JST. It's common to have the cyclic servo headers side-by-side, as a 3x3 block.
+The servo header is a standard 0.1" pin header. It's common to have the cyclic servos side-by-side, as a 3x3 header block.
 
 ### Tail servo / ESC
 
 The tail servo pin should be selected so that it is on a different timer than the cyclic servos. For ESC/motor use, DMA must also be available without conflicts (refer to BF documentation). The pin and timer selection must allow BITBANG DSHOT.
 
-The tail servo/ESC header is a 3-pin JST.
-
 ### Main ESC
 
 Main ESC/motor pin should be selected so that it is on a different timer than the tail motor/servo. The pin must have DMA available without conflicts. The pin and timer selection must allow BITBANG DSHOT.
-
-The ESC/motor header is a 3-pin JST.
 
 ### ESC telemetry / RPM
 
@@ -93,12 +90,12 @@ The ESC telemetry pin can be an Rx on any UART.
 
 If a combined ESC telemetry and RPM input pin is preferred, then the pin should be selected so that it can act as a UART Rx, and a timer input, for example PA1 or PA3.
 
-The RPM input requires a free timer. The timer can't be shared with other functions.
-Only one RPM input can be connected to any one timer.
+The RPM input requires a free timer. The timer can't be shared with other functions. Only one RPM input can be connected to any one timer.
 
 A 32-bit timer is preferred for the RPM input. TIM2 and TIM5 are such timers.
 
-The ESC telemetry/RPM header is a 3-pin JST, usually next to the main ESC header.
+The RPM inputs require a overvoltage protection Zener diode, usually 5V1. Any pin header that has servo bus power (VX) and can act as an RPM input, must have the protection diode on the signal pin. This is due to a shortcoming in a commonly used HobbyWing RPM sensor.
+
 
 
 ## AUX Connections
@@ -142,7 +139,7 @@ The DSM socket is standardised.
 
 The options for connecting a DSM receiver are:
 
-- Provide a standard DSM socket [3.3V, GND, DATA]
+- Provide a standard DSM JST-ZH socket [3.3V, GND, DATA]
 - Connect to a generic UART socket with 3.3V power (instead of 5V)
 - Connect to a generic UART socket with an adapter, converting 5V to 3.3V
 
@@ -212,11 +209,30 @@ This is especially useful for the dedicated receiver socket, as it would allow s
 
 The system is powered from the VX Power bus, which can be provided by a BEC or a 2S LiPo battery.
 
-The VX power is fed into the FC via the ESC pin headers (throttle, tele, rpm).
+The VX power is fed into the FC via the ESC pin headers (Throttle, Telem, RPM).
 
 Large ESCs usually have two or three pairs of BEC power wires, for increasing the current capacity. The FC should have input pins for all of them.
 
 For very large helicopters, it may be reasonable to have a separate connector (XT30) for the VX power input.
+
+
+## Miscellaneous Notes
+
+### Timer1
+
+Timer1 is reserved for Dshot BitBang use. It can't be used for anything else.
+
+
+### I/O Series Resistors
+
+Some FBL gyros and drone FCs have series resistors on the signal lines. 
+
+__This is unnecessary, and will do more harm than good.__
+
+The signal pins on the MCU shall be connected directly to the pin headers or connectors, without series resistors.
+
+Some pins may require overvoltage protection Zener diodes, though.
+
 
 ------
 
@@ -229,14 +245,14 @@ The following design is for STM32F722RET (64 pins LQFP).
 
 JST 3-pin "servo" headers, all with VX power.
 
-| Pin1 | Pin2 | Pin3 | Resource |
-| ---- | ---- | ---- | -------- |
-| GND  | VX   | S1   |  PB0     |
-| GND  | VX   | S2   |  PB1     |
-| GND  | VX   | S3   |  PB4     |
-| GND  | VX   | TAIL |  PB3     |
-|      |      |      |          |
-| GND  | VX   | ESC  |  PB6     |
+| Pin1 | Pin2 | Pin3 | MCU Pin |
+| ---- | ---- | ---- | ------- |
+| GND  | VX   | S1   | PB0     |
+| GND  | VX   | S2   | PB1     |
+| GND  | VX   | S3   | PB4     |
+| GND  | VX   | TAIL | PB3     |
+|      |      |      |         |
+| GND  | VX   | ESC  | PB6     |
 | GND  | VX   | TELE/RPM |  PA3 |
 | GND  | VX   | RPM/RX   |  PA2 |
 
@@ -248,8 +264,8 @@ The following combinations are possible:
 | --------------------- | -------------- | ------------- | ------------- | ------------------------------- |
 | Large heli ESC        | PWM + BEC      | Tele + BEC    | RPM + BEC     | Hobbywing Platinum V4 120A      |
 | Small heli ESC        | PWM + BEC      | RPM + BEC     | Receiver⁶     | Hobbywing Platinum V3 50A       |
-| BLHeli32 ESC          | DShot          | Telemetry     | ExtBEC        | IFlight BLITZ E80               |      
-| BlueJay ESC           | DShot          | ExtBEC        | Receiver⁶     | BLheli_S ESCs                   |
+| BLHeli32 ESC          | DShot          | Telemetry     | BEC           | IFlight BLITZ E80               |      
+| BlueJay ESC           | DShot          | BEC           | Receiver⁶     |                                 |
 
 
 ### AUX Connectors
@@ -258,7 +274,7 @@ JST GH 4-pin connectors. Up to 6 connectors total.
 
 | Pin1 | Pin2 | Pin3 | Pin4 | Resource  | Notes                      |
 | ---- | ---- | ---- | ---- | --------- | -------------------------- |
-| GND  | 5V   | RX3  | TX3  | PC10,PC11 | UART: ELRS,CRSF,S.Port²    |
+| GND  | 5V   | RX3  | TX3  | PC10,PC11 | UART: ELRS,CRSF,S.BUS,S.Port,F.Port² |
 | GND  | 5V   | RX4  | TX4  | PA0,PA1   | UART, RPM, ADC             |
 | GND  | 5V   | RX6  | TX6  | PC6,PC7   | UART, CC, LEDS             |
 | GND  | 5V   | RX1  | TX1  | PA9,PA10  | UART                       |
@@ -275,61 +291,61 @@ JST GH 6-pin connector for GPS.
 
 The STM32 pin selection and resource allocation could be done like this.
 
-| Function      | PIN    | ALT1    | ALT2   | ALT3   | Notes              |
-| ------------- | ------ | ------- | ------ | ------ | -------------------|
-| Servo1        | PB0    |
-| Servo2        | PB1    |
-| Servo3        | PB4    |
-| Servo4        | PB5    |||| Optional: Fourth cyclic servo¹ |
-| Tail          | PB3    |||| Tail servo or ESC |
-| Motor1        | PB6    |||| Main motor |
-| Motor2        | PB7    |||| Optional: Second motor¹ |
+| Function      | PIN    | ALT1   | ALT2   | ALT3   | ALT4   | Notes     |
+| ------------- | ------ | ------ | ------ | ------ | ------ | ----------|
+| Servo1        | PB0    | T3Ch3  |
+| Servo2        | PB1    | T3Ch4  |
+| Servo3        | PB4    | T3Ch1  |
+| Servo4        | PB5    | T3Ch2  |||| Optional: Fourth cyclic servo¹ |
+| Tail          | PB3    | T2Ch2  |||| Tail servo or ESC |
+| Motor1        | PB6    | T4Ch1  |||| Main motor |
+| Motor2        | PB7    | T4Ch2  |||| Optional: Second motor¹ |
 |               |        |
-| UART1 Tx      | PA9    |
-| UART1 Rx      | PA10   |
-| UART2 Tx      | PA2    | T2Ch3 | T5Ch3 | ADC2 | RPM, ADC, LEDs⁵ |
-| UART2 Rx      | PA3    | T2Ch4 | T5Ch4 | ADC3 | RPM, ADC, LEDs⁵ |
-| UART3 Tx      | PC10   | TX4 ||| Dedicated Receiver port² |
-| UART3 Rx      | PC11   | RX4 ||| Dedicated Receiver port² |
-| UART4 Tx      | PA0    | T2Ch1 | T5Ch1 | ADC0 | RPM, ADC, LEDs |
-| UART4 Rx      | PA1    | T2Ch2 | T5Ch2 | ADC1 | RPM, ADC, LEDs |
-| UART5 Tx      | PC12   |
-| UART5 Rx      | PD2    |
-| UART6 Tx      | PC6    | T8Ch1 ||| LEDs, Camera Control, PWM |
-| UART6 Rx      | PC7    | T8Ch2 ||| LEDs, Camera Control, PWM |
+| UART1 Tx      | PA9    | TX1    |
+| UART1 Rx      | PA10   | RX1    |
+| UART2 Tx      | PA2    | TX2    | T5Ch3 | T9Ch1 | A2 | PWM, RPM, ADC, LEDs⁵ |
+| UART2 Rx      | PA3    | RX2    | T5Ch4 | T9Ch2 | A3 | PWM, RPM, ADC, LEDs⁵ |
+| UART3 Tx      | PC10   | TX3    | TX4 ||| Dedicated Receiver port² |
+| UART3 Rx      | PC11   | RX3    | RX4 ||| Dedicated Receiver port² |
+| UART4 Tx      | PA0    | TX4    | T5Ch1 | A0 || RPM, ADC, LEDs |
+| UART4 Rx      | PA1    | RX4    | T5Ch2 | A1 || RPM, ADC, LEDs |
+| UART5 Tx      | PC12   | TX5    |
+| UART5 Rx      | PD2    | RX5    |
+| UART6 Tx      | PC6    | TX6    | T8Ch1 ||| LEDs, CC, PWM |
+| UART6 Rx      | PC7    | RX6    | T8Ch2 ||| LEDs, CC, PWM |
 |               |        |
-| SCL2          | PB10   | TX3 ||| Compass, UART3 |
-| SDA2          | PB11   | RX3 ||| Compass, UART3 |
+| SCL2          | PB10   | SCL2   | TX3 | T2Ch3 || Compass, UART3, PWM |
+| SDA2          | PB11   | SDA2   | RX3 | T2Ch4 || Compass, UART3, PWM |
 |               |        |
-| NSS1          | PA4    |||| Gyro SPI NSS |
-| SCK1          | PA5    |||| Gyro SPI SCK |
-| MISO1         | PA6    |||| Gyro SPI MISO |
-| MOSI1         | PA7    |||| Gyro SPI MOSI |
-| GEXTI         | PA8    |||| Gyro INT |
+| NSS1          | PA4    | NSS    |||| Gyro SPI NSS |
+| SCK1          | PA5    | SCK    |||| Gyro SPI SCK |
+| MISO1         | PA6    | MISO   |||| Gyro SPI MISO |
+| MOSI1         | PA7    | MOSI   |||| Gyro SPI MOSI |
+| GEXTI         | PA8    | GPIO   |||| Gyro INT |
 |               |        |
-| NSS2          | PB12   |||| FLASH SPI NSS |
-| SCK2          | PB13   |||| FLASH SPI SCK |
-| MISO2         | PB14   |||| FLASH SPI MISO |
-| MOSI2         | PB15   |||| FLASH SPI MOSI |
+| NSS2          | PB12   | NSS    |||| FLASH SPI NSS |
+| SCK2          | PB13   | SCK    |||| FLASH SPI SCK |
+| MISO2         | PB14   | MISO   |||| FLASH SPI MISO |
+| MOSI2         | PB15   | MOSI   |||| FLASH SPI MOSI |
 |               |        |
-| SCL1          | PB8    |||| Internal baro SCL |
-| SDA1          | PB9    |||| Internal baro SDA |
+| SCL1          | PB8    | SCL |||| Internal baro |
+| SDA1          | PB9    | SDA |||| Internal baro |
 |               |        |
-| ADC1          | PC0    |||| Vx voltage sensor |
-| ADC2          | PC1    |||| 5V voltage sensor |
-| ADC3          | PC2    |||| Optional: Vx current sensor⁸ |
-| ADC4          | PC3    |||| Optional: 5V current sensor⁸ |
-| ADC5          | PC4    |||| Optional: Gyro 3.3V sensor  |
+| ADC1          | PC0    | A10 |||| Vx voltage sensor⁷ |
+| ADC2          | PC1    | A11 |||| 5V voltage sensor⁷ |
+| ADC3          | PC2    | A12 |||| Optional: Vx current sensor⁸ |
+| ADC4          | PC3    | A13 |||| Optional: 5V current sensor⁸ |
+| ADC5          | PC4    | A14 |||| Optional: Gyro 3.3V sensor  |
 |               |        |
-| BEEPER        | PC13   |||| Optional: buzzer |
-| LED1          | PC14   |||| Green status LED³ |
-| LED2          | PC15   |||| Red status LED³ |
+| BEEPER        | PC13   | GPIO |||| Optional: buzzer |
+| LED1          | PC14   | GPIO |||| Green status LED³ |
+| LED2          | PC15   | GPIO |||| Red status LED³ |
 |               |        |
-| USB DM        | PA11   |||| USB data- |
-| USB DP        | PA12   |||| USB data+ |
+| USB DM        | PA11   | DM |||| USB data- |
+| USB DP        | PA12   | DP |||| USB data+ |
 |               |        |
-| SWDIO         | PA13   |||| Debugger test pad⁴ |
-| SWCLK         | PA14   |||| Debugger test pad⁴ |
+| SWDIO         | PA13   | SWDIO |||| Debugger test pad⁴ |
+| SWCLK         | PA14   | SWCLK |||| Debugger test pad⁴ |
 |               |        |
 | Free⁹         | PA15   |
 | Free⁹         | PB2    |
@@ -346,8 +362,11 @@ The STM32 pin selection and resource allocation could be done like this.
 
 ⁵ PA2/PA3 are ideal for a combined ESC telemetry / RPM / Receiver pin header block, for one-wire receivers. For two-wire (UART) receivers, PC10/PC11 is the best choice.
 
-⁶ Receiver can be connected if ESC telemetry is not used.
+⁶ A receiver can be connected if ESC telemetry is not used.
 
-⁸ A high side current sensor is preferred, like IN139. Low side ground shunts should be avoided.
+⁷ A voltage divider and a filter cap is needed on each ADC input.
+
+⁸ A high side current sensor is preferred, like the IN139. Low side ground shunts should be avoided.
 
 ⁹ If space permits, all unused/free pins should have solder pads on the PCB.
+
