@@ -43,8 +43,9 @@ The supported barometer chips are:
 
 - DPS310
 - BMP280
+- BMP388
 
-Other barometer models - like BMP388 and BMP390 - will be supported in the future.
+Other barometer models - like BMP390 - will be supported in the future.
 
 ### Blackbox Flash
 
@@ -76,14 +77,13 @@ The servo header is a standard 3-pin JST. It's common to have the cyclic servo h
 
 ### Tail servo / ESC
 
-The tail servo pin should be selected so that it is on a different timer than the cyclic servos. For ESC/motor use, DMA must also be available without conflicts (refer to BF documentation).
-The pin and timer selection should allow BITBANG DSHOT.
+The tail servo pin should be selected so that it is on a different timer than the cyclic servos. For ESC/motor use, DMA must also be available without conflicts (refer to BF documentation). The pin and timer selection must allow BITBANG DSHOT.
 
 The tail servo/ESC header is a 3-pin JST.
 
 ### Main ESC
 
-Main ESC/motor pin should be selected so that it is on a different timer than the tail motor/servo. The pin must have DMA available without conflicts. The pin and timer selection should allow BITBANG DSHOT.
+Main ESC/motor pin should be selected so that it is on a different timer than the tail motor/servo. The pin must have DMA available without conflicts. The pin and timer selection must allow BITBANG DSHOT.
 
 The ESC/motor header is a 3-pin JST.
 
@@ -114,7 +114,7 @@ Possible functions for the AUX headers are:
 - RPM input
 - LED strip
 - Extra PWM (servo) output
-- Extra Dshot (motor) output
+- Extra DShot (motor) output
 - Camera Control
 - Voltage and current measurements (ADC)
 - RSSI input
@@ -133,11 +133,11 @@ It is preferable to have as many UARTs available as possible.
 
 Typically, any of the UART connectors can be used for connecting the receiver.
 
-If a dedicated receiver port is preferred, UART3/4 on PC10/PC11 is preferred due its flexibility.
+If a dedicated receiver port is preferred, UART3/4 on PC10/PC11 is the best choice due to its flexibility.
 
 #### DSM
 
-Spektrum DSM can't be connected to a "standard" UART socket, as it requires 3.3V.
+Spektrum DSM can't be connected to a UART socket, as it requires 3.3V.
 The DSM socket is standardised.
 
 The options for connecting a DSM receiver are:
@@ -158,8 +158,7 @@ Note! The external I2C can't be shared with the internal barometer, as this woul
 
 An external GPS connects to any of the UART (multi-function) headers.
 
-If a GPS specific header is preferred, a 6-pin socket with [GND,SDA,SCL,TX,RX,5V] can be added.
-(Pixhawk compatible)
+If a GPS specific header is preferred, a 6-pin socket with [GND,SDA,SCL,TX,RX,5V] can be added (Pixhawk compatible).
 
 ### LED STRIP
 
@@ -178,30 +177,46 @@ Preferably, a two colour (green+red) indicator LED on two GPIO pins can be used.
 
 ### Boot/DFU button
 
-There MUST be a bootloader DFU button on the PCB, accessible _without_ opening the FC case.
+There _must_ be a bootloader DFU button on the PCB, accessible _without_ opening the FC case.
 
 ### SWD
 
-It is preferred to have SWD pins PA13 and PA14 exposed on test pads on the PCB, along with GND and +3.3V pads.
+The SWD pins PA13 and PA14 must be exposed on test pads on the PCB, along with the GND and +3.3V pads.
 
 
 ## Power
 
-### Power Domains
+### 3.3V
 
-Most internal components require 3.3V power. It is preferred to have a separate regulator for the devices (sensors) that are sensitive to noise.
+Two regulators are needed for 3.3V, one for the MCU and another one for the noise sensitive devices, like the gyro and the baro.
 
-The system is usually powered from a VX Power bus, but a small helicopter version could be powered directly from the battery. If the FC has a 5V LDO, the minimum voltage for the VX bus is likely around 6V.
+If the 3.3V is also used for DSM, it should be provided by the MCU regulator, which must be large enough for the extra current drawn by the DSM receiver.
 
-### Servo Power / VX
+The regulators should be fed from the VX power bus.
 
-The servos are powered from the BEC, which can be a separate device, or part of the main ESC.
+### 5V
 
-On really small helis, the BEC can be integrated in the FC, or everything can be powered directly from a 1S battery.
+A 5V power must be provided for the external devices.
 
-Larger ESCs usually have two pairs of BEC power wires, for doubling the current capacity. The FC should have power inputs for both.
+The regulator should be able to provide at last 1A current, preferably 2A.
 
-For very large helis, it may be reasonable to have a separate connector (XT30) for the VX power input.
+The regulator should be fed from the VX power bus. An LDO regulator is needed, as the VX voltage range is 6..8.4V.
+
+### 4.5V USB Power
+
+Some of the UART sockets may be powered from a 4.5V power bus, which is fed through diodes from both the 5V power and the USB power buses.
+
+This is especially useful for the dedicated receiver socket, as it would allow setting up the system with with the USB power only.
+
+### VX (BEC power)
+
+The system is powered from the VX Power bus, which can be provided by a BEC or a 2S LiPo battery.
+
+The VX power is fed into the FC via the ESC pin headers (throttle, tele, rpm).
+
+Large ESCs usually have two or three pairs of BEC power wires, for increasing the current capacity. The FC should have input pins for all of them.
+
+For very large helicopters, it may be reasonable to have a separate connector (XT30) for the VX power input.
 
 ------
 
@@ -226,6 +241,16 @@ JST 3-pin "servo" headers, all with VX power.
 | GND  | VX   | RPM/RX   |  PA2 |
 
 
+The ESC pin headers are designed to accomodate all variations of traditional ESCs and drone ESCs.
+The following combinations are possible:
+
+| Type                  | Header1 (PB6)  | Header2 (PA3) | Header3 (PA2) | Example ESC                     |
+| --------------------- | -------------- | ------------- | ------------- | ------------------------------- |
+| Large heli ESC        | PWM + BEC      | Tele + BEC    | RPM + BEC     | Hobbywing Platinum V4 120A      |
+| Small heli ESC        | PWM + BEC      | RPM + BEC     | Receiver⁶     | Hobbywing Platinum V3 50A       |
+| BLHeli32 ESC          | DShot          | Telemetry     | ExtBEC        | IFlight BLITZ E80               |      
+| BlueJay ESC           | DShot          | ExtBEC        | Receiver⁶     | BLheli_S ESCs                   |
+
 
 ### AUX Connectors
 
@@ -233,7 +258,7 @@ JST GH 4-pin connectors. Up to 6 connectors total.
 
 | Pin1 | Pin2 | Pin3 | Pin4 | Resource  | Notes                      |
 | ---- | ---- | ---- | ---- | --------- | -------------------------- |
-| GND  | 5V   | RX3  | TX3  | PC10,PC11 | UART: ELRS,CRSF,S.Port     |
+| GND  | 5V   | RX3  | TX3  | PC10,PC11 | UART: ELRS,CRSF,S.Port²    |
 | GND  | 5V   | RX4  | TX4  | PA0,PA1   | UART, RPM, ADC             |
 | GND  | 5V   | RX6  | TX6  | PC6,PC7   | UART, CC, LEDS             |
 | GND  | 5V   | RX1  | TX1  | PA9,PA10  | UART                       |
@@ -248,7 +273,7 @@ JST GH 6-pin connector for GPS.
 
 ### Resource Allocation
 
-The STM32 pin selection and resoure allocation could be done like this.
+The STM32 pin selection and resource allocation could be done like this.
 
 | Function      | PIN    | ALT1    | ALT2   | ALT3   | Notes              |
 | ------------- | ------ | ------- | ------ | ------ | -------------------|
@@ -315,11 +340,13 @@ The STM32 pin selection and resoure allocation could be done like this.
 
 ² PC10/PC11 can be configured as UART3 or UART4, or a combination of RX3/TX4, allowing S.BUS and S.Port on the same socket. This is ideal for a dedicated receiver socket.
 
-³ A dual color LED is preferred.
+³ A dual colour LED is preferred.
 
 ⁴ For easy debugging, GND,3V3,SWDIO,SWCLK solder pads should be available on the PCB.
 
 ⁵ PA2/PA3 are ideal for a combined ESC telemetry / RPM / Receiver pin header block, for one-wire receivers. For two-wire (UART) receivers, PC10/PC11 is the best choice.
+
+⁶ Receiver can be connected if ESC telemetry is not used.
 
 ⁸ A high side current sensor is preferred, like IN139. Low side ground shunts should be avoided.
 
