@@ -78,11 +78,11 @@ The servo header is a standard 0.1" pin header. It's common to have the cyclic s
 
 ### Tail servo / ESC
 
-The tail servo pin should be selected so that it is on a different timer than the cyclic servos. For ESC/motor use, DMA must also be available without conflicts (refer to BF documentation). The pin and timer selection must allow BitBang DShot.
+The tail servo pin should be selected so that it is on a different timer than the cyclic servos. For ESC/motor use, DMA must also be available without conflicts (refer to BF documentation). The pin and timer selection must allow DShot BitBang.
 
 ### Main ESC
 
-Main ESC/motor pin should be selected so that it is on a different timer than the tail motor/servo. The pin must have DMA available without conflicts. The pin and timer selection must allow BitBang DShot.
+Main ESC/motor pin should be selected so that it is on a different timer than the tail motor/servo. The pin must have DMA available without conflicts. The pin and timer selection must allow DShot BitBang.
 
 ### ESC telemetry / RPM
 
@@ -218,11 +218,11 @@ For very large helicopters, it may be reasonable to have a separate connector (X
 
 ## Miscellaneous Notes
 
-### Timer1 and Timer8
+### TIM1 and TIM8
 
-BitBang DShot requires one "pacing" timer, either Timer1 or Timer8. In the design, one of them must be reserved for BitBang use.
+DShot BitBang requires one "pacing" timer, either TIM1 or TIM8. In the design, one of them must be reserved for BitBang use.
 
-BitBang uses one "pacing" timer and DMA channel for each GPIO port (PA,PB,PC,etc). It is preferred to have all motor pins located on the same GPIO port; PB in the reference design below.
+One "pacing" timer channel and one DMA channel is required for each GPIO port (PA,PB,PC,PD) with motor pins. It is preferred to have all motor pins located on the same GPIO port, thus using only one timer and DMA channel.
 
 ### I/O Series Resistors
 
@@ -310,8 +310,8 @@ The GPS connector is 6-pin JST-GH (Pixhawk compatible).
 | UART4 Rx      | PA1    | RX4    | T5Ch2 | A1 || RPM, ADC, LED strip |
 | UART5 Tx      | PC12   | TX5    |||| On dedicated GPS header |
 | UART5 Rx      | PD2    | RX5    |||| On dedicated GPS header |
-| UART6 Tx      | PC6    | TX6    | T8Ch1 ||| LEDs, CC, PWM |
-| UART6 Rx      | PC7    | RX6    | T8Ch2 ||| LEDs, CC, PWM |
+| UART6 Tx      | PC6    | TX6    | T8Ch1⁹ ||| LED strip, CC, PWM |
+| UART6 Rx      | PC7    | RX6    | T8Ch2⁹ ||| LED strip, CC, PWM |
 |               |        |
 | SCL1          | PB8    | SCL1   |||| Internal baro |
 | SDA1          | PB9    | SDA1   |||| Internal baro |
@@ -336,7 +336,7 @@ The GPS connector is 6-pin JST-GH (Pixhawk compatible).
 | ADC4          | PC2    | A12 |||| Optional: Vx current sensor⁸ |
 | ADC5          | PC3    | A13 |||| Optional: 5V current sensor⁸ |
 |               |        |
-| LED STRIP     | PA8    | T1Ch1 |||| Optional: Dedicated LED strip |
+| LED STRIP     | PA8    | T1Ch1⁹ |||| Optional: Dedicated LED strip |
 |               |        |
 | BEEPER        | PC13   | GPIO |||| Optional: buzzer |
 | LED1          | PC14   | GPIO |||| Green status LED³ |
@@ -348,9 +348,9 @@ The GPS connector is 6-pin JST-GH (Pixhawk compatible).
 | SWDIO         | PA13   | SWDIO |||| Debugger test pad⁴ |
 | SWCLK         | PA14   | SWCLK |||| Debugger test pad⁴ |
 |               |        |
-| Free⁹         | PB2    |
-| Free⁹         | PC8    |
-| Free⁹         | PC9    |
+| Free¹⁰        | PB2    |
+| Free¹⁰        | PC8    |
+| Free¹⁰        | PC9    |
 
 ¹ The optional motors and servos should have solder pads on the PCB.
 
@@ -366,7 +366,8 @@ The GPS connector is 6-pin JST-GH (Pixhawk compatible).
 
 ⁷ A voltage divider and a filter cap is needed on each ADC input.
 
-⁸ A high side current sensor is preferred, like the IN139. Low side ground shunts should be avoided.
+⁸ A high side current sensor is preferred, like the INA139. Low side ground shunts should be avoided.
 
-⁹ If space permits, all unused/free pins should have solder pads on the PCB.
+⁹ TIM1 can be used only if TIM8 is unused; and vice versa.
 
+¹⁰ If space permits, all unused/free pins should have solder pads on the PCB.
