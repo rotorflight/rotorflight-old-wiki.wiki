@@ -300,8 +300,8 @@ The GPS connector is 6-pin JST-GH (Pixhawk compatible).
 | Motor1        | PB6    | T4Ch1  |||| Main motor |
 | Motor2        | PB7    | T4Ch2  |||| Optional: Second motor¹ |
 |               |        |
-| UART1 Tx      | PA9    | TX1    | T1Ch2 ||| LED strip |
-| UART1 Rx      | PA10   | RX1    | T1Ch3 ||| LED strip |
+| UART1 Tx      | PA9    | TX1    | T1Ch2⁹ ||| LED strip |
+| UART1 Rx      | PA10   | RX1    | T1Ch3⁹ ||| LED strip |
 | UART2 Tx      | PA2    | TX2    | T5Ch3 | T9Ch1 | A2 | RPM, CPPM, ADC, LED strip⁵ |
 | UART2 Rx      | PA3    | RX2    | T5Ch4 | T9Ch2 | A3 | RPM, CPPM, ADC, LED strip⁵ |
 | UART3 Tx      | PC10   | TX3    | TX4 ||| Dedicated Receiver port² |
