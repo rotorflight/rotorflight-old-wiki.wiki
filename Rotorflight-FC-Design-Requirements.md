@@ -292,10 +292,10 @@ The GPS connector is 6-pin JST-GH (Pixhawk compatible).
 
 | Function      | PIN    | ALT1   | ALT2   | ALT3   | ALT4   | Notes     |
 | ------------- | ------ | ------ | ------ | ------ | ------ | ----------|
-| Servo1        | PB0    | T3Ch3  |
-| Servo2        | PB1    | T3Ch4  |
-| Servo3        | PB4    | T3Ch1  |
-| Servo4        | PB5    | T3Ch2  |||| Optional: Fourth cyclic servo¹ |
+| Servo1        | PB4    | T3Ch1  |
+| Servo2        | PB5    | T3Ch2  |
+| Servo3        | PB0    | T3Ch3  |
+| Servo4        | PB1    | T3Ch4  |||| Optional: Fourth cyclic servo¹ |
 | Tail          | PB3    | T2Ch2  |||| Tail servo or motor |
 | Motor1        | PB6    | T4Ch1  |||| Main motor |
 | Motor2        | PB7    | T4Ch2  |||| Optional: Second motor¹ |
