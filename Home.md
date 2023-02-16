@@ -11,7 +11,7 @@ Rotorflight does NOT support multi-rotor 'drones', nor airplanes; it is only for
 
 Rotorflight 1.0 has been released in June 2022. This version that has been tested extensively, ranging from Blade Nanos to XLPower Specter 700s, with excellent results.
 
-[![Specter 700 V2 with Rotorflight](https://img.youtube.com/vi/https://youtu.be/iIHLK_tsKzA/0.jpg)](https://www.youtube.com/watch?v=https://youtu.be/iIHLK_tsKzA)
+[![Specter 700 V2 with Rotorflight](https://img.youtube.com/vi/iIHLK_tsKzA/0.jpg)](https://www.youtube.com/watch?v=iIHLK_tsKzA)
 
 # Download Latest Version
 
