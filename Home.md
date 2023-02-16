@@ -3,7 +3,7 @@
 # Welcome to the Rotorflight Wiki!
 
 Rotorflight is a flight control software suite for single rotor RC helicopters. It is based on Betaflight, with many advanced features added for helicopters. It consists of several components:
-- Rotorflight firmware: the software that runs on your flight controller.
+- Rotorflight Firmware: the software that runs on your flight controller.
 - The Rotorflight Configurator: update and configure the firmware using Windows, macOS or Linux.
 - Optional: Rotorflight Blackbox Explorer: analyse Rotorflight logs on your computer.
 - Optional: Rotorflight LUA scripts: tweak your helicopter on the field using your OpenTX/EdgeTX transmitter.
