@@ -7,33 +7,19 @@ It is based on Betaflight, with many advanced features added for helicopters.
 
 Rotorflight does NOT support multi-rotor 'drones', nor airplanes; it is only for traditinal RC helicopters.
 
-# Rotorflight is WORK-IN-PROGRESS!
+# Rotorflight 1.0
 
-Rotorflight is experimental software under rapid development. This means that many things are changing
-fast, without warning. Things are breaking. New features come and go. Please remember this if considering
-using it for anything else than development purposes.
+Rotorflight 1.0 has been released in June 2022. This version that has been tested extensively, ranging from Blade Nanos to XLPower Specter 700s, with excellent results.
 
-Having said that, anybody willing to sacrifice the time and money is more than welcome to join the development effort!
-Please see [Contributing](https://github.com/rotorflight/rotorflight/wiki/Contributing) for details how to get started.
+[![Specter 700 V2 with Rotorflight](https://img.youtube.com/vi/https://youtu.be/iIHLK_tsKzA/0.jpg)](https://www.youtube.com/watch?v=https://youtu.be/iIHLK_tsKzA)
 
 # Download Latest Version
 
 The latest release can be found on [Releases](https://github.com/rotorflight/rotorflight/wiki/Releases) page.
 
-For development snapshots, please see [News](https://github.com/rotorflight/rotorflight/wiki/News) for details and download links.
-
-# Current Status
-
-Right now the devs are working on improving the documentation (this Wiki), so that more people
-can get involved. Stay tuned!
-
-Please see [Status](https://github.com/rotorflight/rotorflight/wiki/Status) for details.
-
-
 # Recent News & Events
 
 Please see [News](https://github.com/rotorflight/rotorflight/wiki/News) for details.
-
 
 # Discussion & Help
 
