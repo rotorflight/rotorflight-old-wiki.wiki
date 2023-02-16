@@ -32,4 +32,5 @@ Get in touch with fellow Rotorflight users and the developers: [Rotorflight Chat
 
 Also feel free to join the discussion on the Official Rotorflight RCGroups Thread: [Official Rotorflight RCGroups Thread](https://www.rcgroups.com/forums/showthread.php?4000345-Rotorflight-Flight-Control-%28FBL%29-Software-Official-discussion)
 
+There's a lot of in-depth information available in the Wiki. The most important Wiki pages are shown in the sidebar on the right.
 
