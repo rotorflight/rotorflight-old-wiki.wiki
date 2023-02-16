@@ -5,7 +5,15 @@
 Rotorflight is a flight control software suite for single rotor RC helicopters. 
 It is based on Betaflight, with many advanced features added for helicopters. 
 
-Rotorflight does NOT support multi-rotor 'drones', nor airplanes; it is only for traditinal RC helicopters.
+Rotorflight does NOT support multi-rotor 'drones', nor airplanes; it is only for traditional RC helicopters.
+
+The Rotorflight software suite consists of several components:
+- Rotorflight firmware: the software that runs on your flight controller.
+- The Rotorflight Configurator: update and configure the firmware.
+- Optional: Rotorflight Blackbox Explorer: analyse Rotorflight logs.
+- Optional: Rotorflight LUA scripts: tweak your helicopter on the field using you OpenTX/EdgeTX transmitter.
+
+Most Betaflight F4 and F7 flight controllers are compatible with Rotorflight. Since 2023 there are also commercial Rotorflight flight controllers available, such as the [Flywing HELI-F405](https://www.aliexpress.com/item/1005005192661271.html).
 
 # Rotorflight 1.0
 
@@ -13,7 +21,7 @@ Rotorflight 1.0 has been released in June 2022. This version has been tested ext
 
 [![Specter 700 V2 with Rotorflight](https://img.youtube.com/vi/iIHLK_tsKzA/0.jpg)](https://www.youtube.com/watch?v=iIHLK_tsKzA)
 
-# Download Latest Version
+# Latest Version
 
 The latest release can be found on [Releases](https://github.com/rotorflight/rotorflight/wiki/Releases) page.
 
