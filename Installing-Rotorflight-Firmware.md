@@ -1,5 +1,5 @@
 ### Install Rotorflight Configurator
-Start by downloading and installing the latest Rotorflight Configurator [release](Releases). This walk-through uses Windows, but it should also work on Linux or Mac OS.
+Start by downloading and installing the latest Rotorflight Configurator [release](Releases). This walk-through uses Windows, but it should also work on Linux or macOS.
 
 ### Install Drivers
 On Windows, install the STM USB Drivers from the links on the Rotorflight Configurator page.
