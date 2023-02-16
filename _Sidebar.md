@@ -2,11 +2,9 @@
 
 # Release Notes
  - [News](News)
-<!-- - [Current Status](Status) -->
  - [Rotorflight Releases](Releases)
 
 # Getting Started
-<!-- - [Downloading Snapshots](Snapshots) -->
  - [Installing Rotorflight Firmware](Installing-Rotorflight-Firmware)
 
 # Configuration
