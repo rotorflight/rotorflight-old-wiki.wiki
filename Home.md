@@ -20,7 +20,7 @@ Rotorflight 1.0 has been released in June 2022. This version has been tested ext
 
 # Latest Version
 
-The latest release can be found on [Releases](https://github.com/rotorflight/rotorflight/wiki/Releases) page.
+The latest release can be found on the [Releases](https://github.com/rotorflight/rotorflight/wiki/Releases) page.
 
 # Recent News & Events
 
