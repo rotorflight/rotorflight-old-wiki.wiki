@@ -1,4 +1,21 @@
 
+## Rotorflight Configurator Release 1.0.2 is ready!!!
+
+**NOTE!** All Rotorflight users are encouraged to update!
+
+This release is a minor update on the 1.0.x line, for enabling the new flight controllers designed for Rotorflight.
+
+- The Configurator is available for download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+
+### Changes since 1.0.1 Release
+
+- FlyWing HELI405 Flight Controller available in the Configurator
+- Use Rotorflight repo for unified target configurations
+- Fix CLI scrollbar bug
+- Include 32bit Windows installer
+
+***
+
 ## Rotorflight Firmware Snapshot 4.2.14-20221221 is ready!
 
 This snapshot is fixing the bugs found since the previous release.
