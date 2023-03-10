@@ -18,6 +18,7 @@ first.
 The following features and peripherals are mandatory:
 
 - Gyroscope & Accelerometer
+- Barometer
 - Blackbox (flash chip or SD card)
 - Indicator LEDs (Power, GPIO)
 - DFU button
@@ -27,8 +28,8 @@ The following features and peripherals are mandatory:
 
 Optional peripherals and features:
 
-- Barometer
-- Extra voltage/current sensors (ADC)
+- Voltage sensor (ADC) for main battery (Vbat)
+
 
 
 ### Gyroscope & Accelerometer
@@ -39,7 +40,6 @@ The supported gyro&acc chips are:
 - ICM42688P
 - ICM20689
 - ICM20602
-- MPU6000
 
 Other models are not supported.
 
@@ -50,6 +50,7 @@ The supported barometer chips are:
 - DPS310
 - BMP280
 - BMP388
+- SPL06
 
 Other barometer models - like BMP390 - will be supported in the future.
 
@@ -105,13 +106,13 @@ The RPM inputs require over-voltage protection diodes. Any pin header that provi
 
 
 
-## AUX Connections
+## Extension Ports
 
-The AUX connection headers are for any extra peripherals, including receivers.
+The extension ports are for any extra peripherals, including receivers.
 
-The AUX headers are primarily for UARTs, but because of the STM32 flexibility, they can be configured for other functions too.
+The ports are primarily for UARTs, but because of the STM32 flexibility, they can be configured for other functions too.
 
-Possible functions for the AUX headers are:
+Possible functions are:
 
 - UART
 - I2C
@@ -190,27 +191,12 @@ The SWD pins PA13 and PA14 must be exposed on test pads on the PCB, along with t
 
 ## Power
 
-### 3.3V
-
-Two regulators are needed for 3.3V, one for the MCU and another one for the noise sensitive devices, like the gyro and the baro.
-
-If the 3.3V is also used for DSM, it should be provided by the MCU regulator, which must be large enough for the extra current drawn by the DSM receiver.
-
-The regulators should be fed from the VX power bus.
-
 ### 5V
 
 A 5V power must be provided for the external devices.
 
 The regulator should be able to provide at last 1A current, preferably 2A.
 
-The regulator should be fed from the VX power bus. An LDO regulator is needed, as the VX voltage range is 6..8.4V.
-
-### 4.5V USB Power
-
-Some of the UART sockets may be powered from a 4.5V power bus, which is fed through diodes from both the 5V power and the USB power buses.
-
-This is especially useful for the dedicated receiver socket, as it would allow setting up the system with with the USB power only.
 
 ### VX (BEC power)
 
@@ -239,5 +225,5 @@ __This is unnecessary, and will do more harm than good.__
 
 The signal pins on the MCU shall be connected directly to the pin headers or connectors, without series resistors.
 
-Some pins may require Zeners for over-voltage protection, though.
+Some pins may require over-voltage protection diodes.
 
