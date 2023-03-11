@@ -49,9 +49,9 @@ All pin headers in these blocks have a common GND and a common VX (BEC power).
 
 | Label    | Pin1 | Pin2 | Pin3 | MCU Pin |
 | -------- | ---- | ---- | ---- | ------- |
-| S1       | GND  | VX   | PWM  | PB0     |
-| S2       | GND  | VX   | PWM  | PB1     |
-| S3       | GND  | VX   | PWM  | PB4     |
+| S1       | GND  | VX   | PWM  | PB4     |
+| S2       | GND  | VX   | PWM  | PB5     |
+| S3       | GND  | VX   | PWM  | PB0     |
 | TAIL     | GND  | VX   | PWM  | PB3     |
 |          |      |      |      |         |
 | ESC      | GND  | VX   | SIG  | PB6     |
