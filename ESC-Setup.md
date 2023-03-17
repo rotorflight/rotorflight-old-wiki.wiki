@@ -15,7 +15,7 @@ However, enable damping on the ESC for the tail motor if you have one. It will i
 For BLHeli_S ESC you will need to update the firmware to Bluejay in order to use bidirectional DSHOT. Step by step details can be found [Blheli_S to Bluejay](Blheli_S-to-Bluejay).
 
 # 2. KISS ESC Telemetry
-KISS ESCs, like the [KISS 24A](https://www.rcgroups.com/forums/showthread.php?2555162-KISS-ESC-24A-Race-Edition-Flyduino-32bit-ESC) and most BLHeli_32 ESCs support KISS telemetry over a seperate wire from the ESCs to the FC. The [protocol](https://www.rcgroups.com/forums/showatt.php?attachmentid=8524039&d=1450424877) has frames of 80 bytes and communicates with the FC at 115200 baud, enabling a maximum rate of 1KHz. That's enough for governing and RPM filtering. Here's more info on [how to set this up](https://oscarliang.com/esc-telemetry-betaflight/).
+KISS ESCs, like the [KISS 24A](https://www.rcgroups.com/forums/showthread.php?2555162-KISS-ESC-24A-Race-Edition-Flyduino-32bit-ESC) and most BLHeli_32 ESCs support KISS telemetry over a seperate wire from the ESCs to the FC. The [protocol](https://www.rcgroups.com/forums/showatt.php?attachmentid=8524039&d=1450424877) has frames of 10 bytes and communicates with the FC at 115200 baud, enabling a maximum rate of 1KHz. That's enough for governing and RPM filtering. Here's more info on [how to set this up](https://oscarliang.com/esc-telemetry-betaflight/).
 
 Other ESCs may also have telemetry output. The [MSRC project lists a few](https://github.com/dgatf/msrc#available-esc-telemetry). However, the rate of those protocols is too slow for governing or RPM filtering. For example, the Hobbywing Platinum V3/4/5 telemetry update rate crawls at 50Hz.
 
