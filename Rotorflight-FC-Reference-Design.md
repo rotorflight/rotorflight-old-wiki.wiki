@@ -52,16 +52,16 @@ All pin headers in these blocks have a common GND and a common VX (BEC power).
 | S1       | GND  | VX   | PWM  | PB4     |
 | S2       | GND  | VX   | PWM  | PB5     |
 | S3       | GND  | VX   | PWM  | PB0     |
-| TAIL     | GND  | VX   | PWM  | PB3     |
+| RUD      | GND  | VX   | PWM  | PB3     |
 |          |      |      |      |         |
 | ESC      | GND  | VX   | SIG  | PB6     |
-| TELE     | GND  | VX   | SIG  | PA3     |
+| RPM      | GND  | VX   | SIG  | PA3     |
 | SBUS     | GND  | VX   | SIG  | PA2     |
 
 The ESC pin headers are designed to accommodate all variations of traditional and drone ESCs.
 The following combinations are possible:
 
-| Type                  | ESC Header     | TELE Header   | SBUS Header   | Example ESC                     |
+| Type                  | ESC Header     | RPM Header    | SBUS Header   | Example ESC                     |
 | --------------------- | -------------- | ------------- | ------------- | ------------------------------- |
 | Large heli ESC        | PWM + BEC      | Tele + BEC    | RPM + BEC     | Hobbywing Platinum V4 120A      |
 | Small heli ESC        | PWM + BEC      | RPM + BEC     | S.BUS⁶        | Hobbywing Platinum V3 50A       |
@@ -72,9 +72,26 @@ A one-wire receiver can be connected to the SBUS header, if the ESC Telemetry fe
 The receiver must be high voltage capable, e.g. up to 8.4V.
 
 
+### Extended Servo and Motor Port
+
+In case four cyclic servos are required, the following pinout with two 4x3 blocks can be used.
+
+| Label    | Pin1 | Pin2 | Pin3 | MCU Pin |
+| -------- | ---- | ---- | ---- | ------- |
+| S1       | GND  | VX   | PWM  | PB4     |
+| S2       | GND  | VX   | PWM  | PB5     |
+| S3       | GND  | VX   | PWM  | PB0     |
+| S4       | GND  | VX   | PWM  | PB1     |
+|          |      |      |      |         |
+| RUD      | GND  | VX   | PWM  | PB3     |
+| ESC      | GND  | VX   | SIG  | PB6     |
+| RPM      | GND  | VX   | SIG  | PA3     |
+| SBUS     | GND  | VX   | SIG  | PA2     |
+
+
 ### Expansion Port A
 
-Port A is primarily a UART port.
+Port A is primarily a UART port. It shall be laballed with Ⓐ.
 
 The connector type is 4-pin JST-GH, with the following pinout:
 
@@ -90,7 +107,7 @@ or two voltage inputs for the ADC.
 
 ### Expansion Port B
 
-Port B is primarily a UART port.
+Port B is primarily a UART port. It shall be laballed with Ⓑ.
 
 The connector type is 4-pin JST-GH, with the following pinout:
 
@@ -105,7 +122,7 @@ Port B can be also used for Camera Control, or for LED Strip.
 
 ### Expansion Port C
 
-Port C is a UART port or an I2C port.
+Port C is a UART port or an I2C port. It shall be laballed with Ⓒ.
 
 The connector type is 4-pin JST-GH, with the following pinout:
 
@@ -119,7 +136,7 @@ The signal pins are connected to PB10 (TX) and PB11 (RX).
 
 ### Expansion Port D
 
-Port D is primarily a UART port.
+Port D is primarily a UART port. It shall be laballed with Ⓓ.
 
 The connector type is 4-pin JST-GH, with the following pinout:
 
@@ -134,7 +151,7 @@ Port D can be also used for Camera Control or LED Strip.
 
 ### Expansion Port E
 
-Port E is a UART port.
+Port E is a UART port. It shall be laballed with Ⓔ.
 
 The connector type is 4-pin JST-GH, with the following pinout:
 
@@ -147,7 +164,7 @@ The signal pins are connected to PC12 (TX) and PD2 (RX).
 
 ### Expansion Port F
 
-Port F is a UART port.
+Port F is a UART port. It shall be laballed with Ⓕ.
 
 The connector type is 4-pin JST-GH, with the following pinout:
 
@@ -160,7 +177,7 @@ The signal pins are connected to PC10 (TX) and PC11 (RX).
 
 ### Expansion Port G
 
-Port G is primarily for a UART/GPS and a I2C/Compass.
+Port G is primarily for a UART/GPS and a I2C/Compass. It shall be laballed with Ⓖ.
 
 The connector type is 6-pin JST-GH, with the following pinout:
 
@@ -200,7 +217,7 @@ either DSM Port, or Port D - or both.
 | Servo2        | PB5    | T3Ch2  |
 | Servo3        | PB0    | T3Ch3  |
 | Servo4        | PB1    | T3Ch4  |||| Optional: Fourth cyclic servo¹ |
-| Tail          | PB3    | T2Ch2  |||| Tail servo or motor |
+| Rudder        | PB3    | T2Ch2  |||| Tail servo or motor |
 | Motor1        | PB6    | T4Ch1  |||| Main motor |
 | Motor2        | PB7    | T4Ch2  |||| Optional: Second motor¹ |
 |               |        |
@@ -237,8 +254,8 @@ either DSM Port, or Port D - or both.
 | ADC1          | PC0    | A10 |||| Optional: Vbat voltage sensor⁷ |
 | ADC2          | PC1    | A11 |||| Vx voltage sensor⁷ |
 | ADC3          | PC2    | A12 |||| 5V voltage sensor⁷ |
-| ADC4          | PC3    | A13 |||| Optional: Vx current sensor⁸ |
-| ADC5          | PC4    | A14 |||| Optional: 5V current sensor⁸ |
+| ADC4          | PC3    | A13 |||| Optional: Vx current sensor⁸ or external input |
+| ADC5          | PC4    | A14 |||| Optional: 5V current sensor⁸ or external input |
 |               |        |
 | LED STRIP     | PA8    | T1Ch1⁹ |||| Optional: Dedicated LED strip |
 |               |        |
@@ -268,7 +285,7 @@ either DSM Port, or Port D - or both.
 
 ⁶ A receiver can be connected if ESC telemetry is not used. PA2 and PA3 also support CPPM receivers.
 
-⁷ A voltage divider and a filter cap is needed on each ADC input. The cutoff frequency for the input filter should be ~ 100Hz.
+⁷ A voltage divider and a filter cap is needed on each ADC input. The cutoff frequency for the input filter should be ~ 25Hz.
 
 ⁸ A high side current sensor is preferred, like the INA139. Low side ground shunts should be avoided.
 
