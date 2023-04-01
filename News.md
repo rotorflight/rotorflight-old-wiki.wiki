@@ -1,3 +1,27 @@
+## Rotorflight snapshot 2.0.0-20230401 is ready
+
+**NOTE!** This is the _first public_ snapshot of Rotorflight-2.
+
+**NOTE!** This snapshot is not suitable for end-users. It is intended for beta-testers.
+
+- The Configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+- The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
+
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+
+Lots of development time has gone into Rotorflight-2 (RF2). Most features in the firmware have been rewritten,
+with the knowledge learned from Rotorflight-1. The firmware has been upgraded to the BF4.3 level. Numerous issues
+have been fixed.
+
+The development is continuing strong. The firmware is now receiving only minor updates, but the Configurator and 
+Blackbox development is gaining speed.
+
+New snapshots should arrive biweekly or so.
+
+Happy flying!
+
+***
 
 ## Rotorflight Configurator Release 1.0.2 is ready!!!
 
