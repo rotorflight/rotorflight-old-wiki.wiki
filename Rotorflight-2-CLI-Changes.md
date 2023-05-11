@@ -113,24 +113,16 @@ CLI commands listed below.
 
 ```
 set gyro_decimation_hz = 250
-set gyro_lpf1_type = BIQUAD
-set gyro_lpf1_static_hz = 150
+set gyro_lpf1_type = FIRST_ORDER
+set gyro_lpf1_static_hz = 125
 set gyro_lpf1_dyn_min_hz = 25
-set gyro_lpf1_dyn_max_hz = 200
-set gyro_lpf2_type = PT1
+set gyro_lpf1_dyn_max_hz = 150
+set gyro_lpf2_type = NONE
 set gyro_lpf2_static_hz = 0
 set gyro_notch1_hz = 0
 set gyro_notch1_cutoff = 0
 set gyro_notch2_hz = 0
 set gyro_notch2_cutoff = 0
-set dterm_lpf1_type = PT1
-set dterm_lpf1_static_hz = 15
-set dterm_lpf1_dyn_min_hz = 0
-set dterm_lpf1_dyn_max_hz = 0
-set dterm_lpf2_type = PT1
-set dterm_lpf2_static_hz = 0
-set dterm_notch_hz = 0
-set dterm_notch_cutoff = 0
 ```
 
 ## Blackbox
