@@ -235,9 +235,15 @@ set way_d_gain = 10
 set way_f_gain = 0
 ```
 
-#### `pid_dterm_mode = <0|1>`
+#### `pid_dterm_mode = <GYRO|ERROR>`
 
-Selects between D-term on gyro signal (0) vs. on error signal (1).
+Selects between D-term on gyro signal vs. on error signal for cyclic.
+
+Available in modes 2 and 9.
+
+#### `pid_dterm_mode_yaw = <GYRO|ERROR>`
+
+Selects between D-term on gyro signal vs. on error signal for yaw.
 
 Available in modes 2 and 9.
 
@@ -275,14 +281,6 @@ Available in modes 2 and 9. Equivalent to RF1 D-term PT1 filter.
 Must be set to a reasonable value for D-term to work.
 Typical values 10..40.
 
-#### `pitch_f_cutoff = <Hz>`
-
-FF-term highpass filter cutoff. 0 = disabled.
-
-A new idea about how to do FF. Needs evaluation.
-
-Available in modes 2 and 9.
-
 #### `pitch_error_cutoff = <Hz>`
 
 Error term bandwidth limit. 0 = disabled.
@@ -292,9 +290,9 @@ Available in modes 1, 2 and 9.
 #### `pitch_gyro_cutoff = <Hz>`
 
 Gyro signal bandwidth limit, separate for each axis. 0 = disabled.
-This is an extra PT1 filter for each gyro axis.
+This is an extra First Order filter for each gyro axis.
 
-Available in modes 2 and 9.
+Available in modes 1, 2 and 9.
 
 #### `iterm_relax_type = <OFF|RP|RPY>`
 
