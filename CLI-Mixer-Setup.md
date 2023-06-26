@@ -26,13 +26,26 @@ Example:
 
 ## Mixer commands
 
-The `mixer rule` settings define how the logical flight controls (pitch, roll, etc) are translated into servo commands (and motor commands, for a driven tail). The correct rules will depend on your swashplate and tail type.
+The `mixer rule` settings define how the logical flight controls (pitch, roll, etc) are translated into servo commands (and motor commands, for a driven tail). The correct rules will depend on your swashplate and tail type. 
 
 The `mixer input` settings define the limits and scaling factors for the inputs (flight controls).
 
 The `mixer override` command is used for setup and testing purposes. The values are not stored.
 
 Please see [CLI Commands](https://github.com/rotorflight/rotorflight/wiki/CLI-Commands#mixer) for a full reference.
+
+## Mixer rules and motors
+
+All configurations have at a main motor, so make sure to add this to the rules. 
+```
+mixer rule 10 set ST M1 1000 0 
+```
+It sends ST (stabilized throttle) to motor M1, the main motor.
+
+If you're using a motor driven tail, send SY (stabilized yaw) to M2, the tail motor.
+```
+mixer rule 11 set SY M2 1000 0 
+```
 
 ## Mixer rules and swashplate setup
 
