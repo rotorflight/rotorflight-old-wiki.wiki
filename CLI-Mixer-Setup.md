@@ -36,7 +36,7 @@ Please see [CLI Commands](https://github.com/rotorflight/rotorflight/wiki/CLI-Co
 
 ## Mixer rules and motors
 
-All configurations have at a main motor, so make sure to add this to the rules. 
+All configurations have a main motor, so make sure to add this to the rules. 
 ```
 mixer rule 10 set ST M1 1000 0 
 ```
