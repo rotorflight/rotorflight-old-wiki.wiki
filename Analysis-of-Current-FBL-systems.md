@@ -26,9 +26,10 @@
 
 
 ### Notes for Vbar:
-	Register 31 is the normal I gain
-	Register 32 is the fast flight I gain
-	Register 33 is the master gain / 2
+    Register 31 is the normal I gain
+    Register 32 is the fast flight I gain
+    Register 33 is the master gain / 2
+    Register 41 corresponds to Style
 
 
 ## Brain/iKON 2 (Not verified yet)
