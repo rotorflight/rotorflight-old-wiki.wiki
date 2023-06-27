@@ -6,7 +6,7 @@
 ## Vbar 5.3
 1. (Updated again) Vbar 5.3 does use I decay but rather fast, around 2.5s linear decay from full charge to zero charge at maximum collective pitch to around 50% collective pitch. And two-stage decay at collective less than 50%. 
 Which is linear at high I term and exponential at low I term. The rate of the linear term does not seem to change. 
-I also believe that the exponential rate in the second stage change w.r.t collective position so that the slope at transition is always the same. (i.e. lower rate at higher threshold at low collective, higher rate at lower threshold at higher collective.) 
+I also believe that the exponential rate in the second stage changes w.r.t collective position so that the slope at transition is always the same (smooth). Which means lower rate at higher threshold at low collective, and higher rate at lower threshold at higher collective.
 At zero collective, the transition threshold is at maximum. meaning more (and slower) exponential decay than other conditions. 
 And the threshold of the transition seems to scale linearly with collective up to +- 50% collective.
 Here is a simple demonstration:<br /> <img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/Normal%20I%20Decay%20Pattern.jpg" width="600"> 
@@ -18,20 +18,19 @@ Here is a simple demonstration:<br /> <img src="https://github.com/rotorflight/r
 
 5. IMPORTANT: there is another I term (fast flight integral) that corresponds to collective. 
 If it is charged positive on positive collective, it becomes negative on negative collective.
-At constant collective, it behaves like normal I gain. 
-It charges up at a constant rate, depends on positive or negative collective. 
+At constant collective, it behaves like normal I gain with linear discharge. 
+It charges up at a constant rate. The sign depends on positive or negative collective. 
 It does not have effect on input at zero collective.
 Here is a pseudocode:<br /> <img style="float: right;" src="https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/algorithm-1a.png" width="600">  
 When charged up with roughly 2 second at 25% cyclic, It has a very long decay that changes with collective. Around 8-9s linear at zero collective, 60s linear decay at 50% and 70s linear decay at full collective. Here is a demonstration: <br /> <img style="float: right;" src="https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/FFI%20Decay%20Pattern.jpg" width="600">  
 Here is a pseudocode for the decay:<br /> <img style="float: right;" src="https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/FFI%20Decay%20Pseudo%20Code.jpg" width="600">  
 Which is based on measurement: <br /> <img style="float: right;" src="https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/Measured%20Discharge%20Time.png" width="600">  
 This change of discharge rate results in seemingly lower charging rate at low collective: <br /> <img style="float: right;" src="https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/Measured%20Charge%20Rate.png" width="600">  
-In addition, it does not charge with large cyclic input that also push the term over a limit for (probably) safety reasons.
-The logic is likely that when cyclic input is large, the term reaches limit and reset itself to prevent spool-up accidents. 
-But it does charge up when input is rather small or short.
+In addition, it does not charge with large cyclic input that also exceed a set threshold of FFI charge (probably) for safety reasons.
+The logic is likely that when the charge exceed a threshold and the cyclic input is higher than its threshold, the FFI charge will be set to zero to prevent spool-up accidents. Note, both conditions has to be fulfilled for this reset to happen. In another word, it does not set to zero when input is rather small or short.
 6. The autotrim should be trimming the swashplate center or leveling position
 7. (updated) BOTH I terms (normal and Fast Flight) does the piro-correction, where it would be added to other axis when pirouetting.
-8. A simplified pseudocode for the control loop is something like: <br /> <img style="float: right;" src="https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/Control%20Output%20Logic%20Latex.png" width="600">  
+8. A simplified pseudocode for the control loop is something like: <br /> <img style="float: right;" src="https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/Control%20Output%20Logic%20Latex.png" width="600"> 
  
 
 
@@ -40,6 +39,7 @@ But it does charge up when input is rather small or short.
     Register 32 is the fast flight I gain
     Register 33 is the master gain / 2
     Register 41 corresponds to Style
+    The xxtreme version has significantly lower I-relax frequency threshold
 
 
 ## Brain/iKON 2 (Not verified yet)
