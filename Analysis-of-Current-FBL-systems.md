@@ -9,7 +9,7 @@
 	I also believe that the exponential rate in the second stage change w.r.t collective position so that the slope at transition is always the same. (i.e. lower rate at higher threshold at low collective, higher rate at lower threshold at higher collective.) 
 	At zero collective, the transition threshold is at maximum. meaning more exp decay than other conditions. 
 	And the threshold of the transition seems to scale linearly with collective up to +- 50% collective.
-2. Vbar 5.3 does use I relax to shape fast I term inputs
+2. (Updated) Vbar 5.3 does use I relax to shape fast I term inputs. The I relax seems to completely freezes the Normal I charge and discharge. However, it doesn't affect the FFI charge.
 3. There is no collective impulse FF on yaw
 4. The cyclic FF on yaw corresponds the cyclic position, has little to do with input
 5. IMPORTANT: there is another I term (fast flight integral) that corresponds to collective. 
