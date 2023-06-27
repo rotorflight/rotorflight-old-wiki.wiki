@@ -38,3 +38,13 @@
 3. iKON does not have Fast Flight I term
 
 (We need more testing from other FC's)
+
+## Image samples
+
+![Algorithm 1a](https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/algorithm-1a.png)
+
+![Algorithm 1a](https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/algorithm-1b.png)
+
+![Algorithm 1a](https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/diagram-1.png)
+
+
