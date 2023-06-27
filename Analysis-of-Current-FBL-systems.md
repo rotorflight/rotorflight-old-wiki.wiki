@@ -4,7 +4,7 @@
 # Commercial FCs and how they seem to work (06/27)
 
 ## Vbar 5.3
-1. (Updated again) Vbar 5.3 does use I decay but rather fast, around 2.5s linear decay from full charge to zero charge at maximum collective pitch to around 50% collective pitch. And two-stage decay at other conditions. 
+1. (Updated again) Vbar 5.3 does use I decay but rather fast, around 2.5s linear decay from full charge to zero charge at maximum collective pitch to around 50% collective pitch. And two-stage decay at collective less than 50%. 
 Which is linear at high I term and exponential at low I term. The rate of the linear term does not seem to change. 
 I also believe that the exponential rate in the second stage change w.r.t collective position so that the slope at transition is always the same. (i.e. lower rate at higher threshold at low collective, higher rate at lower threshold at higher collective.) 
 At zero collective, the transition threshold is at maximum. meaning more (and slower) exponential decay than other conditions. 
