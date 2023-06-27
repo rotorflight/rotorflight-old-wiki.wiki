@@ -10,11 +10,11 @@ I also believe that the exponential rate in the second stage change w.r.t collec
 At zero collective, the transition threshold is at maximum. meaning more (and slower) exponential decay than other conditions. 
 And the threshold of the transition seems to scale linearly with collective up to +- 50% collective.
 Here is a simple demonstration:<br /> <img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/Normal%20I%20Decay%20Pattern.jpg" width="600"> 
-2. (Updated) Vbar 5.3 does use I relax to shape fast I term inputs. The I relax seems to completely freezes the Normal I charge and discharge. However, it doesn't affect the FFI charge.
+2. (Updated) Vbar 5.3 does use I relax to shape fast I term inputs. The I relax seems to completely freezes the Normal I charge and discharge. However, it doesn't affect the Fast Flight I charge.
 
-3. There is no collective impulse FF on yaw
+3. There is no collective impulse Feed Forward on yaw
 
-4. The cyclic FF on yaw corresponds the cyclic position, has little to do with input
+4. The cyclic Feed Forward on yaw corresponds the cyclic position, has little to do with input
 
 5. IMPORTANT: there is another I term (fast flight integral) that corresponds to collective. 
 If it is charged positive on positive collective, it becomes negative on negative collective.
