@@ -38,8 +38,13 @@ The logic is likely that when the charge exceed a threshold and the cyclic input
     Register 31 is the normal I gain
     Register 32 is the fast flight I gain
     Register 33 is the master gain / 2
-    Register 41 corresponds to Style
+    Register 41 corresponds to P gain
+    Register 72 corresponds to D gain
     The xxtreme version has significantly lower I-relax frequency threshold
+
+Default is 41 10, 72 3
+Style 40 is 41 40, 72 2
+Style 120 is 41 -30, 72 5
 
 
 ## Brain/iKON 2 (Not verified yet)
