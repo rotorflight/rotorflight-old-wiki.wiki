@@ -42,9 +42,9 @@ The logic is likely that when the charge exceed a threshold and the cyclic input
     Register 72 corresponds to D gain
     The xxtreme version has significantly lower I-relax frequency threshold
 
-Default is 41 10, 72 3
-Style 40 is 41 40, 72 2
-Style 120 is 41 -30, 72 5
+Default is 41 10, 72 3  
+Style 40 is 41 40, 72 2  
+Style 120 is 41 -30, 72 5  
 
 
 ## Brain/iKON 2 (Not verified yet)
