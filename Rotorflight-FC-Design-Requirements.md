@@ -38,8 +38,8 @@ The supported gyro&acc chips are:
 
 - BMI270
 - ICM42688P
-- ICM20689
-- ICM20602
+- ~~ICM20689~~ (supported but poor performance)
+- ~~ICM20602~~ (supported but poor performance)
 
 Other models are not supported.
 
@@ -47,20 +47,23 @@ Other models are not supported.
 
 The supported barometer chips are:
 
-- DPS310
-- BMP280
-- BMP388
 - SPL06
+- DPS310
+- ~~BMP280~~ (supported but poor performance)
+- ~~BMP388~~ (supported but poor performance)
 
 Other barometer models - like BMP390 - will be supported in the future.
 
 ### Blackbox Flash
 
-The minimum flash size for the Blackbox is 1Gbit (128Mb x 8).
+The minimum suggested flash size for the Blackbox is 1Gbit (128Mb x 8).
 
 The supported SPI flash chips are:
 
-- W25N01G
+- Winbond W25N01G
+- ~~Winbond W25Q64~~ (supported but not large enough for RF use)
+- ~~Winbond W25Q128~~ (supported but not large enough for RF use)
+- ~~Winbond W25Q256~~ (supported but not large enough for RF use)
 
 Larger flash chips - like W25N02 and W25N04 - will be supported in the future.
 
