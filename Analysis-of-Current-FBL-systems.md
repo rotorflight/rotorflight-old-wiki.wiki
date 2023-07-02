@@ -52,7 +52,19 @@ Style 120 is 41 -30, 72 5
 2. It seems like the I decay has two stages. When the error term is large, it decays linearly. When error is small, it decays exponentially. This might explain why it has good tracking and strong damping because large I decays slower than smaller I.
 3. iKON does not have Fast Flight I term
 
+
+## Pure Speculation of the new JR gyro by Nick Maxwell
+1. It tunes based on the heli parameters, I assume you would enter size, wight, blade length, etc. He specifically said that he doesn't want to disclose too much because it is very easy for other manufactures to implement.
+2. It does piroflip on servo as startup check (neat!)
+3. It is developed based on PX4
+4. Important: Nick mentioned that "It's gonna do some wonky stuff outside of setup mode", which makes me think it might be the first FBL that implements wobble correction. From what I see him flying in February, the stops are very crispy. I could not see any shaking motion during high disturbance (like rainbow stops). He also specifically said that they took tick-tock into account when developing the gyro.
+5. It also performs extremely well with jumping headspeed. No tail wondering and no shake on cyclic during hard collective stops even though the headspeed dropped significantly. This made me wonder if it has something to do with gain scheduling with RPM feedback. 
+6. From slowmo of high speed maneuvers, it certainly used something similiar to FFI-term.
+
+
 (We need more testing from other FC's)
+
+
 
 
 ## Appendix:
