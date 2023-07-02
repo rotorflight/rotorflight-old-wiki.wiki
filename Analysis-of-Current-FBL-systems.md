@@ -1,7 +1,7 @@
 # Aerodynamic Stability and Flight Control Mechanisms Unveiled through In-Depth Study of Flybarless Controllers: A Comprehensive Analysis
 
 
-# Commercial FCs and how they seem to work (06/27)
+# Commercial FCs and how they seem to work (07/01)
 
 ## Vbar 5.3
 1. (Updated again) Vbar 5.3 does use I decay but rather fast, around 2.5s linear decay from full charge to zero charge at maximum collective pitch to around 50% collective pitch. And two-stage decay at collective less than 50%. 
