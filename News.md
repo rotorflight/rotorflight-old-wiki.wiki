@@ -1,3 +1,21 @@
+## Rotorflight Configurator snapshot 2.0.0-20230702 is ready
+
+**NOTE!** This is a HOTFIX for the Configurator. Please use the other components from the 20230628 snapshot.
+
+**NOTE!** This snapshot is not suitable for end-users. It is intended for beta-testers.
+
+- The Configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+- The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
+
+Changes to the Configurator:
+- Receiver tab channel mixup fixed
+- Failsafe tab channel order fixed
+- Rates tab collective update fixed
+- Missing translations fixed
+
+***
+
 ## Rotorflight snapshot 2.0.0-20230628 is ready
 
 **NOTE!** This snapshot is not suitable for end-users. It is intended for beta-testers.
