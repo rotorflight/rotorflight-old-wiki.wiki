@@ -13,8 +13,8 @@ If both Frequency Sensor and telemetry RPM signals are available, the Frequency 
 ## Configuration
 
 First, a pin must be configured for frequency sensor use. The pin _must_ be connected to a timer with exclusive access.
-In other words, there must be a free timer, not used by anything else, and one of its channels must be available
-on a pin that is connected to the FC's solder pads. Once we know which timer and pin we can use, it can be configured for
+In other words, there must be a free timer, not used by anything else, and one of its positive channels must be available
+on a pin that is connected to the FC's solder pads. Negative channels, like CH3N, can't be used as inputs. Once we know which timer and pin we can use, it can be configured for
 frequency sensor use. This can be done via the [Custom defaults remapping spreadsheet](Custom-defaults-remapping-spreadsheet) or by reading through the STM32 manual for your processor.
 
 In this example, we have chosen to use the LED_STRIP pin as our frequency input. We see there is only one option (Timer1) on AF1. We can use this pin but must not allocate any of the Servos or Motors to Timer1. Only the motor pins share this timer so we can choose either AF2 (timer3) or AF3 (timer8).
