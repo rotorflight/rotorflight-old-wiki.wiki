@@ -1,6 +1,6 @@
 > ### The Frequency Sensor is a feature for acquiring the motor RPM.
 
-Typically it is used when the RPM is not available via ESC telemetry. Only BLHeli_32 and some BLHeli_S ESCs support Dshot/KISS telemetry, so this feature is needed with a wide range of traditional ESCs.
+Typically it is used when the RPM is not available via ESC telemetry. Only BLHeli_32, some BLHeli_S and APD F3 ESCs support Dshot/KISS telemetry, so this feature is needed with a wide range of traditional ESCs.
 
 The RPM signal is used in multiple places in the FC, e.g. in the PID control, the governor and the RPM-filter. If these features are not needed, then there is no need for the frequency sensor either.
 
