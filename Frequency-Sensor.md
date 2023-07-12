@@ -6,6 +6,8 @@ The RPM signal is used in multiple places in the FC, e.g. in the PID control, th
 
 An electrical frequency signal is provided by some ESCs, e.g. Hobbywing with the "yellow" wire. Or it can come from an RPM sensor, which is converting the motor three-phase voltages into a frequency signal - e.g. Hobbywing RPM sensor. Please refer to your ESC's or sensor's manuals how to connect them correctly.
 
+Note about the Hobbywing RPM sensor: it's the safest to power it with 3.3V, as the input voltage of the sensor is also the output voltage of the RPM signal it generates. All inputs on a STM32 MCU tolerate 3.3V, and some will also accept 5V. But if you're using a 8.4V BEC to power the sensor, you'll likely damage the MCU.
+
 Up to two frequency sensors are supported, for acquiring motor #1 and motor #2 speed.
 
 If both Frequency Sensor and telemetry RPM signals are available, the Frequency Sensor has precedence.
