@@ -8,7 +8,7 @@ Rotorflight is a flight control software suite for single rotor RC helicopters. 
 - Optional: Rotorflight Blackbox Explorer: analyse Rotorflight logs on your computer.
 - Optional: Rotorflight LUA scripts: tweak your helicopter on the field using your OpenTX/EdgeTX transmitter.
 
-Most Betaflight F4 and F7 flight controllers are compatible with Rotorflight. Since 2023 there are also commercial Rotorflight controllers available, such as the [Flywing HELI-F405](https://www.aliexpress.com/item/1005005192661271.html) or the [Steam FlyDragon F722](https://www.aliexpress.com/item/1005005600319135.html).
+Most Betaflight F4 and F7 flight controllers are compatible with Rotorflight. They usually require some soldering. Since 2023 there are also commercial Rotorflight controllers available, such as the [Flywing HELI-F405](https://www.aliexpress.com/item/1005005192661271.html) or the [Steam FlyDragon F722](https://www.aliexpress.com/item/1005005600319135.html). Those dedicated Rotorflight controllers resemble traditional FBL units and don't require any soldering.
 
 Rotorflight does NOT support multi-rotor drones, nor airplanes; it is only for traditional RC helicopters.
 
