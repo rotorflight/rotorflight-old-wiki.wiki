@@ -11,10 +11,16 @@ When the helicopter experience high disturbance in the pitch axis, it would wobb
 ## To explain the coupling
 
 ### Theory 1
-It might be due to the fact that the rotor and motors are spinning disks. Due to gyroscopic precession, there must be some coupling between pitch and roll axis.
+It might be due to the fact that the rotor and motors are spinning disks. Due to gyroscopic precession, there must be some coupling between pitch and roll axis. (Not true, perfect spinning disks does not have coupling)
 
 ### Theory 2
 The transient coupling is likely due to the change of phase lag of the main rotor during sudden change of roll/pitch rate. At high acceleration, the blades flex and introduce a much smaller phase lag (<90 degrees). 
+
+### Theory 3
+The rotor and body can be modeled as a rigid spinning disk and a body coupled by a spring and a damper. When commanded to pitch forward, the disk tilts forward first and the body stays the same attitude. Since there is a difference in angles, the spring loads up, giving the body a torque in positive pitch. However, by Newton's third law, the disk would "feel" a positive pitch force, which turns 90 degree and gives a torque on the roll axis. 
+
+<br /> <img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/coupling-analysis/The%20Coupling%20Effect.png" width="700">
+
 
 ## To explain the different magnitudes
 
