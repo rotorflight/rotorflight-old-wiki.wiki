@@ -19,7 +19,7 @@ The transient coupling is likely due to the change of phase lag of the main roto
 ### Theory 3
 The rotor and body can be modeled as a rigid spinning disk and a body coupled by a spring and a damper. When commanded to pitch forward, the disk tilts forward first and the body stays the same attitude. Since there is a difference in angles, the spring loads up, giving the body a torque in positive pitch. However, by Newton's third law, the disk would "feel" a positive pitch force, which turns 90 degree and gives a torque on the roll axis. 
 
-<br /> <img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/coupling-analysis/The%20Coupling%20Effect.png" width="700">
+<br /> <img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/coupling-analysis/Disk_Body_Model.jpg" width="700">
 
 
 ## To explain the different magnitudes
@@ -33,7 +33,6 @@ Tennis Racket theorem. The pitch axis is the second principal axis which is unst
 
 ## Proposed controller design
 
-(TBD)
 
 
 
