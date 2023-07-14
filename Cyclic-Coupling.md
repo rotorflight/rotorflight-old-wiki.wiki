@@ -22,6 +22,7 @@ The rotor and body can be modeled as a rigid spinning disk and a body coupled by
 <br /> <img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/coupling-analysis/Disk_Body_Model.jpg" width="700">
 
 
+
 ## To explain the different magnitudes
 
 ### Theory 1
@@ -34,7 +35,7 @@ Tennis Racket theorem. The pitch axis is the second principal axis which is unst
 ## Proposed controller design
 
 ### Theory 3
-If theory 3 is the main contributor of the coupling effect, one simply idea is to make the disk rolling forward at all time. To know that the disk has a force on it, we need to take derivative of the gyro signal (i.e. D-term) and add that to the roll axis. There is no need for this on the Roll-to-pitch since there is not much coupling. 
+If theory 3 is the main contributor of the coupling effect, one simple idea is to make the disk rolling forward at all time. To know that the disk has a force on it, we need to take derivative of the gyro signal (i.e. D-term) and add that to the roll axis. There is no need for this on the Roll-to-pitch since there is not much coupling. 
 
 
 
