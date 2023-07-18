@@ -2,7 +2,8 @@
 Spreadsheet for remapping Betaflight targets for use with Rotorflight. The spreadsheet re-allocates features for motors and servos and configures associated timers and dma. This is still in trial so please give it a try and let me know of any issues or improvements on the discord.
 
 Please 'make a copy'. 
-Still being tested -->[Rotorflight remapping spreadsheet v1.4](https://docs.google.com/spreadsheets/d/1vJCCSi-r75NAdc25tlulDuBxGOqN3-0xvVtMVjQg7yA/edit?usp=sharing)
+
+Still being tested ---->[Rotorflight remapping spreadsheet v1.4](https://docs.google.com/spreadsheets/d/1vJCCSi-r75NAdc25tlulDuBxGOqN3-0xvVtMVjQg7yA/edit?usp=sharing)
 
 [Rotorflight remapping spreadsheet v1.3](https://docs.google.com/spreadsheets/d/1HzbASoWoV7RriroiCTFbnY3v021HHgxDm2WygzxCVd0/edit?usp=sharing)
 
