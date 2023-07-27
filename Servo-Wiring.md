@@ -71,3 +71,8 @@ This is a very compact board that has:
 <img alt="30x30mm - pin header" src="https://github.com/pkaig/rotorflight-boards/blob/main/RF_30.5mm/RF_30.5mm.png" height="400" />
 <img alt="30x30mm Top, pin header" src="https://github.com/pkaig/rotorflight-boards/blob/main/RF_30.5mm/RF_30.5mm_Top.png" height="250" />
 
+## atomic_skull's breakout board with built-in 5V regulator
+This board can be handy if your receiver or RPM sensor needs 5V and your servos need something different, for example 8.4V. Here's [a zip file with the gerbers and a comprehensive readme](https://github.com/rotorflight/rotorflight/raw/master/wiki/servo-breakout/servo-breakout-2.0-gerbers.zip).
+
+<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/servo-breakout/servo-breakout-2.0-1.jpg" height="300" />
+<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/servo-breakout/servo-breakout-2.0-2.jpg" height="300" />
