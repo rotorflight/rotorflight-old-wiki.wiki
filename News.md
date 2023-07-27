@@ -26,6 +26,9 @@ Changes to the Configurator:
 - Rx signal validity limits moved back to Failsafe
 - Rx channel count bug fixed
 
+Changes to the LUA scripts:
+- Profile - Various and Profile - Rescue now work correctly with firmware 20230724
+
 ***
 
 ## Rotorflight Configurator snapshot 2.0.0-20230702 is ready
