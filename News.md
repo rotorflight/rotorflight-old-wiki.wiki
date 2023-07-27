@@ -27,7 +27,7 @@ Changes to the Configurator:
 - Rx channel count bug fixed
 
 Changes to the LUA scripts:
-- Profile - Various and Profile - Rescue now work correctly with firmware 20230724
+- *Profile - Various* and *Profile - Rescue* now work correctly with firmware 20230724
 
 ***
 
