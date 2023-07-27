@@ -3,7 +3,7 @@ Spreadsheet for remapping Betaflight targets for use with Rotorflight. The sprea
 
 Please 'make a copy'. 
 
-Still being tested ---->[Rotorflight remapping spreadsheet v1.4](https://docs.google.com/spreadsheets/d/1vJCCSi-r75NAdc25tlulDuBxGOqN3-0xvVtMVjQg7yA/edit?usp=sharing)
+Still being tested ---->[Rotorflight remapping spreadsheet v1.4.1](https://docs.google.com/spreadsheets/d/16WuGoivUQ0vHdgbOm42V7N-b7vYIvW7TNxiE7Ktz7dU/edit?usp=sharing)
 
 Current  Stable: [Rotorflight remapping spreadsheet v1.3](https://docs.google.com/spreadsheets/d/1HzbASoWoV7RriroiCTFbnY3v021HHgxDm2WygzxCVd0/edit?usp=sharing)
 
