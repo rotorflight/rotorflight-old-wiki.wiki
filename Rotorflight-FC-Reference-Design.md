@@ -52,20 +52,20 @@ All pin headers in these blocks have a common GND and a common VX (BEC power).
 | S1       | GND  | VX   | PWM  | PB4     |
 | S2       | GND  | VX   | PWM  | PB5     |
 | S3       | GND  | VX   | PWM  | PB0     |
-| RUD      | GND  | VX   | PWM  | PB3     |
+| TAIL     | GND  | VX   | PWM  | PB3     |
 |          |      |      |      |         |
 | ESC      | GND  | VX   | SIG  | PB6     |
-| RPM      | GND  | VX   | SIG  | PA3     |
-| SBUS     | GND  | VX   | SIG  | PA2     |
+| RPM      | GND  | VX   | SIG  | PA2     |
+| SBUS     | GND  | VX   | SIG  | PA3     |
 
 The ESC pin headers are designed to accommodate all variations of traditional and drone ESCs.
 The following combinations are possible:
 
 | Type                  | ESC Header     | RPM Header    | SBUS Header   | Example ESC                     |
 | --------------------- | -------------- | ------------- | ------------- | ------------------------------- |
-| Large heli ESC        | PWM + BEC      | Tele + BEC    | RPM + BEC     | Hobbywing Platinum V4 120A      |
+| Large heli ESC        | PWM + BEC      | RPM + BEC     | Telem + BEC   | Hobbywing Platinum V4 120A      |
 | Small heli ESC        | PWM + BEC      | RPM + BEC     | S.BUS⁶        | Hobbywing Platinum V3 50A       |
-| BLHeli32 ESC          | DShot          | Telemetry     | BEC           | IFlight BLITZ E80               |
+| BLHeli32 ESC          | DShot          | BEC.          | Telemetry     | IFlight BLITZ E80               |
 | BLHeli-S ESC          | DShot          | BEC           | S.BUS⁶        | Holybro 20A                     |
 
 A one-wire receiver can be connected to the SBUS header, if the ESC Telemetry feature is not in use.
@@ -83,15 +83,15 @@ In case four cyclic servos are required, the following pinout with two 4x3 block
 | S3       | GND  | VX   | PWM  | PB0     |
 | S4       | GND  | VX   | PWM  | PB1     |
 |          |      |      |      |         |
-| RUD      | GND  | VX   | PWM  | PB3     |
+| TAIL     | GND  | VX   | PWM  | PB3     |
 | ESC      | GND  | VX   | SIG  | PB6     |
-| RPM      | GND  | VX   | SIG  | PA3     |
-| SBUS     | GND  | VX   | SIG  | PA2     |
+| RPM      | GND  | VX   | SIG  | PA2     |
+| SBUS     | GND  | VX   | SIG  | PA3     |
 
 
 ### Expansion Port A
 
-Port A is primarily a UART port. It shall be laballed with Ⓐ.
+Port A is primarily a UART port. It shall be labelled with Ⓐ.
 
 The connector type is 4-pin JST-GH, with the following pinout:
 
@@ -99,7 +99,7 @@ The connector type is 4-pin JST-GH, with the following pinout:
 | ---- | ---- | ---- | ---- |
 | TX   | RX   | 5V   | GND  |
 
-The signal pins are connected to PA0 (TX) and PA1 (RX).
+The signal pins are connected to PA0 (TX) and PA1 (RX) on UART4.
 
 Port A can be also used as an RPM input port for two RPM signals,
 or two voltage inputs for the ADC.
@@ -107,7 +107,7 @@ or two voltage inputs for the ADC.
 
 ### Expansion Port B
 
-Port B is primarily a UART port. It shall be laballed with Ⓑ.
+Port B is primarily a UART port. It shall be labelled with Ⓑ.
 
 The connector type is 4-pin JST-GH, with the following pinout:
 
@@ -115,14 +115,14 @@ The connector type is 4-pin JST-GH, with the following pinout:
 | ---- | ---- | ---- | ---- |
 | TX   | RX   | 5V   | GND  |
 
-The signal pins are connected to PC6 (TX) and PC7 (RX).
+The signal pins are connected to PC6 (TX) and PC7 (RX) on UART6.
 
 Port B can be also used for Camera Control, or for LED Strip.
 
 
 ### Expansion Port C
 
-Port C is a UART port or an I2C port. It shall be laballed with Ⓒ.
+Port C is a UART port or an I2C port. It shall be labelled with Ⓒ.
 
 The connector type is 4-pin JST-GH, with the following pinout:
 
@@ -131,12 +131,12 @@ The connector type is 4-pin JST-GH, with the following pinout:
 | TX/SCL | RX/SDA | 5V   | GND  |
 
 
-The signal pins are connected to PB10 (TX) and PB11 (RX).
+The signal pins are connected to PB10 (TX) and PB11 (RX) on UART3.
 
 
 ### Expansion Port D
 
-Port D is primarily a UART port. It shall be laballed with Ⓓ.
+Port D is primarily a UART port. It shall be labelled with Ⓓ.
 
 The connector type is 4-pin JST-GH, with the following pinout:
 
@@ -144,14 +144,14 @@ The connector type is 4-pin JST-GH, with the following pinout:
 | ---- | ---- | ---- | ---- |
 | TX   | RX   | 5V   | GND  |
 
-The signal pins are connected to PA9 (TX) and PA10 (RX).
+The signal pins are connected to PA9 (TX) and PA10 (RX) on UART1.
 
 Port D can be also used for Camera Control or LED Strip.
 
 
 ### Expansion Port E
 
-Port E is a UART port. It shall be laballed with Ⓔ.
+Port E is a UART port. It shall be labelled with Ⓔ.
 
 The connector type is 4-pin JST-GH, with the following pinout:
 
@@ -159,12 +159,12 @@ The connector type is 4-pin JST-GH, with the following pinout:
 | ---- | ---- | ---- | ---- |
 | TX   | RX   | 5V   | GND  |
 
-The signal pins are connected to PC12 (TX) and PD2 (RX).
+The signal pins are connected to PC12 (TX) and PD2 (RX) on UART5.
 
 
 ### Expansion Port F
 
-Port F is a UART port. It shall be laballed with Ⓕ.
+Port F is a UART port. It shall be labelled with Ⓕ.
 
 The connector type is 4-pin JST-GH, with the following pinout:
 
@@ -172,12 +172,12 @@ The connector type is 4-pin JST-GH, with the following pinout:
 | ---- | ---- | ---- | ---- |
 | TX   | RX   | 5V   | GND  |
 
-The signal pins are connected to PC10 (TX) and PC11 (RX).
+The signal pins are connected to PC10 (TX) and PC11 (RX) on UART3/4.
 
 
 ### Expansion Port G
 
-Port G is primarily for a UART/GPS and a I2C/Compass. It shall be laballed with Ⓖ.
+Port G is primarily for a UART/GPS and a I2C/Compass. It shall be labelled with Ⓖ.
 
 The connector type is 6-pin JST-GH, with the following pinout:
 
@@ -187,7 +187,7 @@ The connector type is 6-pin JST-GH, with the following pinout:
 
 This socket is Pixhawk GPS compatible.
 
-The signal pins are connected to PB10 (SCL), PB11 (SDA), PC6 (TX), PC7 (RX).
+The signal pins are connected to PB10 (SCL), PB11 (SDA) on I2C2; and PC6 (TX), PC7 (RX) on UART6.
 
 Port G is an alternative to Ports B and C. Either Port G can be implemented,
 or Ports B and C - but not both.
@@ -203,9 +203,9 @@ The connector type is 3-pin JST-ZH, with the following pinout:
 | ---- | ---- | ---- |
 | 3.3V | GND  | SIG  |
 
-The signal pin is connected to PA9 (which is a UART TX !)
+The signal pin is connected to PA10 on UART1.
 
-The DSM Port is sharing the TX pin with Port D. It is possible to implement
+The DSM Port is sharing the RX pin with Port D. It is possible to implement
 either DSM Port, or Port D - or both.
 
 
@@ -254,8 +254,8 @@ either DSM Port, or Port D - or both.
 | ADC1          | PC0    | A10 |||| Optional: Vbat voltage sensor⁷ |
 | ADC2          | PC1    | A11 |||| Vx voltage sensor⁷ |
 | ADC3          | PC2    | A12 |||| 5V voltage sensor⁷ |
-| ADC4          | PC3    | A13 |||| Optional: Vx current sensor⁸ or external input |
-| ADC5          | PC4    | A14 |||| Optional: 5V current sensor⁸ or external input |
+| ADC4          | PC3    | A13 |||| Optional: Vx current sensor⁸ or other ADC input |
+| ADC5          | PC4    | A14 |||| Optional: 5V current sensor⁸ or other ADC input |
 |               |        |
 | LED STRIP     | PA8    | T1Ch1⁹ |||| Optional: Dedicated LED strip |
 |               |        |
@@ -292,4 +292,3 @@ either DSM Port, or Port D - or both.
 ⁹ TIM1 can be used only if TIM8 is unused; and vice versa.
 
 ¹⁰ If space permits, all unused/free pins should have solder pads on the PCB.
-
