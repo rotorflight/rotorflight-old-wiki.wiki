@@ -72,7 +72,7 @@ This is a very compact board that has:
 <img alt="30x30mm Top, pin header" src="https://github.com/pkaig/rotorflight-boards/blob/main/RF_30.5mm/RF_30.5mm_Top.png" height="250" />
 
 ## Atomic Skull's breakout board with built-in 5V regulator
-The main purpose of having a regulator on the PCB is to run a 2S~~6S or 3S~~6S FC reliably off a 5.5v~8.4v ESC BEC or a receiver pack on an IC powered helicopter without risk of a brownout from low voltage. Basically it replaces the 5V switching regulator on the FC with a 1A ultra low dropout linear regulator that feeds the 5V line on the FC which in turn powers the 3.3v regulators that feed the gyro and MCU. On paper it's also less noisy than a switching regulator too.
+The main purpose of having a regulator on the PCB is to run a 2S\~6S or 3S\~6S FC reliably off a 5.5v\~8.4v ESC BEC or a receiver pack on an IC powered helicopter without risk of a brownout from low voltage. Basically it replaces the 5V switching regulator on the FC with a 1A ultra low dropout linear regulator that feeds the 5V line on the FC which in turn powers the 3.3v regulators that feed the gyro and MCU. On paper it's also less noisy than a switching regulator too.
 
 Here's [a zip file with the gerbers and a comprehensive readme](https://github.com/rotorflight/rotorflight/raw/master/wiki/servo-breakout/servo-breakout-2.0-gerbers.zip).
 
