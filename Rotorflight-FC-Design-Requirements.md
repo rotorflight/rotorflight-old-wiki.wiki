@@ -212,6 +212,28 @@ Large ESCs usually have two or three pairs of BEC power wires, for increasing th
 For very large helicopters, it may be reasonable to have a separate connector (XT30) for the VX power input.
 
 
+## ESD Protection
+
+The STM32 GPIO pins are _NOT_ protected for over-voltage (details in ST Application Notes).
+Thus, any pins exposed on external connectors should be protected by TVS diodes and current limiting resistors.
+
+The signal pins on the sockets with servo power (Vx) should have 470ohm resistors.
+
+The signal pins on the expansion sockets with +5V power should have 22ohm resistors.
+
+The higher resistance (470ohm) on the servo/ESC pins provides protection against accidental polarity reversal (unplugging the ESC/BEC plug wrong way around).
+
+The lower resistance (22ohm) on the expansion sockets is required for the various protocols used.
+It is still offering some over-current protection, while not interfering with the signals.
+
+The easiest way to implement the protection is to use an ESD protection IC with integrated steering and TVS diodes:
+
+![ESD Array](https://github.com/rotorflight/rotorflight/blob/master/wiki/ESD-Array.jpeg)
+
+Or using discrete components:
+
+![ESD Diodes](https://github.com/rotorflight/rotorflight/blob/master/wiki/ESD-Diodes.jpeg)
+
 ## Miscellaneous Notes
 
 ### TIM1 and TIM8
@@ -219,14 +241,4 @@ For very large helicopters, it may be reasonable to have a separate connector (X
 DShot BitBang requires one "pacing" timer, either TIM1 or TIM8. In the design, one of them must be reserved for BitBang use.
 
 One "pacing" timer channel and one DMA channel is required for each GPIO port (PA,PB,PC,PD) with motor pins. It is preferred to have all motor pins located on the same GPIO port, thus using only one timer and DMA channel.
-
-### I/O Series Resistors
-
-Some FBL gyros and drone FCs have series resistors on the signal lines.
-
-__This is unnecessary, and will do more harm than good.__
-
-The signal pins on the MCU shall be connected directly to the pin headers or connectors, without series resistors.
-
-Some pins may require over-voltage protection diodes.
 
