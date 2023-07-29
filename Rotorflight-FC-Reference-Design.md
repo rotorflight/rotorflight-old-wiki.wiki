@@ -254,8 +254,8 @@ either DSM Port, or Port D - or both.
 | ADC1          | PC0    | A10 |||| Optional: Vbat voltage sensor⁷ |
 | ADC2          | PC1    | A11 |||| Vx voltage sensor⁷ |
 | ADC3          | PC2    | A12 |||| 5V voltage sensor⁷ |
-| ADC4          | PC3    | A13 |||| Optional: Vx current sensor⁸ or other ADC input |
-| ADC5          | PC4    | A14 |||| Optional: 5V current sensor⁸ or other ADC input |
+| ADC4          | PC3    | A13 |||| Optional: extra ADC input |
+| ADC5          | PC4    | A14 |||| Optional: extra ADC input |
 |               |        |
 | LED STRIP     | PA8    | T1Ch1⁹ |||| Optional: Dedicated LED strip |
 |               |        |
@@ -287,7 +287,7 @@ either DSM Port, or Port D - or both.
 
 ⁷ A voltage divider and a filter cap is needed on each ADC input. The cutoff frequency for the input filter should be ~ 25Hz.
 
-⁸ A high side current sensor is preferred, like the INA139. Low side ground shunts should be avoided.
+⁸ ~~Not used~~
 
 ⁹ TIM1 can be used only if TIM8 is unused; and vice versa.
 
