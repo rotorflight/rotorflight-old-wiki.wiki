@@ -2,7 +2,7 @@ For smaller builds you will probably choose to use a flight controller designed 
 
 # Servo Numbering
 
-Below is a quick reference to how different swashplate types are numbered. This is usful when wiring and plugging in your servos. Care should be taken to understand which servo output is identified as what Servo. This information can be learned from the Target Builder used in the previous steps to configure your flight controller.
+Below is a quick reference to how different swashplate types are numbered. This is useful when wiring and plugging in your servos. Care should be taken to understand which servo output is identified as what Servo. This information can be learned from the Target Builder used in the upcoming steps to configure your flight controller.
 
 ## 120deg / 135deg / 140deg 3-servo CP swash
 
