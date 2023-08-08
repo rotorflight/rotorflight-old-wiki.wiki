@@ -1,6 +1,6 @@
 For smaller builds you will probably choose to use a flight controller designed for quadcopters. These offer a great deal of features, and due to the popularity of drone racing, they are usually lightweight and very low cost. This makes them ideal for use in helicopters, with the exception that wiring them up can be fiddly. The most difficult part is usually wiring up the servo bus, as you will want to create something that accepts your existing servo connectors while also being wired to different control outputs AND power.
 
-#Servo Numbering
+# Servo Numbering
 
 Below is a quick reference to how different swashplate types are numbered. This is usful when wiring and plugging in your servos. Care should be taken to understand which servo output is identified as what Servo. This information can be learned from the Target Builder used in the previous steps to configure your flight controller.
 
