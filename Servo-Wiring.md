@@ -1,5 +1,25 @@
 For smaller builds you will probably choose to use a flight controller designed for quadcopters. These offer a great deal of features, and due to the popularity of drone racing, they are usually lightweight and very low cost. This makes them ideal for use in helicopters, with the exception that wiring them up can be fiddly. The most difficult part is usually wiring up the servo bus, as you will want to create something that accepts your existing servo connectors while also being wired to different control outputs AND power.
 
+#Servo Numbering
+
+Below is a quick reference to how different swashplate types are numbered. This is usful when wiring and plugging in your servos. Care should be taken to understand which servo output is identified as what Servo. This information can be learned from the Target Builder used in the previous steps to configure your flight controller.
+
+## 120deg / 135deg / 140deg 3-servo CP swash
+
+![120deg_swash_plate_3_servo_config.png](https://github.com/rotorflight/rotorflight/blob/bac6da7244f72284dcdcdf5a99d0fbb8b6ffe470/images/120deg_swash_plate_3_servo_config.png)
+
+## 90deg 3-servo CP swash
+
+![90deg_swash_plate_3_servo_config.png](https://github.com/rotorflight/rotorflight/blob/bac6da7244f72284dcdcdf5a99d0fbb8b6ffe470/images/90deg_swash_plate_3_servo_%20config.png)
+
+## 90deg 4-servo CP swash
+
+![90deg_swash_plate_4_servo_config.png](https://github.com/rotorflight/rotorflight/blob/bac6da7244f72284dcdcdf5a99d0fbb8b6ffe470/images/90deg_swash_plate_4_servo_%20config.png)
+
+## 90deg 2-servo FP swash
+
+![90deg_swash_plate_2_servo_config.png](https://github.com/rotorflight/rotorflight/blob/bac6da7244f72284dcdcdf5a99d0fbb8b6ffe470/images/90deg_swash_plate_2_servo_%20config.png)
+
 # Wiring Loom
 
 The most straightforward option using on-hand materials is to create a wiring loom:
