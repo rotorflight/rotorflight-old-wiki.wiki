@@ -1,7 +1,7 @@
 # Aerodynamic Stability and Flight Control Mechanisms Unveiled through In-Depth Study of Flybarless Controllers: A Comprehensive Analysis
 
 
-# Commercial FCs and how they seem to work (07/01)
+# Commercial FCs and how they seem to work (08/12)
 
 ## Vbar 5.3
 1. (Updated again) Vbar 5.3 does use I decay but rather fast, around 2.5s linear decay from full charge to zero charge at maximum collective pitch to around 50% collective pitch. And two-stage decay at collective less than 50%. 
@@ -10,7 +10,7 @@ I also believe that the exponential rate in the second stage changes w.r.t colle
 At zero collective, the transition threshold is at maximum. meaning more (and slower) exponential decay than other conditions. 
 And the threshold of the transition seems to scale linearly with collective up to +- 50% collective.
 Here is a simple demonstration:<br /> <img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/Normal%20I%20Decay%20Pattern.jpg" width="600"> 
-2. (Updated) Vbar 5.3 does use I relax to shape fast I term inputs. The I relax seems to completely freezes the Normal I charge and discharge. However, it doesn't affect the Fast Flight I charge.
+2. (Updated) Vbar 5.3 does use I relax to shape fast I term inputs. The I relax seems to completely freezes the Normal I charge and discharge. However, it's inconclusive whether it affect the Fast Flight I charge.
 
 3. There is no collective impulse Feed Forward on yaw
 
