@@ -64,6 +64,8 @@
 # Development
  - [Compiling the Firmware](Compiling-the-Firmware)
  - [Contributing](Contributing)
+ - [Analysis of Current FBL systems](Analysis-of-Current-FBL-systems)
+ - [Modeling Cyclic Coupling](Cyclic-Coupling)
 
 # Boards and Configuration Files
  - [What board should I get?](What-board-should-I-get)
