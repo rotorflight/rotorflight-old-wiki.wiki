@@ -90,12 +90,12 @@ If `<enable channel>` is within `<start>..<end>` then the adjustment is enabled.
 
 Then two choices depending on the value in `<step size>`
 
-1. Continuous adjustment is `<step size>` is zero.
+1. Continuous adjustment if `<step size>` is zero.
 The channel `<value channel>` is used to directly control the selected adjustment.
 The range in `<dec start>..<dec end>` is stretched into `<value min>..<value max>`.
 The range `<inc start>..<inc end>` is not used.
 
-2. Stepped adjustment is `<step size>` is non-zero.
+2. Stepped adjustment if `<step size>` is non-zero.
 The channel `<value channel>` is used to decide whether the adjustment should be incremented or decremented.
 If the channel is within `<dec start>..<dec end>` then the adjustment is decremented by `<step>`.
 If the channel is within `<inc start>..<inc end>` then the adjustment is incremented by `<step>`.
