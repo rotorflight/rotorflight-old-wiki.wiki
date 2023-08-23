@@ -1,3 +1,36 @@
+## Rotorflight snapshot 2.0.0-20230822 is ready
+
+**NOTE!** This snapshot is not suitable for end-users. It is intended for beta-testers.
+
+**NOTE!** The locales (language translations) are now ready for translation. From now on, they will be kept up-to-date.
+
+- The Configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+- The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
+
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+
+Changes to the Firmware:
+- Add linear decay limit to error decay
+- Add tail_center_trim parameter
+- Add cyclic servo speed equaliser
+- Add cyclic crosstalk precomp
+- Add setpoint boost (B-term)
+- Fix cyclic limit handling in the mixer
+- Fix collective rates default from 25° to 12.5°
+- Fix PID gain defaults
+- Remove PID Mode 9
+
+Changes to the Configurator:
+- Locales updated for translation effort
+- Yaw limits in Mixer extended to 45°
+- MSP aligned with the firmware
+
+Changes to the LUA scripts:
+- TBD
+
+***
+
 ## Rotorflight snapshot 2.0.0-20230724 is ready
 
 **NOTE!** This snapshot is not suitable for end-users. It is intended for beta-testers.
