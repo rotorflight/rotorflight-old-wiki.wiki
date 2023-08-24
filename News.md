@@ -27,7 +27,9 @@ Changes to the Configurator:
 - MSP aligned with the firmware
 
 Changes to the LUA scripts:
-- TBD
+- Aligned MSP messages with firmware 20230822
+- Added stick booster to the *Profile - PIDs* page.
+- Added error decay limits to the *Profile - Various* page
 
 ***
 
