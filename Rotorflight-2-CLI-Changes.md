@@ -324,39 +324,21 @@ Parameters have different names, unfortunately.
 
 New PID mode under development. This is the current idea what RF2 could be.
 
-#### `pid_mode = 9`
+#### `pid_mode = 3`
 
-Test PID mode with a ridiculous number of parameters. Used for testing new ideas.
-
-This mode has separate PID gains for yaw CW & CCW rotation.
-
-The "other" direction gains are called "way" gains (as in yaw moving backwards...)
-
-```
-set way_p_gain = 50
-set way_i_gain = 60
-set way_d_gain = 10
-set way_f_gain = 0
-```
+Test PID mode with a ridiculous number of parameters. Used for testing High-Speed Integral.
 
 #### `pid_dterm_mode = <GYRO|ERROR>`
 
 Selects between D-term on gyro signal vs. on error signal for cyclic.
 
-Available in modes 2 and 9.
+Available in mode 2.
 
 #### `pid_dterm_mode_yaw = <GYRO|ERROR>`
 
 Selects between D-term on gyro signal vs. on error signal for yaw.
 
-Available in modes 2 and 9.
-
-#### `pid_yaw_dterm_mode = <0|1|2>`
-
-Switch between the YAW/WAY D-gain selection criteria on Error rate (0), Gyro signal (1), D-term (2).
-
-Available in mode 9.
-
+Available in mode 2.
 
 ### PID Gains
 
@@ -370,7 +352,7 @@ Mode 1: Same as RF1.0. Both P and D gains multiplied by stop gain.
 
 Mode 2: Only P gain multiplied by stop gain.
 
-Mode 9: Not used
+Mode 3: Only P gain multiplied by stop gain.
 
 
 ### PID Filters
