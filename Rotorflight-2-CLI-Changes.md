@@ -103,7 +103,7 @@ While keeping the adjustment value in the range `<value min>..<value max>`.
 
 This allows one channel to inc/dec at least 8 different adjustment functions.
 
-Functions numbers:
+Functions numbers (as in 4.3.0-20230912):
 ```
     // Profile change
     ADJUSTMENT_RATE_PROFILE             = 1,
@@ -177,9 +177,20 @@ Functions numbers:
     ADJUSTMENT_GOV_CYCLIC_FF            = 54,
     ADJUSTMENT_GOV_COLLECTIVE_FF        = 55,
 
-    // Mixer
-    ADJUSTMENT_TAIL_MOTOR_IDLE          = 56,
-    ADJUSTMENT_SWASH_PHASE              = 57,
+    // Boost gains
+    ADJUSTMENT_PITCH_B_GAIN             = 56,
+    ADJUSTMENT_ROLL_B_GAIN              = 57,
+    ADJUSTMENT_YAW_B_GAIN               = 58,
+
+    // Offset gains
+    ADJUSTMENT_PITCH_O_GAIN             = 59,
+    ADJUSTMENT_ROLL_O_GAIN              = 60,
+
+    // Cross-coupling
+    ADJUSTMENT_CROSS_COUPLING_GAIN      = 61,
+    ADJUSTMENT_CROSS_COUPLING_RATIO     = 62,
+    ADJUSTMENT_CROSS_COUPLING_CUTOFF    = 63,
+
 ```
 
 ## Gyro Filtering
