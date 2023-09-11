@@ -298,13 +298,6 @@ set ibat_update_hz = 100
 set esc_sensor_update_hz = 100
 ```
 
-## Mixer
-
-#### `collective_correction = <ON|OFF>`
-
-There is a new parameter for correcting the collective lift changes due to TTA.
-
-
 ## Profile (PID Profile)
 
 PID control has been totally rewritten.
@@ -363,7 +356,7 @@ There are a few extra filters in the PID controller (for evaluation).
 
 D-term bandwidth limit, separate for each axis.
 
-Available in modes 2 and 9. Equivalent to RF1 D-term PT1 filter.
+Available in modes 2 and 3. Equivalent to RF1 D-term PT1 filter.
 Must be set to a reasonable value for D-term to work.
 Typical values 10..40.
 
@@ -371,14 +364,14 @@ Typical values 10..40.
 
 Error term bandwidth limit. 0 = disabled.
 
-Available in modes 1, 2 and 9.
+Available in mode 1.
 
 #### `pitch_gyro_cutoff = <Hz>`
 
 Gyro signal bandwidth limit, separate for each axis. 0 = disabled.
 This is an extra First Order filter for each gyro axis.
 
-Available in modes 1, 2 and 9.
+Available in modes 1, 2 and 3.
 
 #### `iterm_relax_type = <OFF|RP|RPY>`
 
