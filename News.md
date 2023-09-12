@@ -1,4 +1,4 @@
-## Rotorflight snapshot 2.0.0-20230822 is ready
+## Rotorflight snapshot 2.0.0-20230912 is ready
 
 **NOTE!** This snapshot is not suitable for end-users. It is intended for beta-testers.
 
