@@ -4,9 +4,9 @@
 
 **NOTE!** There is no Blackbox snapshot at this time. Use the previous snapshot 20230912.
 
-- The Configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
-- The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
-- The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
+- The Configurator is available for download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The Blackbox is available for download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+- The LUA scripts are available for download for [OpenTX/EdgeTX](https://github.com/rotorflight/rotorflight-lua-scripts/releases) and for [Ethos](https://github.com/rotorflight/rotorflight-lua-ethos/releases).
 
 Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
 
