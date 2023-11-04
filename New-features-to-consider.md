@@ -5,10 +5,10 @@
 I noticed that the helicopter tail does not always lock well enough during fast collective changes. The compensation seems to be always too fast (a bit counterintuitive ngl.) Adding a LPF on collective-to-yaw shouldn't take too long and would be easy to test
 
 ### 2. Tail geometric compensation:  
-It's a common fact that with higher collective pitch the more sensitive the tail is. We could use a simple $-\alpha x^2 +1$ formula for the overall output of the tail to see if there's any improvement.
+It's a common fact that with higher collective pitch the more sensitive the tail is. We could use a simple $-\alpha (output)^2 +1$ formula for the overall output of the tail to see if there's any improvement.
 
 ### 3. Cyclic geometric compensation:
-It's very noticeable that the cyclic is more sensitive when the collective pitch is large. We could use a similar $-\alpha x^2 +1$ geometric compensation for the cyclic to see if there's any improvement.
+It's very noticeable that the cyclic is more sensitive when the collective pitch is large. We could use a similar $-\alpha (collective)^2 +1$ geometric compensation for the cyclic to see if there's any improvement.
 
 ### 4. LPF on collective-to-pitch compensation:
 Similar to #1, I believe that the collective-to-pitch compensation might be too fast because it essentially compensates the windspeed on tail. Adding a weak LPF could smooth it out and should be easy to test.
