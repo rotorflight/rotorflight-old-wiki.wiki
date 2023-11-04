@@ -1,0 +1,20 @@
+# Features ranging from easy to hard
+## Based on 1018 version
+
+### 1. LPF on collective-to-yaw compensation:  
+I noticed that the helicopter tail does not always lock well enough during fast collective changes. The compensation seems to be always too fast (a bit counterintuitive ngl.) Adding a LPF on collective-to-yaw shouldn't take too long and would be easy to test
+
+### 2. Tail geometric compensation:  
+It's a common fact that with higher collective pitch the more sensitive the tail is. We could use a simple $-\alpha x^2 +1$ formula for the overall output of the tail to see if there's any improvement.
+
+### 3. Cyclic geometric compensation:
+It's very noticeable that the cyclic is more sensitive when the collective pitch is large. We could use a similar $-\alpha x^2 +1$ geometric compensation for the cyclic to see if there's any improvement.
+
+### 4. LPF on collective-to-pitch compensation:
+Similar to #1, I believe that the collective-to-pitch compensation might be too fast because it essentially compensates the windspeed on tail. Adding a weak LPF could smooth it out and should be easy to test.
+
+### 5. Tail HSI
+It's noticeable that the vbar has way better rotation consistency with the tail. We could implement a second I-term for the tail that reverse its direction when the heli rotates 180 degrees. This term is a vector and it detects windspeed when it is rotating fast. If the tail is not rotating, we should use some technique to let it "forget" its memory.
+One way to do it is to bleed out the x-direction (perpendicular to the heli side frame) term into the normal I-term using a constant exponential decay, and simple decay out the y-direction (along the forward & backward) term with the same decay rate. This way if the heli is spinning, there is enough charge to balance the decay rate and have an effect.
+<br /> <img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/HSI-Yaw.jpg" width="600"> 
+
