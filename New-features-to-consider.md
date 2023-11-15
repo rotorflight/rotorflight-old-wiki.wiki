@@ -2,7 +2,10 @@
 ## Based on 1018 version
 
 ### 1. LPF on collective-to-yaw compensation:  
-I noticed that the helicopter tail does not always lock well enough during fast collective changes. The compensation seems to be always too fast (a bit counterintuitive ngl.) Adding a LPF on collective-to-yaw shouldn't take too long and would be easy to test
+I noticed that the helicopter tail does not always lock well enough during fast collective changes. The compensation seems to be always too fast (a bit counterintuitive ngl.) The theory is that the compensation should apply to main motor torque. Because there is a significant delay in the motor governor loop, the tail won't need compensation until a bit later. Adding a LPF on collective-to-yaw shouldn't take too long and would be easy to test. Ideally, the low pass filter should simulate the delay from the governor loop. If we want it to be more adventurous, we could try both the normal compensation (for motor&gear inertia) and the LPF compensation (for motor torque)
+
+### 1.5. LPF on cyclic-to-yaw compensation:  
+similar logic to collective-to-yaw, adding a LPF with the same cutoff should suffice.
 
 ### 2. Tail geometric compensation:  
 It's a common fact that with higher collective pitch the more sensitive the tail is. We could use a simple $-\alpha (output)^2 +1$ formula for the overall output of the tail to see if there's any improvement.
@@ -18,3 +21,5 @@ It's noticeable that the vbar has way better rotation consistency with the tail.
 One way to do it is to bleed out the x-direction (perpendicular to the heli side frame) term into the normal I-term using a constant exponential decay, and simple decay out the y-direction (along the forward & backward) term with the same decay rate. This way if the heli is spinning, there is enough charge to balance the decay rate and have an effect.
 <br /> <img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/HSI-Yaw.jpg" width="600"> 
 
+### 6. TTA feedforward
+It is noticeable that the CW stop with motorizes tail is soft. This is potentially due to that the TTA only increases the governor target rpm, which takes time for the governor to react. It would be more ideal if TTA can give a feed forward or even boost on the main rotor rpm so that the stop is fast and sharp.
