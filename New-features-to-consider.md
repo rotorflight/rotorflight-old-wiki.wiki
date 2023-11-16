@@ -16,15 +16,18 @@ It's very noticeable that the cyclic is more sensitive when the collective pitch
 ### 4. LPF on collective-to-pitch compensation:
 Similar to #1, I believe that the collective-to-pitch compensation might be too fast because it essentially compensates the windspeed on tail. Adding a weak LPF could smooth it out and should be easy to test.
 
-### 5. Tail HSI
-It's noticeable that the vbar has way better rotation consistency with the tail. We could implement a second I-term for the tail that reverse its direction when the heli rotates 180 degrees. This term is a vector and it detects windspeed when it is rotating fast. If the tail is not rotating, we should use some technique to let it "forget" its memory.
-One way to do it is to bleed out the x-direction (perpendicular to the heli side frame) term into the normal I-term using a constant exponential decay, and simple decay out the y-direction (along the forward & backward) term with the same decay rate. This way if the heli is spinning, there is enough charge to balance the decay rate and have an effect.
-<br /> <img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/HSI-Yaw.jpg" width="600"> 
-
-### 6. TTA feedforward
+### 5. TTA feedforward
 It is noticeable that the CW stop with motorizes tail is soft. This is potentially due to that the TTA only increases the governor target rpm, which takes time for the governor to react. It would be more ideal if TTA can give a feed forward or even boost on the main rotor rpm so that the stop is fast and sharp.
 
-### 7. Motor current approximation for yaw compensation
+### 6. Motor current approximation for yaw compensation
 It should be possible to estimate the motor current which is proportional to torque for yaw compensation using only throttle out and rpm data. The motor current should be roughly proportional to $RPM_{ideal} - RPM_{real}$ where $RPM_{ideal} \propto throttle$
 
 A fancier version could use the voltage telemetry if its fast enough. $RPM_{ideal} \propto throttle*voltage$. However, at that stage we might as well use the current telemetry data.
+
+### 7. Separated Rate Smoothness
+The cyclic, collective, and tail rate smoothness should be adjusted separately.
+
+### 8. Tail HSI
+It's noticeable that the vbar has way better rotation consistency with the tail. We could implement a second I-term for the tail that reverse its direction when the heli rotates 180 degrees. This term is a vector and it detects windspeed when it is rotating fast. If the tail is not rotating, we should use some technique to let it "forget" its memory.
+One way to do it is to bleed out the x-direction (perpendicular to the heli side frame) term into the normal I-term using a constant exponential decay, and simple decay out the y-direction (along the forward & backward) term with the same decay rate. This way if the heli is spinning, there is enough charge to balance the decay rate and have an effect.
+<br /> <img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/HSI-Yaw.jpg" width="600"> 
