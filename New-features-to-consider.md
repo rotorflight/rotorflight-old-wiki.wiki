@@ -27,4 +27,4 @@ It is noticeable that the CW stop with motorizes tail is soft. This is potential
 ### 7. Motor current approximation for yaw compensation
 It should be possible to estimate the motor current which is proportional to torque for yaw compensation using only throttle out and rpm data. The motor current should be roughly proportional to $RPM_{ideal} - RPM_{real}$ where $RPM_{ideal} \propto throttle$
 
-A fancier version could use the voltage telemetry if its fast enough. $RPM_{ideal} \propto throttle*current voltage$. However, at that stage we might as well use the current telemetry data.
+A fancier version could use the voltage telemetry if its fast enough. $RPM_{ideal} \propto throttle*voltage$. However, at that stage we might as well use the current telemetry data.
