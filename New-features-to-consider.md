@@ -23,3 +23,6 @@ One way to do it is to bleed out the x-direction (perpendicular to the heli side
 
 ### 6. TTA feedforward
 It is noticeable that the CW stop with motorizes tail is soft. This is potentially due to that the TTA only increases the governor target rpm, which takes time for the governor to react. It would be more ideal if TTA can give a feed forward or even boost on the main rotor rpm so that the stop is fast and sharp.
+
+### 7. Motor current approximation for yaw compensation
+It should be possible to estimate the motor current which is proportional to torque for yaw compensation using only throttle out and rpm data. The motor current should be roughly proportional to $RPM_{ideal} - RPM_{real}$ where $RPM_{ideal} \propto throttle$
