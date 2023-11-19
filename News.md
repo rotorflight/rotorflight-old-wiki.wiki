@@ -1,3 +1,42 @@
+## Rotorflight snapshot 2.0.0-20231118 is ready
+
+**NOTE!** This snapshot is not suitable for end-users. It is intended for beta-testers.
+
+**NOTE!** There is no Blackbox snapshot at this time. Use the Snapshot 20230912.
+
+- The Configurator is available for download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The Blackbox is available for download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+- The LUA scripts are available for download for [OpenTX/EdgeTX](https://github.com/rotorflight/rotorflight-lua-scripts/releases) and for [Ethos](https://github.com/rotorflight/rotorflight-lua-ethos/releases).
+
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+
+Changes to the Firmware:
+- Realtime scheduling refactored
+- Blackbox buffering refactored
+- Gyro and PID loop speed limits added
+- Multi-gyro support disabled on F411 and G4
+- Attitude telemetry reuse added to CRSF/ELRS
+- Gyro drivers updated from BF/master
+- ICM42688P AFSR fix integrated
+- W25N01G flash chip driver fixed
+- rc_arm_throttle parameter added
+- gov_handover_throttle parameter added
+- Default telemetry sensor list updated
+- Default swashplate type changed to CP120
+- DFU mode entry fixed with G4
+- TTA gain doubled (half your TTA gain!)
+
+Changes to the Configurator:
+- Adjustment tab refactored
+- Enable Arming added to Status tab
+- Arming Throttle Level added to Receiver tab
+- Governor Handover Throttle added to Motors
+- MSP messages updated to match the firmware
+- A flasher bug fixed (board field empty)
+- German and Chinese locales updated
+
+***
+
 ## Rotorflight snapshot 2.0.0-20231018 is ready
 
 **NOTE!** This snapshot is not suitable for end-users. It is intended for beta-testers.
