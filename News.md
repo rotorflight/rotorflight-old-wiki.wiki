@@ -4,7 +4,11 @@
 
 **NOTE!** This is a HOTIFX for the flashing issue found in 20231118 with H743
 
-This snapshot is touching the STM32H743 firmware only. Other platforms are unaffected and untouched.
+This snapshot is fixing the flashing issue with the Configurator, where the verification
+phase is failing while trying to flash a STM32H743.
+
+The fix is affecting the STM32H743 platform only. Other firmwares are unaffected and 
+unchanged from the 20231118 snapshot.
 
 ***
 
