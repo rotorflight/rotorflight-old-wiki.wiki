@@ -1,3 +1,13 @@
+## Rotorflight Firmware Hotfix 2.0.0-20231120 is ready
+
+**NOTE!** This snapshot is not suitable for end-users. It is intended for beta-testers.
+
+**NOTE!** This is a HOTIFX for the flashing issue found in 20231118 with H743
+
+This snapshot is touching the STM32H743 firmware only. Other platforms are unaffected and untouched.
+
+***
+
 ## Rotorflight snapshot 2.0.0-20231118 is ready
 
 **NOTE!** This snapshot is not suitable for end-users. It is intended for beta-testers.
