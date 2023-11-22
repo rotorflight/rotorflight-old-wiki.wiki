@@ -26,7 +26,7 @@ A fancier version could use the voltage telemetry if its fast enough. $RPM_{idea
 
 ### 7. Motor torque approximation using high speed current telemetry
 
-If high speed current telemetry is available, we could use this formula $power \propto torque \times RPM \propto I\times V$, therefore, $torque \propto \frac{I\times V}{RPM}$. If we do not have high speed voltage sensor, we could assume that voltage is constant, this $torque \propto \frac{I}{RPM}$
+If high speed current telemetry is available, we could use this formula $power \propto torque \times RPM \propto I\times V$, therefore, $torque \propto \frac{I\times V}{RPM}$. If we do not have high speed voltage sensor, we could assume that voltage is constant, thus $torque \propto \frac{I}{RPM}$
 
 ### 8. Separated Rate Smoothness
 The cyclic, collective, and tail rate smoothness should be adjusted separately.
