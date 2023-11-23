@@ -2,7 +2,7 @@
 ## Based on 1018 version
 
 ### 1. LPF on collective-to-yaw compensation:  
-I noticed that the helicopter tail does not always lock well enough during fast collective changes. The compensation seems to be always too fast (a bit counterintuitive ngl.) The theory is that the compensation should apply to main motor torque. Because there is a significant delay in the motor governor loop, the tail won't need compensation until a bit later. Adding a LPF on collective-to-yaw shouldn't take too long and would be easy to test. Ideally, the low pass filter should simulate the delay from the governor loop. If we want it to be more adventurous, we could try both the normal compensation (for motor&gear inertia) and the LPF compensation (for motor torque)
+I noticed that the helicopter tail does not always lock well enough during fast collective changes. The compensation seems to be always too fast (a bit counterintuitive ngl.) The theory is that the compensation should apply to main motor torque. Because there is a significant delay in the motor governor loop, the tail won't need compensation until a bit later. Adding a LPF on collective-to-yaw, specifically the output of the pre-comp (not the input collective position used to calculate the pre-comp) shouldn't take too long and would be easy to test. Ideally, the low pass filter should simulate the delay from the governor loop. If we want it to be more adventurous, we could try both the normal compensation (for motor&gear inertia) and the LPF compensation (for motor torque)
 
 ### 1.5. LPF on cyclic-to-yaw compensation:  
 similar logic to collective-to-yaw, adding a LPF with the same cutoff should suffice.
