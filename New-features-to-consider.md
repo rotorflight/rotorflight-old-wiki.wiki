@@ -36,7 +36,8 @@ It's noticeable that the vbar has way better rotation consistency with the tail.
 One way to do it is to bleed out the x-direction (perpendicular to the heli side frame) term into the normal I-term using a constant exponential decay, and simple decay out the y-direction (along the forward & backward) term with the same decay rate. This way if the heli is spinning, there is enough charge to balance the decay rate and have an effect.
 <br /> <img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/HSI-Yaw.jpg" width="600"> 
 
-###10 TTA optimization
+### 10 TTA optimization
+
 Since what we usually control the tail to provide torque in the yaw direction, I do not think a constant "P" gain in the main motor would satisfy the requirement. The torque on yaw axis should be proportional to the main motor acceleration. Therefore, we should add a "I-gain" to the TTA calculation. To implement, we would have a "integration pool" which sense the full range of tail output. If the tail motor is at the exactly 0%, nothing would get charged into the pool. If the tail motor required is less than 0, the pool charges it positively. If the tail motor requires is more than zero, the pool is negatively charged. (Which is very similar to the integral calculation. Just replace the error to the tail output centered at 0% motor). The only big difference is that the pool can only increase the main motor speed. Which is similar to the "error limit" but with one direction equal to zero.
 This logic plus the normal "P" term should be able to provide a crisp and reliable tail and reduce the chance of loss of control.
 
