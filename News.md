@@ -58,7 +58,9 @@ Changes to the Blackbox:
 - Coming soon
 
 Changes to the LUA Scripts:
-- Coming soon
+- Aligned MSP messages with firmware 20240105
+- Altitude hold: PIDs can now be adjusted by 1
+- Added Mixer page
 
 **
 
