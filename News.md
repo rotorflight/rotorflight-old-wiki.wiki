@@ -62,7 +62,7 @@ Changes to the LUA Scripts:
 - Altitude hold: PIDs can now be adjusted by 1
 - Added Mixer page
 
-**
+***
 
 ## Rotorflight snapshot 2.0.0-20231127 is ready
 
