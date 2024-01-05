@@ -1,3 +1,67 @@
+## Rotorflight snapshot 2.0.0-20240105 is ready
+
+**NOTE!** This snapshot is not suitable for end-users. It is intended for beta-testers.
+
+- The Configurator is available for download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The Blackbox is available for download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+- The LUA scripts are available for download for [OpenTX/EdgeTX](https://github.com/rotorflight/rotorflight-lua-scripts/releases) and for [Ethos](https://github.com/rotorflight/rotorflight-lua-ethos/releases).
+
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+
+Changes to the Firmware:
+- Update HSI curves
+- Increase servo PWM resolution
+- Add collective geometry correction
+- Change Mixer swashplate trims to RPC
+- Fix governor RPM glitch handling
+- Fix yaw inversion with stick commands
+- Fix a receiver bug with more than 18 channels
+- Fix CMS build without OSD
+- Enable CMS in Unified targets
+- Fix tail motor startup throttle range
+- Fix tail motor center trim
+- Fix Adjfunc ena channel in CLI dump
+- Fix MSC on G474
+- Enable caches on G4
+- Fix 1k gyro rate on slow MCUs
+- Fix TTA with CCW main rotor
+- Increase TTA headroom
+- Change default PID mode to 3
+- Change mixer default scaling to 50%
+- Refactor ADC voltage and current sensors
+- Add voltages and temperatures to Blackbox
+- Add gyro_rate_sync parameter
+- Change Rescue Alt.Hold I-term scale /10
+- Remove unmaintained OSD targets
+
+Changes to the Configurator:
+- Change default PID mode to 3
+- Change swashplate trims to RPC
+- Change tail trim value limits
+- Refactor Voltage and Current sensors
+- Update Dynamic Notch debug names
+- Add temperature and voltage logging to Blackbox
+- Fix Cancel button in Enable Arming dialog
+- Fix dark colours in a few places
+- Show positive yaw limits with both CW & CCW
+- Move Gyro and Beepers tabs lower
+- Add Collective geometry correction
+- Add dynamic Wiki links
+- Add labels to Mixer override sliders
+- Fix blade pitch limit maximum
+- Fix value limits enforcement in number fields
+- Hide Rescue Alt Hold
+- Hide OSD Feature
+- Update locales for translation
+
+Changes to the Blackbox:
+- Coming soon
+
+Changes to the LUA Scripts:
+- Coming soon
+
+**
+
 ## Rotorflight snapshot 2.0.0-20231127 is ready
 
 **NOTE!** This snapshot is not suitable for end-users. It is intended for beta-testers.
