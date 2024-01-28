@@ -57,39 +57,6 @@ Changes to the LUA Scripts:
 
 ***
 
-## Rotorflight snapshot 2.0.0-20231127 is ready
-
-**NOTE!** This snapshot is not suitable for end-users. It is intended for beta-testers.
-
-**NOTE!** This snapshot is a HotFix for the 20231118 snapshot. There are no new features.
-
-- The Configurator is available for download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
-- The Blackbox is available for download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
-- The LUA scripts are available for download for [OpenTX/EdgeTX](https://github.com/rotorflight/rotorflight-lua-scripts/releases) and for [Ethos](https://github.com/rotorflight/rotorflight-lua-ethos/releases).
-
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
-
-Changes to the Firmware:
-- Governor throttle jump fixed
-- More BB fields enabled by default
-
-Changes to the Configurator:
-- Fix MSP_ESC_SENSOR_CONFIG (hw4 parameter corruption)
-- Fix Adjustment slider limits on double-click
-- Fix Arming box size limits
-- Add limits to Throttle values in Receiver tab
-- Use reference design port names in Serial port config
-
-Changes to the BlackBox:
-- Show frequency with one decimal with Shift-Mouse
-- Update DYN_NOTCH debug fields
-- Fix RC Command units
-
-Changes to LUA Scripts:
-- N/A
-
-***
-
 ## Rotorflight snapshot 2.0.0-20240105 is ready
 
 **NOTE!** This snapshot is not suitable for end-users. It is intended for beta-testers.
