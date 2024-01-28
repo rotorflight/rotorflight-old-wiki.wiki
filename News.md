@@ -1,3 +1,95 @@
+## Rotorflight snapshot 2.0.0-20240128 is ready
+
+**NOTE!** This snapshot is not suitable for end-users. It is intended for beta-testers.
+
+- The Configurator is available for download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The Blackbox is available for download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+- The LUA scripts are available for download for [OpenTX/EdgeTX](https://github.com/rotorflight/rotorflight-lua-scripts/releases) and for [Ethos](https://github.com/rotorflight/rotorflight-lua-ethos/releases).
+
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+
+Changes to the Firmware:
+- Fix ESC temperature scale
+- Fix Scorpion ESC telemetry current and voltage
+- Fix esc_sensor_current_offset
+- Fix ADC current sensor config
+- Fix rcCommand rounding in MSP
+- Fix battery percentage calculation
+- Refactor MSP_BATTERY_STATE
+- Relax RPM glitch filter thresholds
+- Add Realtime scheduling load monitor
+- Add Yaw precomp lowpass filter
+- Add voltages to CRSF telemetry repurpose options
+- Add setpoint acceleration and response time parameters
+- Add feature flag for CMS
+- Adjust CMS/OSD stick command tresholds
+- Protect MSP_SET_RX_CONFIG from ELRS bug
+- Require ACC calibration before arming
+- Require fast RPM signal in governor and RPM filter
+- Require battery voltage in governor mode 2
+- Change default servo travel to 70°
+- Add TTA DEBUG mode
+- Update HSI curves
+
+Changes to the Configurator:
+- Fix tail trim rounding
+- Fix yaw direction in Rates tab
+- Refactor config handling in Power tab
+- Show Charge level in Power tab
+- Show Realtime Load on the bottom bar
+- Add Yaw precomp (lowpass filter) cutoff
+- Move RPM Sensor switch to Motors tab
+- Add GOVERNOR to ARMING Disabled flags
+- Update zh_CN locale
+- Add TTA Debug mode
+- Add CMS feature flag
+- Add Setpoint Response time and acceleration on Rates tab
+
+Changes to the Blackbox:
+- Fix yaw direction on sticks overlay
+- Add Voltage and Current logs
+- Add Mixer and RSSI into Log Selection list
+- Improve value scaling on multiple log items
+- Add TTA Debug mode
+
+Changes to the LUA Scripts:
+- TBD
+
+***
+
+## Rotorflight snapshot 2.0.0-20231127 is ready
+
+**NOTE!** This snapshot is not suitable for end-users. It is intended for beta-testers.
+
+**NOTE!** This snapshot is a HotFix for the 20231118 snapshot. There are no new features.
+
+- The Configurator is available for download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The Blackbox is available for download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+- The LUA scripts are available for download for [OpenTX/EdgeTX](https://github.com/rotorflight/rotorflight-lua-scripts/releases) and for [Ethos](https://github.com/rotorflight/rotorflight-lua-ethos/releases).
+
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+
+Changes to the Firmware:
+- Governor throttle jump fixed
+- More BB fields enabled by default
+
+Changes to the Configurator:
+- Fix MSP_ESC_SENSOR_CONFIG (hw4 parameter corruption)
+- Fix Adjustment slider limits on double-click
+- Fix Arming box size limits
+- Add limits to Throttle values in Receiver tab
+- Use reference design port names in Serial port config
+
+Changes to the BlackBox:
+- Show frequency with one decimal with Shift-Mouse
+- Update DYN_NOTCH debug fields
+- Fix RC Command units
+
+Changes to LUA Scripts:
+- N/A
+
+***
+
 ## Rotorflight snapshot 2.0.0-20240105 is ready
 
 **NOTE!** This snapshot is not suitable for end-users. It is intended for beta-testers.
