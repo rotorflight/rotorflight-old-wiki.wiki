@@ -53,7 +53,12 @@ Changes to the Blackbox:
 - Add TTA Debug mode
 
 Changes to the LUA Scripts:
-- TBD
+- Aligned MSP messages with firmware 20240128
+- *Profile - Rescue* page: fixed collective scaling
+- *Profile - Various* page: added *Yaw Precomp Cutoff*
+- *Mixer* page: renamed link trims
+- *Rates* page: added Roll/Pitch/Yaw/Collective dynamics
+- Ethos: added support for CRSF, tested with ELRS
 
 ***
 
