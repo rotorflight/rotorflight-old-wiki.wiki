@@ -1,3 +1,45 @@
+## Rotorflight snapshot 2.0.0-20240218 is ready
+
+**NOTE!** This snapshot is not suitable for end-users. It is intended for beta-testers.
+
+- The Configurator is available for download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
+- The Blackbox is available for download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
+- The LUA scripts are available for download for [OpenTX/EdgeTX](https://github.com/rotorflight/rotorflight-lua-scripts/releases) and for [Ethos](https://github.com/rotorflight/rotorflight-lua-ethos/releases).
+
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+
+Changes to the Firmware:
+- More CRSF reuse options
+- Fix CRSF headspeed reuse with EdgeTx >= 2.9.3
+- Fix governor autorotation timeout limits
+- Fix battery cell count detection with 10S and 12S
+- Add OpenYGE ESC telemetry
+- Add lowpass filter to governor feedforward
+- Refactor MSP_BATTERY_CONFIG
+- Improved defaults
+   - Stick deadband and deflection
+   - Rescue gains and collective levels
+   - Governor filter cutoffs
+   - Cross-coupling gain
+   - PID error limits
+
+Changes to the Configurator:
+- Add OpenYGE ESC protocol
+- Add Battery Cell Count to Power tag
+- Add Governor Precomp Bandwidth to Motors tab
+- Relax servo parameter checks
+- Increase max yaw to 60° in Mixer
+- Improved code in Status page
+- Refactor MSP_BATTERY_CONFIG
+
+Changes to the BlackBox:
+- Add friendly names for RESCUE_ALTHOLD debug
+
+Changes to the LUA Scripts:
+- Aligned with the firmware changes
+
+***
+
 ## Rotorflight snapshot 2.0.0-20240128 is ready
 
 **NOTE!** This snapshot is not suitable for end-users. It is intended for beta-testers.
