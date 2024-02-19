@@ -37,6 +37,7 @@ Changes to the BlackBox:
 
 Changes to the LUA Scripts:
 - Aligned with the firmware changes
+- Added *Precomp Bandwidth* to the *Governor* page
 
 ***
 
