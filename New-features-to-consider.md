@@ -1,10 +1,10 @@
 # Features ranging from easy to hard
 ## Based on 1018 version
 
-### 1. LPF on collective-to-yaw compensation:  
+### 1. LPF on collective-to-yaw compensation (WORKS!!):  
 I noticed that the helicopter tail does not always lock well enough during fast collective changes. The compensation seems to be always too fast (a bit counterintuitive ngl.) The theory is that the compensation should apply to main motor torque. Because there is a significant delay in the motor governor loop, the tail won't need compensation until a bit later. Adding a LPF on collective-to-yaw, specifically the output of the pre-comp (not the input collective position used to calculate the pre-comp) shouldn't take too long and would be easy to test. Ideally, the low pass filter should simulate the delay from the governor loop. If we want it to be more adventurous, we could try both the normal compensation (for motor&gear inertia) and the LPF compensation (for motor torque)
 
-### 1.5. LPF on cyclic-to-yaw compensation:  
+### 1.5. LPF on cyclic-to-yaw compensation (WORKS!!):  
 similar logic to collective-to-yaw, adding a LPF with the same cutoff should suffice.
 
 ### 2. Tail geometric compensation:  
@@ -28,7 +28,7 @@ A fancier version could use the voltage telemetry if its fast enough. $RPM_{idea
 
 If high speed current telemetry is available, we could use this formula $power \propto torque \times RPM \propto I\times V$, therefore, $torque \propto \frac{I\times V}{RPM}$. If we do not have high speed voltage sensor, we could assume that voltage is constant, thus $torque \propto \frac{I}{RPM}$
 
-### 8. Separated Rate Smoothness
+### 8. Separated Rate Smoothness (SOLVED)
 The cyclic, collective, and tail rate smoothness should be adjusted separately.
 
 ### 9. Tail HSI
