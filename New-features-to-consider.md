@@ -42,3 +42,12 @@ Since the tail output is to provide torque in the yaw direction, I do not think 
 This logic plus the normal "P" term should be able to provide a crisp and reliable tail and reduce the chance of loss of control in most cases.
 
 Advanced idea: since we know that we could estimate the main motor torque using rpm measured and governor output, maybe we could use this logic to implement TTA to control the main motor torque directly?
+
+### 11 Governor Gain Scheduling
+
+The current governor works well in most scenarios. However, it tends to oscillate when the collective pitch on the helicopter is very low. This is essentially a system with a lot less damping. I propose that we should have a D-gain scheduling on the governor. At zero collective, since the natural damping is low, we should add more digital damping to stabilize the rpm.
+
+
+### 12 High Speed Gain Compensation
+
+The lift of the blade is a function of velocity squared. For example, at very high speed forward flight, the pitch input would have much higher (mechanical gain). This creates a much more responsive reaction to the heli which could make it difficult to control. One solution would be to use gain scheduling on the output cyclic gains depending on both the magnitude of HSI in the stick direction and the magnitude of current Integral (since during very fast flight the integral is probably charges a lot as well). Another solution might be to increase the amount of geo-correction on the main rotor at very high collective. However, we need a lot more testing and analyzing to find a good solution here.
