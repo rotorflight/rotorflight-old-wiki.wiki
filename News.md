@@ -1,3 +1,43 @@
+## Rotorflight Release Candidate 2.0.0-RC1 is READY!!!
+
+**NOTE!** This is the _first public_ release of Rotorflight-2, suitable for all audiences.
+
+Two years of hard work, blood and tears, and lost hair has gone into this release.
+Big thanks to everybody who have helped along the way!
+
+- The Configurator is available [here](https://github.com/rotorflight/rotorflight-configurator/releases/tag/release/2.0.0-RC1)
+- The Blackbox is available [here](https://github.com/rotorflight/rotorflight-blackbox/releases/tag/release/2.0.0-RC1)
+- The LUA scripts for EdgeTx is available [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases/tag/release/2.0.0-RC1)
+- The LUA scripts for Ethos is available [here](https://github.com/rotorflight/rotorflight-lua-ethos/releases/tag/release/2.0.0-RC1)
+
+**NOTE!** Most things are now ready and stable. However, we are now starting to work on the translations, so please use the english language for now. Other languages may have mistakes or even be totally wrong.
+
+Changes to the Firmware:
+- Refactor MSP_SERVO_CONFIGURATIONS
+- Use internal pull-up on FREQ input
+- Use falling edge trigger on FREQ input
+- Change default yaw precomp parameters
+- Change default governor master gain
+- Change default rates response time to 0 (no limit)
+- Change default dynamic notch count to 4
+
+Changes to the Configurator:
+- Fix Zoom function
+- Relax servo rate limits
+- Refactor MSP_SERVO_CONFIGURATIONS
+- Change default channel order to AECR1T23
+- Add vendor names in receiver protocols
+- Many fixes in labels and help texts
+- Update locales for translation
+
+Changes to the Blackbox:
+- NONE
+
+Changes to LUA Scripts:
+- Added Servos page
+
+***
+
 ## Rotorflight snapshot 2.0.0-20240218 is ready
 
 **NOTE!** This snapshot is not suitable for end-users. It is intended for beta-testers.
