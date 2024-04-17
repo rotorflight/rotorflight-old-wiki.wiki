@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 # What board should I get?
 There are lots of different flight controller boards designed for Betaflight. Most of these are compatible with Rotorflight; however, there are some issues to be aware of before you make a purchase.          
 

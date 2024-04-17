@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 This page collects the generic hardware requirements for all Flight Controller designs for Rotorflight.
 
 The actual Reference Designs for Rotorflight-2 can be found [here](https://github.com/rotorflight/rotorflight/wiki/Rotorflight-FC-Reference-Design).

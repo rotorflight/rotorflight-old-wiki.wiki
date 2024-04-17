@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 The Foxeer F722 V2 is an F722 based FC that runs on 2S to 6S. It is a 20x20mm mounting pattern.
 
 ![Foxeer F722 V2 Specifications](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/FoxeerF722V2/FOXEERF722V2_specs.png)

@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 > ### The Frequency Sensor is a feature for acquiring the motor RPM.
 
 Typically it is used when the RPM is not available via ESC telemetry. Only BLHeli_32, some BLHeli_S and APD F3 ESCs support Dshot/KISS telemetry, so this feature is needed with a wide range of traditional ESCs.

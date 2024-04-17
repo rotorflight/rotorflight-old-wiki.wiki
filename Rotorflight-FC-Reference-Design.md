@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 
 Please read the page [Rotorflight FC Design Requirements](https://github.com/rotorflight/rotorflight/wiki/Rotorflight-FC-Design-Requirements) first. It is explaining the generic requirements for all Rotorflight designs.
 

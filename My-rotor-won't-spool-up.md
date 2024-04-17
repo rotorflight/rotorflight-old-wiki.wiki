@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 ## Page is a work in progress - PDK
 
 Governor mode = MODE1 or MODE2 and the main motor does not run.

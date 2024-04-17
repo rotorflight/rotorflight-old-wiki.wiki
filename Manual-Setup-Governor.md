@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 > ### The purpose of the governor is to maintain constant headspeed regardless of flight inputs, flying conditions, battery voltage, external disturbances, etc.
 
 This page provides minimal instructions how to get started with the governor.

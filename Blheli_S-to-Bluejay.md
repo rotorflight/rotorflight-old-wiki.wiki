@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 # Flashing Blheli_S ESC to Bluejay firmware
 
 Rotorflight requires motor RPM telemetry to provide the Govenor function and filtering of the gyro signal. This can be provided by the ESC via bidirectional D-shot telemetry. Blheli_S ESC's do not provide this feature as standard and the firmware has to be updated. There are several firmware options as outlined on the [Bidirectional DSHOT](Bidirectional-Dshot) page; however, Bluejay has been tested with many Rotorflight builds and is preferred due to being able to disable Damped Light mode and individual ESC config.   

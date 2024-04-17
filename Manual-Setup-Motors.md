@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 # Main Motor
 To control the main motor of your model, the [mixer](Manual-Setup-Mixer-Inputs) must be configured using the CLI.
 ```

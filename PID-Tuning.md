@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 **Important**: It is essential to get a good [Filter Setup](Filtering) before you begin tuning your model.
 
 Rotorflight differs from the commercial FBL controllers in its philosophy. Rather than offering a simplistic setup with few options (remember the first FBL boxes with two dials on them?), Rotorflight gives total control to the user to tune the helicopter to oblivion.

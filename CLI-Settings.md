@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 This page documents the CLI settings that are different from Betaflight.
 
 Please refer to [Betaflight Wiki](https://github.com/betaflight/betaflight/wiki) for all compatible settings.

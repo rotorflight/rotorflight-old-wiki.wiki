@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 A snapshot is a frozen version of the codebase. They allow beta-testers to use a known version of Rotorflight, as selected by the developers.
 
 Typically, snapshots should not be used any longer than a few weeks, until the next snapshot or release is out.

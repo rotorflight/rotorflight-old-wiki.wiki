@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 ![Rotorflight Logo](https://github.com/rotorflight/rotorflight/blob/master/images/rotorflight.png?raw=true)
 
 # Welcome to the Rotorflight Wiki!

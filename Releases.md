@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 # Rotorflight 1.0
 
 Rotorflight 1.0.2 has been released on 1/03/2023!

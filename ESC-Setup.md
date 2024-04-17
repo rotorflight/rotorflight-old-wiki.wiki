@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 Knowing the current RPM of the main motor is needed for [governing](Governor) it and for [RPM filtering](RPM-Filter). RPM filtering is strongly recommended when using Rotorflight: it uses the RPM information to identify and filter out vibrations that are coming from the main and tail rotors. 
 
 There are three ways for obtaining the motor RPM:

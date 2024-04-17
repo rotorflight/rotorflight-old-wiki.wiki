@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 You can transform your helicopter into a wireless USB dongle which will function as a game controller. It will work just like the FrSky XSR-SIM or the Futaba WSC-1. Connect your helicopter to the computer with a USB cable, start Rotorflight Configurator, go to the *CLI* tab and type:
 ```
 set usb_hid_cdc = on

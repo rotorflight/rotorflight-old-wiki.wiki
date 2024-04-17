@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 > Rotorflight Configurator GUI is now fully functional. CLI commands are only required to load the custom default file.
 
 You can ask for assistance on the [Discord discussion](https://discord.gg/kSfAWyMz) if required. 

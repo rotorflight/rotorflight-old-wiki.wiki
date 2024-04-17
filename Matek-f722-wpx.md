@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 The Matek F722 WPX is an F722 based FC that runs on 2S to 6S. It is a wing type FC usually used for fixed wing aircraft. It has 2 motor outputs designed for individual external ESC's. This controller has 2 onboard BEC's for onboard power as well as a select-able 5-6V 5A for powering the servos. This makes it ideal for 450 sized helicopters and above.  
 
 [<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX-Specs.png">](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX-Specs.png)

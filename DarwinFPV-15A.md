@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 ## Darwin FPV 15A
 The DarwinFPV 15A is an F411 based AIO (all in one) FC that runs on 1S to 3S. It is a 25.5mm (whoop size) mounting pattern.
 

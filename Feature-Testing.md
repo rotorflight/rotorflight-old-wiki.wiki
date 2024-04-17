@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 # Rotorflight needs Your Help!
 
 There are many features that are only partially tested, or not at all :-(

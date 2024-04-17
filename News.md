@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 ## Rotorflight Release Candidate 2.0.0-RC1 is READY!!!
 
 **NOTE!** This is the _first public_ release of Rotorflight-2, suitable for all audiences.

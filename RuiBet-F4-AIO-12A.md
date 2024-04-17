@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 The JHEMCU RuiBet F4 AIO is an F411 based 1-2S AIO with an integrated 12A 4-in-1 BLHeli_S ESC, 2 serial ports (UART 1 and UART 2), an I2C port (SDA/SCL) and an SBUS interface (inverted RX2).
 
 <img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/ruibet-f4-aio/ruibet-f4-aio-wiring.png" width=800>

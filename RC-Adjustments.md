@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 > ## With RC Adjustments it's possible to assign RC channels to configuration parameters
 
 The RC Adjustments feature can be configured with the Configurator in the _Adjustments_ tab. 

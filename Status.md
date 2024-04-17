@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 > ### Rotorflight is currently under development. It is available to beta-testers.
 
 # Firmware

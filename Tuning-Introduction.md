@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 After [initial tuning](Initial-Tuning) your contraption should fly. Now it's time to fine-tune it with the Rotorflight Blackbox Explorer. Use the headspeed you'll use most for flying. Also use the [Lua scripts](Lua-scripts) for adjusting parameters, if you can.
 - Start with [tuning the governor](Governor-Tuning), if you're using it. A perfectly tuned governor will maintain a constant headspeed under all circumstances. That's not always ideal, because a tuned governor might generate too much torque for the tail to counteract. If that's the case, you might need to detune the governor or take other measures.
 - After tuning the governor you should retune [cyclic PIDFs](Initial-tuning). Ideally the feedforward term should do most of the work, while the P-term is only used for quick minor corrections. The I-term will maintain your craft's attitude over time, e.g. when it's windy.

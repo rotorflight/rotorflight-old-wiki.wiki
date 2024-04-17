@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 ## Feed Forward
 > Feed forward is a control that is fed directly from your RC stick position. It does not go through the PID loop. The PID loop takes time to identify, control and minimise the error between your controllers setpoint (your stick position) and your helicopters actual feedback (gyro signal). This takes time (lag). The faster the gyro is able to track the setpoint the better. The aim of feed forward is to apply a command immediately to the output of the controller. The aim being that we want the helicopter to move as close as possible to the commanded rate. This means the control loop (P and I) do not have to do very much work to correct the error. Too little Feedforward and the helicopter will undershoot the rate and the controller will have to wind up (integral). Too much and the Helicopter will overshoot and the controller will have to wind down. We will use this Integral value to identify and tune the Feed forward.      
 

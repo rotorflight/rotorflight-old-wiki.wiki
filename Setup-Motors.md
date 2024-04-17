@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 ## Motor Setup and testing
 The motor tab is used to configure the motor and ESC communications protocol as well as to provide the ability to test operation. 
 

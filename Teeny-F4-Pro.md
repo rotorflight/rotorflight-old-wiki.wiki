@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 The Teeny F4 Pro is an F405 based FC that runs on 1S or 2S. It is a 16x16mm mounting pattern.
 
 ![TeenyF4 Specifications](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/TeenyF4pro/Teeny-F4-Pro-Specs.png)

@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 The JHEMCU GHF13AIO is an F411-based FC with a built-in BLHeli_S 13A 4-in-1 ESC. It is an excellent choice for 2-4S on platforms such as the XK K120/K130 with a brushless tail, an Eachine E160 or the Blade 150S. 
 
 As a 4-in-1 AIO, this board is most suited to helicopters with a motorized tail. It is not recommended for servo-controlled tails: a non-AIO flight controller with one external ESC would be a better choice.

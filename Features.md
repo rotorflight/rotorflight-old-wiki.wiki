@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 In Betaflight and Rotorflight, certain features can be turned OFF/ON with the `feature` CLI command or Feature switches in the GUI.
 
 There are minor differences between Rotorflight and Betaflight. Below is a list of all features supported by Rotorflight.

@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 The Play F4 is an F4 based FC with a built in BLHeli_S 5A 4-in-1 ESC that runs on 1S or 2S. If running 1S, connect the receiver to +3.3V or +5V and connect the servo positives to +BAT.
 
 ![PlayF4 wiring](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/playf4-wiring.png)

@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 ## Remove All Oscillations.
 * Set all D-terms to 0
 * Set P-term on Pitch and Roll to a low value, like 10

@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 > The purpose of the servo configuration is to convert the _commanded servo angle_ into _servo PWM signal_.
 
 In this section you want to adjust the mechanical properties of the servos and the swash plate.

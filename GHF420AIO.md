@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 ## GHF420AIO 25A/35A
 The GHF420AIO and comes in 2 current versions, 25A and 35A. It is F405 based AIO (all in one) FC that runs on 2S to 6S. It is a 20mmx20mm (whoop size) mounting pattern.
 

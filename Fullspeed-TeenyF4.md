@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 The Teeny F4 is an F411 based FC that runs on 1S or 2S. It is a 16x16mm mounting pattern. It is a different processor and design to the TeenyF4 Pro
 
 ![TeenyF4 Specifications](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/TeenyF4/TeenyF4-Specs.png)

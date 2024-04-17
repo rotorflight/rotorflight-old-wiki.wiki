@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 It's time to make it official... 
 
 Rotorflight is a Flight Control software suite for RC helicopters.

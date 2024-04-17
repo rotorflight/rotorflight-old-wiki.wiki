@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 ### Install Rotorflight Configurator
 Start by downloading and installing the latest Rotorflight Configurator [release](Releases). This walk-through uses Windows, but it should also work on Linux or macOS.
 

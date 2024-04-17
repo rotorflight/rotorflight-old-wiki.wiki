@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 # Advanced
 Compiling firmware is not required for the average user. The following information is only required for those who wish to modify and compile their own version. All other uses it is recommended that the online firmware (via the firmware flasher) or a snapshot be used. 
 

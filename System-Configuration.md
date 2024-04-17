@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 ### Configuration
 #### Features
 Enable or disable features. These are discribed further in [Features](Features)

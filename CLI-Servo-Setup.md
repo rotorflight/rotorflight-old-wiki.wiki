@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 ### Servo set up with CLI. 
 
 If possible, do this initial setup before installing servos to the frame. This makes measuring servo arm deflection easier.

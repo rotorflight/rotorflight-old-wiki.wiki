@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 The Tiny Talon F7 is an F722 based FC that runs on 2S to 4S. It is a 16x16mm mounting pattern FC and 15A ESC stack.
 
 ![Tiny-Talon Specs](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/Tiny-Talon/TinyTalon_Specs.png)

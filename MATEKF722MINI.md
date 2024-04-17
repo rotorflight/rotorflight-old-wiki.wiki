@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 # MATEKF722 MINI
 The MATEKF722 MINI is an F722 based FC that runs on 3S to 8S. It is a 20x20mm mounting pattern.
 

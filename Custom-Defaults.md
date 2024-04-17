@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 ### Custom defaults  
 Custom defaults are the base hardware configuration for a flight controller. They are a file that contain allocations to connect controller functions to the input/output pins where they interface with other board components. These include pin assignments for things like Motors and servos, timers, dma, Gyro's etc. In Betaflight these files are loaded after flashing. They configure all of the pins as they are marked on the flight controller. 
 

@@ -1,3 +1,7 @@
+# :exclamation: This page is outdated
+### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
+***
+
 ## The F4 Processor Needs Uninverted Signals
 However, SBUS, SmartPort and Fport are inverted signals. The F4 processor can't invert input signals, so it needs an uninverted signal. In order to connect an SBUS signal, most F4 boards also have an SBUS input. This is usually an inverted RX input. For example, the JHEMCU GHF13AIO has an SBUS input pad, which is actually an inverted RX2.
 
