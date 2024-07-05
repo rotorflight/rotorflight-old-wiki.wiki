@@ -21,7 +21,7 @@ OpenLager is a Blackbox [data logger developed by dRonin](https://github.com/d-r
 
 Some versions use an open/lock hinge mechanism instead of a 'push to eject' SD card socket, so you can't wrap it in heat shrink tube. You can fix that by carefully flattening the SD card retainer pin a little bit.
 
-<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/OpenLager-slide-in-fix.png" width="25%">
+<img src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/OpenLager-slide-in-fix.png" width="25%">
 
 ## Configure Blackbox Logging
 After you've connected OpenLog/OpenLager, you should configure your helicopter for logging in Rotorflight Configurator. 

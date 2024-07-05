@@ -11,7 +11,7 @@ One of the first things you should do is connect a receiver to the FC. Your FC h
 
 Please see the documentation for your FC for more details on how to connect your receiver. 
 
-![Receiver tab](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Reciever.png)
+![Receiver tab](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Setup/Reciever.png)
 
 ## Configure your receiver
 
@@ -25,7 +25,7 @@ Connect the FC to your computer and go to the *Receiver* tab in Rotorflight Conf
 
 You should end up with something like this:
 
-![Receiver tab](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/tx-output-calibrated.gif)
+![Receiver tab](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Setup/tx-output-calibrated.gif)
 
 ### Deadband
 
@@ -47,5 +47,5 @@ No. You can't connect two different devices to the same UART. So you can't conne
 
 ### Calibrating Stability Mode
 
-The stability modes (Angle, Horizon or Rescue) can be calibrated so that the heli doesn't drift much when using such a mode. This can only be done via the [accelerometer trims](https://github.com/rotorflight/rotorflight/wiki/Using-stability-modes/_edit#calibrating-stability-modes). Do not use trim on your transmitter.
+The stability modes (Angle, Horizon or Rescue) can be calibrated so that the heli doesn't drift much when using such a mode. This can only be done via the [accelerometer trims](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Using-stability-modes/_edit#calibrating-stability-modes). Do not use trim on your transmitter.
 

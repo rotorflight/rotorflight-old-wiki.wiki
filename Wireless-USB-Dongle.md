@@ -9,7 +9,7 @@ save
 ```
 Now your craft will *also* function as a game controller - as long as it isn't armed. If you're running Windows, it will install a driver for your new hardware. After it's finished, run *joy.cpl* or type *Set up USB game controllers*. You'll see something like this:
 
-![Game controller](https://github.com/rotorflight/rotorflight/blob/master/screenshots/game-controller.png)
+![Game controller](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/screenshots/game-controller.png)
 
 Power on your transmitter and create a new model with just the basic controls: aileron, elevator, thrust and rudder. Now start up your favourite simulator, configure the controller and go fly that Banshee.
 

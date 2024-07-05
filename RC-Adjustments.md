@@ -21,7 +21,7 @@ Being able to switch between profiles in-flight allows you to use different head
 
 Here we use only one channel -AUX2- for *Profile Selection*. Assign AUX2 to a 3-position switch on the TX, so that the switch outputs 1000/1500/2000us. 
 
-![adjust-pid-profile](https://github.com/rotorflight/rotorflight/blob/master/screenshots/adjust-pid-profile-simple.png)
+![adjust-pid-profile](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/screenshots/adjust-pid-profile-simple.png)
 
 The *minimum value* for *Profile Selection* is 1 (profile 1). Since we're using a 3-postition switch, the *maximum value* is set to 3 (profile 3). *Step size* isn't used here, so that's set to 0.
 
@@ -31,12 +31,12 @@ If you would like to switch between profile 4/5/6 using the 3-position switch, s
 
 Note that the *Profile Selection* function is always active, since the range is from 900us to 2100us.
 
-You can find step by step instructions for this setup in the [profile switching walk-through](https://github.com/rotorflight/rotorflight/wiki/Profile-switching-example).
+You can find step by step instructions for this setup in the [profile switching walk-through](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Profile-switching-example).
 
 ### Advanced example
 In this example AUX2 activates the *PID Profile Selection* function when it's between 1000us and 1100us. If the function is active, AUX3 defines which PID profile should be selected: 1, 2 or 3.
  
-![adjust-pid-profile](https://github.com/rotorflight/rotorflight/blob/master/screenshots/adjust-pid-profile.png)
+![adjust-pid-profile](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/screenshots/adjust-pid-profile.png)
 
 In OpenTX, a *Special Function* can be assigned to a switch to output 1050us on AUX2 when flying. AUX3 is controlled by a 3 position switch and outputs 1000/1500/2000us for selecting PID profile 1/2/3.
 

@@ -38,5 +38,5 @@ Good luck Jim.
 
 ## Example: I-gain Too High
 This oscillation on the Pitch axis is because the I-gain is too high. Decrease the I-term.
-![high-i-term](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/high-i-gain.png)
+![high-i-term](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/k110/high-i-gain.png)
   

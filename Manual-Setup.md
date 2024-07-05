@@ -18,7 +18,7 @@ You can ask for assistance on the [Discord discussion](https://discord.gg/kSfAWy
     * See [Back-up and restore](Back-up-and-restore)
 
 3. Flash the firmware
-    * See [Firmware Flashing](https://github.com/rotorflight/rotorflight/wiki/Installing-Rotorflight-Firmware)
+    * See [Firmware Flashing](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Installing-Rotorflight-Firmware)
 
 4. Chose a Rotorflight-target configuration file (custom default) 
     * Check out the Rotorflight Boards already documented. If you are using one of these boards then you can use the supplied config file.

@@ -11,7 +11,7 @@ In Rotorflight, the governor also provides other motor related features, like sl
 
 The governor can be turned ON/OFF with the feature flag *GOVERNOR* from the **Configuration** Tab.
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_1.png" width=700></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_1.png) 
+[<kbd><img src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Setup/Governor_1.png" width=700></kbd>](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Setup/Governor_1.png) 
 
 If the feature is disabled, all governor functions are disabled, and the `STABILIZED_THROTTLE` output, or `ST`, is taken from the receiver throttle channel.
 
@@ -19,7 +19,7 @@ If the feature is disabled, all governor functions are disabled, and the `STABIL
 
 Once the governor is enabled the Governor Features panel will be visible on the **Motors** Tab.
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_2.png" width=700></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_2.png)
+[<kbd><img src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Setup/Governor_2.png" width=700></kbd>](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Setup/Governor_2.png)
 
 The governor has multiple operating _modes_, each using a slightly different method for the throttle control in the PID loop. Select a mode from one of the values below.
 
@@ -35,9 +35,9 @@ The governor has multiple operating _modes_, each using a slightly different met
 
 ## Governor Basic Settings
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_3.png" width=600></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_3.png)
+[<kbd><img src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Setup/Governor_3.png" width=600></kbd>](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Setup/Governor_3.png)
 
-In order to use the governor you must first configure the [ESC/Motor features](https://github.com/rotorflight/rotorflight/wiki/Setup-Motors#escmotor-features). This defines the motor telemetry (for RPM feedback) and gear ratios for your helicopter which lets the flight controller know how fast the rotor is spinning. 
+In order to use the governor you must first configure the [ESC/Motor features](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Setup-Motors#escmotor-features). This defines the motor telemetry (for RPM feedback) and gear ratios for your helicopter which lets the flight controller know how fast the rotor is spinning. 
 
 * _Spoolup time_ - This is an acceleration limit (in seconds) used for spooling up. It sets the acceleration limit that is equivalent to total time for spooling up from zero to full headspeed. For example, with a value of 10 and full headspeed of 3000rpm, the main rotor would take 10s to reach 3000rpm.
 
@@ -67,7 +67,7 @@ In order to use the governor you must first configure the [ESC/Motor features](h
 
 These settings are set from the **Profiles** Tab. If desired, individual **Profiles** can be configured via the **Adjustments** Tab. This enables individual flight modes to have separate tuning and configuration set for each flight mode. (similar to 'Bank Switching').
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_4.png" width=600></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Governor_4.png)
+[<kbd><img src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Setup/Governor_4.png" width=600></kbd>](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Setup/Governor_4.png)
 
 * _Full Headspeed_ - This is the highest headspeed that the governor would ever try to maintain, when the throttle input is at 100%.   
 

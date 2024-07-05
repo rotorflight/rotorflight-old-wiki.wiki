@@ -40,7 +40,7 @@ Save your changes and move on to compiling the code.
 
 
 # Compile Firmware with edited Target
-Compile per the directions on the "[Compiling the Firmware](https://github.com/rotorflight/rotorflight/wiki/Compiling-the-Firmware)" Page. 
+Compile per the directions on the "[Compiling the Firmware](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Compiling-the-Firmware)" Page. 
 
 Be sure to navigate to **YOUR FORKED DIRECTORY BEFORE COMPILING CODE**
 # Edit Flight Controller Target

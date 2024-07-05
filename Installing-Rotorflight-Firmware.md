@@ -17,12 +17,12 @@ Connect the FC to your computer with an USB data cable. Now you are ready to ins
 ### Step 1.
 * Identify the Betaflight target. This can be found in the dump file specified by `board_name` saved in your backup or on the manufacturers website.
 
-![Step 1](https://github.com/rotorflight/rotorflight/blob/master/wiki/Firmware%20flashing%20and%20configuring/Flashing.png)  
+![Step 1](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Firmware%20flashing%20and%20configuring/Flashing.png)  
 
 
 
 ### Step 2.
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Firmware%20flashing%20and%20configuring/Flashing1.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Firmware%20flashing%20and%20configuring/Flashing1.png)
+[<kbd><img src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Firmware%20flashing%20and%20configuring/Flashing1.png" width=800></kbd>](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Firmware%20flashing%20and%20configuring/Flashing1.png)
 
 * Open the Rotorflight configurator and click on **_[Update Firmware]_**
 * Chose **All release and Snapshots** from the dropdown
@@ -31,13 +31,13 @@ Connect the FC to your computer with an USB data cable. Now you are ready to ins
 * Click on **_[Load firmware[online]]_**   
 
 ### Step 3.
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Firmware%20flashing%20and%20configuring/Flashing2.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Firmware%20flashing%20and%20configuring/Flashing2.png)
+[<kbd><img src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Firmware%20flashing%20and%20configuring/Flashing2.png" width=800></kbd>](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Firmware%20flashing%20and%20configuring/Flashing2.png)
 
 * Check and confirm the target board is correct. 
 * Click on **_[Flash Firmware]_**
 
 ### Step 4.
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Firmware%20flashing%20and%20configuring/Flashing3.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Firmware%20flashing%20and%20configuring/Flashing3.png)
+[<kbd><img src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Firmware%20flashing%20and%20configuring/Flashing3.png" width=800></kbd>](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Firmware%20flashing%20and%20configuring/Flashing3.png)
 
 * When the programming is successful click on **_[Connect]_**.   
 * Click **_[Apply Custom Defaults]_** from the popup. The FC will now reboot.
@@ -58,7 +58,7 @@ If you're on Windows and it hangs while displaying *Initiating reboot to bootloa
 - In the Configurator, go to the *CLI* and type `dfu`. This puts the FC in Device Firmware Update mode.
 - Start Zadig (see download link on the *Welcome* tab in the Configurator), select *Options > List all Devices*, select *STM32 BOOTLOADER* and change the driver to WinUSB. *Flash firmware* should now work.
 
-![Zadig](https://github.com/rotorflight/rotorflight/blob/master/wiki/Firmware%20flashing%20and%20configuring/zadig.png)
+![Zadig](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Firmware%20flashing%20and%20configuring/zadig.png)
 
 ### Error 'Rebooting device to bootloader: FAILED'
 If you receive the error *Rebooting device to bootloader: FAILED* then you will need to manually place the FC into bootloader mode. Do this by holding down the *BOOT* button while connecting it to your computer.
@@ -66,10 +66,10 @@ If you receive the error *Rebooting device to bootloader: FAILED* then you will 
 ### Help... that didn't work. Its bricked!
 Ok, so after rebooting you are no longer able to connect to the FC via USB. This can happen if your configuration file is not correct (USB becomes unalocated) or if you have loaded the incorrect firmware for the processor type. Don't worry: the bootloader can't be bricked, it's in ROM. You can always reload the firmware via the DFU (device firmware update) mode. Most flight controllers have a 'boot' button or pins which are used to enter DFU mode. Generally you can just enter DFU mode by pushing the button or bridging the boot pins as you plug the USB in (while the Rotorflight Configurator is open).
     
-![Boot Pins](https://github.com/rotorflight/rotorflight/blob/master/wiki/Firmware%20flashing%20and%20configuring/pic9.png)
+![Boot Pins](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Firmware%20flashing%20and%20configuring/pic9.png)
 
 Rotorflight Configurator will display *DFU - STM32 BOOTLOADER* at the top of the page after a successful DFU connection. Click on the *Update Firmware* and follow the steps above to re-flash the firmware as required. 
   
-![Boot Pins](https://github.com/rotorflight/rotorflight/blob/master/wiki/Firmware%20flashing%20and%20configuring/pic10.png)
+![Boot Pins](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Firmware%20flashing%20and%20configuring/pic10.png)
 
 **Next**: Proceed to [Manual Setup](Manual-Setup).

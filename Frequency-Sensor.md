@@ -25,7 +25,7 @@ frequency sensor use. This can be done via the [Custom defaults remapping spread
 
 In this example, we have chosen to use the LED_STRIP pin as our frequency input. We see there is only one option (Timer1) on AF1. We can use this pin but must not allocate any of the Servos or Motors to Timer1. Only the motor pins share this timer so we can choose either AF2 (timer3) or AF3 (timer8).
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/frequency_1.png" width=700></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/frequency_1.png)
+[<kbd><img src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Setup/frequency_1.png" width=700></kbd>](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Setup/frequency_1.png)
 
 ### The lines which configure the frequency signal
 ```
@@ -37,7 +37,7 @@ dma pin A09 0 # Freq - 0: DMA2 Stream 6 Channel 0
 
 Then the frequency sensor can be turned ON with the feature flag located on the ***Configuration*** tab.
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/frequency_2.png" width=700></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/frequency_2.png)
+[<kbd><img src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Setup/frequency_2.png" width=700></kbd>](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Setup/frequency_2.png)
 
 ### Please note - 
 The spreadsheet is currently only built to add one frequency sensor. If using a motorised tail you will need to use the spreadsheet twice to obtain the 4 lines as shown above for each input. On the tail motor change the `resource Freq 1` to `resource Freq 2`   

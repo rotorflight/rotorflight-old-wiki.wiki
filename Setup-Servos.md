@@ -14,13 +14,13 @@ If possible, do this initial setup before installing servos to the frame. This p
 
     To be added: Explanation of servo_pwm_rate.
 
-Connect the Servos to the correct pads in the flight controller. Small servos can usually be powered by the FC onboard BEC, but for larger servos you might need a separate BEC. Setup the servo mixer as required for your particular helicopter. See [this page](https://github.com/rotorflight/rotorflight/wiki/CLI-Mixer-Setup) for servo configurations for different type of swashplates.
+Connect the Servos to the correct pads in the flight controller. Small servos can usually be powered by the FC onboard BEC, but for larger servos you might need a separate BEC. Setup the servo mixer as required for your particular helicopter. See [this page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/CLI-Mixer-Setup) for servo configurations for different type of swashplates.
 
 You should start the initial set up with standard settings and adjust those values later. Use the save bottom often to not lose any adjustments you made.
 
 1. Go to the Servo Tab in the Rotorflight configurator.  
 
- [![RFC-0.2.0_Servo_Tab](https://github.com/rotorflight/rotorflight/blob/967376db4d127d9263f2a84a94f09195b94cde98/images/RFC-0.2.0_Servo_Tab.png "RFC-0.2.0_Servo_Tab")](https://github.com/rotorflight/rotorflight/blob/967376db4d127d9263f2a84a94f09195b94cde98/images/RFC-0.2.0_Servo_Tab.png "RFC-0.2.0_Servo_Tab")
+ [![RFC-0.2.0_Servo_Tab](https://github.com/rotorflight/rotorflight-old-wiki/blob/967376db4d127d9263f2a84a94f09195b94cde98/images/RFC-0.2.0_Servo_Tab.png "RFC-0.2.0_Servo_Tab")](https://github.com/rotorflight/rotorflight-old-wiki/blob/967376db4d127d9263f2a84a94f09195b94cde98/images/RFC-0.2.0_Servo_Tab.png "RFC-0.2.0_Servo_Tab")
 
   Fill in Servo Center the corresponding us for each servo. In this case Servo 1-3 1520µs and Servo 4 760µs .
 
@@ -32,12 +32,12 @@ You should start the initial set up with standard settings and adjust those valu
 
 2. In the next step we will center the Servos shafts. Testing the servos will (almost always) require the flight controller connected to a battery as they will not work if the FC is just powered by the USB. Connect a battery to a smoke stopper and power up the FC. Be careful as servos could move unexpected.  Once the Battery is connected go to the system tab and enable servo Override.
 
- [![Servo_System_Override_0.1.0.png](https://github.com/rotorflight/rotorflight/blob/50c9d07fe7329cc986a83bae71213982060eff1e/images/Servo_System_Override_0.1.0.png "Servo_System_Override_0.1.0.png")](https://github.com/rotorflight/rotorflight/blob/50c9d07fe7329cc986a83bae71213982060eff1e/images/Servo_System_Override_0.1.0.png "Servo_System_Override_0.1.0.png")
+ [![Servo_System_Override_0.1.0.png](https://github.com/rotorflight/rotorflight-old-wiki/blob/50c9d07fe7329cc986a83bae71213982060eff1e/images/Servo_System_Override_0.1.0.png "Servo_System_Override_0.1.0.png")](https://github.com/rotorflight/rotorflight-old-wiki/blob/50c9d07fe7329cc986a83bae71213982060eff1e/images/Servo_System_Override_0.1.0.png "Servo_System_Override_0.1.0.png")
 
  Go back to the Servos tab.
 In the lower part is now a servo override section visible.
 
- [![RFC-0.2.0_Servo_Tab_Override_Enabled](https://github.com/rotorflight/rotorflight/blob/5448d6555959fbf6cfec8593d609374e42b5d7d6/images/RFC-0.2.0_Servo_Tab_Override_Enabled.png "RFC-0.2.0_Servo_Tab_Override_Enabled")](https://github.com/rotorflight/rotorflight/blob/5448d6555959fbf6cfec8593d609374e42b5d7d6/images/RFC-0.2.0_Servo_Tab_Override_Enabled.png "RFC-0.2.0_Servo_Tab_Override_Enabled")
+ [![RFC-0.2.0_Servo_Tab_Override_Enabled](https://github.com/rotorflight/rotorflight-old-wiki/blob/5448d6555959fbf6cfec8593d609374e42b5d7d6/images/RFC-0.2.0_Servo_Tab_Override_Enabled.png "RFC-0.2.0_Servo_Tab_Override_Enabled")](https://github.com/rotorflight/rotorflight-old-wiki/blob/5448d6555959fbf6cfec8593d609374e42b5d7d6/images/RFC-0.2.0_Servo_Tab_Override_Enabled.png "RFC-0.2.0_Servo_Tab_Override_Enabled")
  Make sure all Angle fields are at 0 and click on enable Servo 1-4. The servos shafts will now move to the center position. If necessary reverse the servos. All collective servos should work in the same direction. Move the slider left and right and check if the servos are working as expected. If not check if you have the right speed,…
 
 3. Bring the servos shafts back in the center position and connect the servo arms. Set the arms as close as possible to the 90deg position on the servo.

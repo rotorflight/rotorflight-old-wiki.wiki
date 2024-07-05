@@ -47,7 +47,7 @@ Enable extra [[serial|https://github.com/betaflight/betaflight/blob/master/docs/
 
 #### `GOVERNOR`
 
-Enable the [[governor|https://github.com/rotorflight/rotorflight/wiki/Governor]] to control rotor head speed via the flight controller.
+Enable the [[governor|https://github.com/rotorflight/rotorflight-old-wiki/wiki/Governor]] to control rotor head speed via the flight controller.
 
 #### `ESC_SENSOR`
 
@@ -55,7 +55,7 @@ Enable [[ESC_sensor|https://github.com/betaflight/betaflight/wiki/ESC-Telemetry]
 
 #### `FREQ_SENSOR`
 
-Enable [frequency sensor](https://github.com/rotorflight/rotorflight/wiki/Frequency-Sensor) (RPM input)
+Enable [frequency sensor](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Frequency-Sensor) (RPM input)
 
 #### `RPM_FILTER`
 

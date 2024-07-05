@@ -21,21 +21,21 @@ Try increments of 10 for the F-gain, increments of 25 for the I-gain and increme
 ### 1. Tune the F-gain
 The F-gain determines the feedforward term, together with cyclic and collective precompensation. As stated, the better the F-gain is tuned, the less the PID-loop has to correct. Here's an example where the F-gain is too low, since the headspeed drops quite a bit when doing pitch pumps.
 
-![f-gain too low](https://github.com/rotorflight/rotorflight/blob/master/wiki/gov-tuning/f-gain-too-low.png)
+![f-gain too low](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/gov-tuning/f-gain-too-low.png)
 
 If the F-gain is too high, the headspeed will be temporarily too high.
 
-![f-gain too high](https://github.com/rotorflight/rotorflight/blob/master/wiki/gov-tuning/f-gain-too-high.png)
+![f-gain too high](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/gov-tuning/f-gain-too-high.png)
 
 ### 2. Tune I-gain
 After you have found and set the best value for F-gain you can increase the I-gain until it starts playing up, then reduce it with 1/3. Here you can see an I-gain value which is too high, since there are some slow oscillations during and/or after the pitch pump.
 
-![i-gain too high](https://github.com/rotorflight/rotorflight/blob/master/wiki/gov-tuning/i-gain-too-high.png)
+![i-gain too high](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/gov-tuning/i-gain-too-high.png)
 
 ### 3. Tune P-gain
 After setting the optimal value for I-gain start increasing the P-gain till there are slight oscillations, then reduce it with 1/3. Here is an example of a P-gain that is clearly too high and introduces fast oscillations.
 
-![p-gain too high](https://github.com/rotorflight/rotorflight/blob/master/wiki/gov-tuning/p-gain-too-high.png)
+![p-gain too high](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/gov-tuning/p-gain-too-high.png)
 
 ### 4. Tune D-gain 
 Unless you're flying a 500+ heli you probably won't need D, since there's hardly any momentum in the rotor.
@@ -43,8 +43,8 @@ Unless you're flying a 500+ heli you probably won't need D, since there's hardly
 ## The result
 This is the result of tuning a Scorpion HKII-2208 3600KV motor in a Gaui X2.
 
-![Result](https://github.com/rotorflight/rotorflight/blob/master/wiki/gov-tuning/result-graph.png)
+![Result](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/gov-tuning/result-graph.png)
 
 And these are the gain values found for this heli:
 
-![Result](https://github.com/rotorflight/rotorflight/blob/master/wiki/gov-tuning/result.png)
+![Result](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/gov-tuning/result.png)

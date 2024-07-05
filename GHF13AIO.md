@@ -10,7 +10,7 @@ As a 4-in-1 AIO, this board is most suited to helicopters with a motorized tail.
 
 First, create your [servo wiring](Servo-Wiring). Then wire up your flight controller according to this diagram. 
 
-<img alt="GFH13AIO wiring" src="/rotorflight/rotorflight/blob/master/images/ghf13aio-wiring.png" width="800" />
+<img alt="GFH13AIO wiring" src="/rotorflight/rotorflight-old-wiki/blob/master/images/ghf13aio-wiring.png" width="800" />
 
 Notes:
 - Both the RX2 and SBUS pad connect to UART2 RX, but the SBUS connection also includes an inverter which is needed for processing the SBUS signal on an F4.
@@ -57,7 +57,7 @@ save
 
 If you want to wire your craft differently, you can use the [Rotorflight Target Builder](Custom-defaults-remapping-spreadsheet). Use *File* > *Make a Copy* to edit the spreadsheet. Set the resources like this to match the suggested wiring:
 
-<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/GHF13AIO/ghf13aio-target-builder.png" width=440>
+<img src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Boards/GHF13AIO/ghf13aio-target-builder.png" width=440>
 
 Now configure your resources as desired and paste the output of the Rotorflight Target Builder in the CLI.
 

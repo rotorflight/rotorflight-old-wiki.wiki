@@ -6,7 +6,7 @@
 
 This page provides minimal instructions how to get started with the governor.
 
-For details, see the [Governor Wiki page](https://github.com/rotorflight/rotorflight/wiki/Governor).
+For details, see the [Governor Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Governor).
 
 
 ## Governor Setup

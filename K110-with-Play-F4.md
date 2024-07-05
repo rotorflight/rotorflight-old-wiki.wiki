@@ -6,7 +6,7 @@ This walk-through shows you how you can configure your K110 with a brushless tai
 
 The Play F4 is an F4 based FC with a built in BLHeli_S 5A 4-in-1 ESC. 5A is not much, but it will fly OK with not too much power. On tail I'm using an Emax 0802 19000KV motor that brings loads of tail authority.
 
-PDK wrote a great guide which details [how to build a K110 with a Play F4](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/hf3d-setup-playf4.pdf) and configure it for Heliflight 3D. You can use that guide for building the hardware. Then you can use this guide to configure the hardware for Rotorflight. The only difference is that the guide connects servo 1 to TX1, whereas I connected servo 1 to RX1. TX1 can then be used for OpenLager. The [Play F4](Play-F4) page shows the exact wiring. 
+PDK wrote a great guide which details [how to build a K110 with a Play F4](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/k110/hf3d-setup-playf4.pdf) and configure it for Heliflight 3D. You can use that guide for building the hardware. Then you can use this guide to configure the hardware for Rotorflight. The only difference is that the guide connects servo 1 to TX1, whereas I connected servo 1 to RX1. TX1 can then be used for OpenLager. The [Play F4](Play-F4) page shows the exact wiring. 
 
 # Backup Your Original Settings
 
@@ -50,7 +50,7 @@ The accelerometer is used for all self-leveling modes, like rescue, angle and ho
 
 This example uses an SBUS receiver, but you can use other receivers as well. Go to the *Serial Ports* tab, set UART2 as *Serial Rx* and click *Save and Reboot*.
 
-![k110-motor-setup](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/serial-ports.png)
+![k110-motor-setup](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/k110/serial-ports.png)
 
 Now go to the *Receiver* tab and select *Serial RX input* as *Receiver Mode*. Select *SBUS* as *Serial Receiver Protocol*. I'm using *FrSky/AETRC123* as *Channel Map*. Click *Save and Reboot* again. Under *Receiver Channels*, check that your channels are working as expected. See also the [Setup Receiver page](Setup-Receiver).
 
@@ -73,7 +73,7 @@ The *Main Rotor Gear Ratio* can be calculated by dividing the motor pinion tooth
 
 To calculate the *motor RPM*, the FC has to know how many poles (magnets) each motor has. This is always an even number. The stock K110 main motor has 6 poles, and the Emax 0802 tail motor 12.
 
-![k110-motor-setup](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/motor-settings.png)
+![k110-motor-setup](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/k110/motor-settings.png)
 
 Set *Governor Mode* to *MODE2* and click *Save and Reboot*.
 
@@ -83,12 +83,12 @@ Now it's a good time to [flash Bluejay](Blheli_S-to-Bluejay). Select version 0.1
 #### Main Motor Settings
 Here are my main motor settings. Yours might be different.  For example, the motor direction might be *Normal* on yours - depending on the wiring of the motor. Please set *Maximum Braking Strength* always to 0 to prevent the helicopter from spinning wildy when you use throttle hold.
 
-![k110-bluejay-main](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/bluejay-main.png)
+![k110-bluejay-main](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/k110/bluejay-main.png)
 
 #### Tail motor settings
 The tail motor performs better with braking on, because then it can decelerate faster. And that will improve tail authority.
 
-![k110-bluejay-tail](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/bluejay-tail.png)
+![k110-bluejay-tail](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/k110/bluejay-tail.png)
 
 # Configure the Servos
 
@@ -111,7 +111,7 @@ timer B07 AF2
 
 This was the result.
 
-![k110-servo-setup](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/servo-setup.png)
+![k110-servo-setup](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/k110/servo-setup.png)
 
 This is also a good moment to set 0deg collective. Set all angles to 0deg, attach rotor blades, fold them both backwards and adjust linkages till swash is level and collective is 0deg.
 
@@ -119,13 +119,13 @@ Note: if your helicopter has fixed length linkages, your swash plate should be m
 
 # Configure the Mixer
 
-The K110 has a main and a tail motor and uses a [120deg 3-servo CP swash](https://github.com/rotorflight/rotorflight/wiki/CLI-Mixer-Setup#120deg-3-servo-cp-swash). Go to the *Mixer* tab and configure the rotors like this:
+The K110 has a main and a tail motor and uses a [120deg 3-servo CP swash](https://github.com/rotorflight/rotorflight-old-wiki/wiki/CLI-Mixer-Setup#120deg-3-servo-cp-swash). Go to the *Mixer* tab and configure the rotors like this:
 
-![k110-motor-setup](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/rotor-settings.png)
+![k110-motor-setup](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/k110/rotor-settings.png)
 
-Now [calibrate the mixer](https://github.com/rotorflight/rotorflight/wiki/Mixer#mixer-calibration). Since the swash plate was binding to the main shaft I reduced *Min* and *Max* SR and SP. I ended up with:
+Now [calibrate the mixer](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Mixer#mixer-calibration). Since the swash plate was binding to the main shaft I reduced *Min* and *Max* SR and SP. I ended up with:
 
-![k110-motor-setup](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/mixer-control-inputs.png)
+![k110-motor-setup](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/k110/mixer-control-inputs.png)
 
 # Add Modes
 
@@ -133,7 +133,7 @@ Go to the *Modes* tab. Click on *Add Range* under *ARM* and configure a switch o
 
 Also add a *Rescue* mode. It will level the heli to the nearest orientation -be it normal or inverted- and will then apply collective. Click on *Add Range* and configure a switch on your transmitter for rescue. I like to use a momentary switch for rescue. Click on *Save*. You can specify the amount of collective to be used when engaging *Rescue* mode in the *Profile* tab. 
 
-![Modes](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/modes.png)
+![Modes](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/k110/modes.png)
 
 # Configure RPM filters
 
@@ -141,7 +141,7 @@ Rotorflight can filter out vibrations coming from the main and tail rotor. For t
 
 Go to the *Gyro* tab, enable RPM filters under *Gyro RPM Notch Filter Settings* and configure them like this:
 
-![Gyro RPM Notch Filters](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/rpm-notch-filters.png)
+![Gyro RPM Notch Filters](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/k110/rpm-notch-filters.png)
 
 In this example all filters are enabled, which is OK for starters. However, each filter *does* add to the filter delay - around 0.5 to 3ms per notch. For an agile heli it's important to keep the number of filters low. But it's even more important to keep the gyro trace clean.
 
@@ -175,7 +175,7 @@ PIDs, yaw and rescue settings, headspeed and governor settings can be entered in
 ### Governor Settings
 The governor settings are pretty much the default settings, except for *Full headspeed*.
 
-![governor settings](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/governor-settings.png)
+![governor settings](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/k110/governor-settings.png)
 
 #### How to Determine the Maximum Headspeed
 Each profile can have its own *Full headspeed*, i.e. the headspeed at 100% throttle. The *Full headspeed* should always be under the maximum headspeed. To determine the maximum headspeed, go to the *System* tab and *Enable motor override*. Connect a lipo to the Play F4. Go back to the *Motors* tab and enable motor #1 under *Motor Override*. Then type `15` under *Throttle*. The main motor will now spool up. The actual motor RPM will be shown under *Motor #1*. Mine will go up to 48000 at 4.1V - without rotors. 
@@ -185,32 +185,32 @@ The motor has an 8T pinion, the main gear is 64T, so 8 turns of the main motor w
 ### PIDs
 I used these PID values, which I found [after tuning](#blackbox-logging-and-tuning). 
 
-![k110 PIDs](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/pids.png)
+![k110 PIDs](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/k110/pids.png)
 
 ### I-term Rotation
 
 I-term rotation can be used as some form of pirouette compensation. It works quite good.
 
-![k110 controller](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/pid-controller.png)
+![k110 controller](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/k110/pid-controller.png)
 
 ### Yaw settings
 
-[TTA](https://github.com/rotorflight/rotorflight/wiki/Manual-Setup-Motors#tail-torque-assist-tta) will make your tail more locked in by using main motor torque to assist the motor driven tail.
+[TTA](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Manual-Setup-Motors#tail-torque-assist-tta) will make your tail more locked in by using main motor torque to assist the motor driven tail.
 
-![k110 controller](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/yaw-settings.png)
+![k110 controller](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/k110/yaw-settings.png)
 
 ### Rescue
 
 Rescue will level the heli to the nearest orientation -be it upright or inverted- and will then apply collective. The *Initial Climb Collective Boost* will be added to *Rescue Climb Collective* for the duration of *Initial Climb Duration* seconds. After the initial climb the heli will roll itself upright *if* it is inverted.
 
-![rescue settings](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/rescue-settings.png)
+![rescue settings](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/k110/rescue-settings.png)
 
 
 # Rates
 
 Rates are very personal and can be specified in the *Rates* tab. I like a relatively fast yaw. You can set expo either on your transmitter or in the FC. Setting expo in the FC increases resolution around mid stick.
 
-![k110 rates](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/rates.png)
+![k110 rates](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/k110/rates.png)
 
 # Blackbox Logging and Tuning
 
@@ -234,4 +234,4 @@ Here's a [video of my K110 running Rotorflight](https://youtu.be/W_5-7WbfMDM).
 
 # The Final Diff
 
-Here's the [final diff](https://github.com/rotorflight/rotorflight/blob/master/wiki/k110/diff-cleaned-up.txt) of this exercise. You can compare it to your of diff by going to the *CLI* tab and typing `diff`.
+Here's the [final diff](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/k110/diff-cleaned-up.txt) of this exercise. You can compare it to your of diff by going to the *CLI* tab and typing `diff`.

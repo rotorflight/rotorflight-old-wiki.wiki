@@ -8,7 +8,7 @@ The inputs to the mixer can be direct radio control (RC) commands, stabilized in
 
 It is important to note that the mixer uses custom rules that have a rule number associated with them, and that there are a maximum of 32 mixer rules. The mixer rules are evaluated in numerical order, but since the mixer rules we use just adds the values together, the order of the rules is not important. In this case the rule number is used only to reference the rules when removing or overwriting.
 
-You must have completed the [Servo Setup](https://github.com/rotorflight/rotorflight/wiki/Manual-Setup-Servos) before proceeding with configuring the mixer.
+You must have completed the [Servo Setup](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Manual-Setup-Servos) before proceeding with configuring the mixer.
 
 ## Mixer inputs
 
@@ -36,7 +36,7 @@ The `mixer input` settings define the limits and scaling factors for the inputs 
 
 The `mixer override` command is used for setup and testing purposes. The values are not stored.
 
-Please see [CLI Commands](https://github.com/rotorflight/rotorflight/wiki/CLI-Commands#mixer) for a full reference.
+Please see [CLI Commands](https://github.com/rotorflight/rotorflight-old-wiki/wiki/CLI-Commands#mixer) for a full reference.
 
 ## Mixer rules and motors
 
@@ -57,7 +57,7 @@ mixer rule 11 set SY M2 1000 0
 
 ### 120deg 3-servo CP swash
 
-![120deg_swash_plate_3_servo_config.png](https://github.com/rotorflight/rotorflight/blob/bac6da7244f72284dcdcdf5a99d0fbb8b6ffe470/images/120deg_swash_plate_3_servo_config.png)
+![120deg_swash_plate_3_servo_config.png](https://github.com/rotorflight/rotorflight-old-wiki/blob/bac6da7244f72284dcdcdf5a99d0fbb8b6ffe470/images/120deg_swash_plate_3_servo_config.png)
 
     # rules    i  OP SRC DST WEIGHT OFFSET MODES
     #--------------------------------------------
@@ -104,7 +104,7 @@ mixer rule 11 set SY M2 1000 0
 
 ### 90deg 3-servo CP swash
 
-![90deg_swash_plate_3_servo_config.png](https://github.com/rotorflight/rotorflight/blob/bac6da7244f72284dcdcdf5a99d0fbb8b6ffe470/images/90deg_swash_plate_3_servo_%20config.png)
+![90deg_swash_plate_3_servo_config.png](https://github.com/rotorflight/rotorflight-old-wiki/blob/bac6da7244f72284dcdcdf5a99d0fbb8b6ffe470/images/90deg_swash_plate_3_servo_%20config.png)
 
     # rules    i  OP SRC DST WEIGHT OFFSET MODES
     #--------------------------------------------
@@ -121,7 +121,7 @@ mixer rule 11 set SY M2 1000 0
 
 ### 90deg 4-servo CP swash
 
-![90deg_swash_plate_4_servo_config.png](https://github.com/rotorflight/rotorflight/blob/bac6da7244f72284dcdcdf5a99d0fbb8b6ffe470/images/90deg_swash_plate_4_servo_%20config.png)
+![90deg_swash_plate_4_servo_config.png](https://github.com/rotorflight/rotorflight-old-wiki/blob/bac6da7244f72284dcdcdf5a99d0fbb8b6ffe470/images/90deg_swash_plate_4_servo_%20config.png)
 
     # rules    i  OP SRC DST WEIGHT OFFSET MODES
     #--------------------------------------------
@@ -138,7 +138,7 @@ mixer rule 11 set SY M2 1000 0
 
 ### 90deg 2-servo FP swash
 
-![90deg_swash_plate_2_servo_config.png](https://github.com/rotorflight/rotorflight/blob/bac6da7244f72284dcdcdf5a99d0fbb8b6ffe470/images/90deg_swash_plate_2_servo_%20config.png)
+![90deg_swash_plate_2_servo_config.png](https://github.com/rotorflight/rotorflight-old-wiki/blob/bac6da7244f72284dcdcdf5a99d0fbb8b6ffe470/images/90deg_swash_plate_2_servo_%20config.png)
 
     # rules    i  OP SRC DST WEIGHT OFFSET MODES
     #--------------------------------------------

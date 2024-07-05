@@ -56,7 +56,7 @@ This command will delete all mixer input settings.
 
 This command will set the minimum `<min>`, the maximum `<max>`, and the scaling `<rate>` for the input channel `<ch>`.
 
-Please see [Manual Setup: Mixer](https://github.com/rotorflight/rotorflight/wiki/Manual-Setup:-Mixer) for details.
+Please see [Manual Setup: Mixer](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Manual-Setup:-Mixer) for details.
 
 ### `mixer limit`
 

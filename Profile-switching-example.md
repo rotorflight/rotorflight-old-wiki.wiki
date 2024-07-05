@@ -16,13 +16,13 @@ We need to assign a spare channel to your 3 position switch (SwE) (can be any ch
 
 **Step 1:** Assign Ch9 to the SwE in the **Mixers** tab
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Change_Profiles_1.png" width=900></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Change_Profiles_1.png)
+[<kbd><img src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Setup/Change_Profiles_1.png" width=900></kbd>](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Setup/Change_Profiles_1.png)
 
 ### Configure flight controller
 
 **Step 2:** looking at the channels in the **receiver** tab we can see that Aux4 is the ninth channel. This matches our TX assignment from step 1.  Confirm the 3 position switch changes the value seen on Aux4,  
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Change_Profiles_2.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Change_Profiles_2.png) 
+[<kbd><img src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Setup/Change_Profiles_2.png" width=800></kbd>](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Setup/Change_Profiles_2.png) 
    
 **Step 3:** 
 - Go to the **Adjustments** tab. Enable an adjustment slot and select Aux4 as the control channel. 
@@ -31,9 +31,9 @@ We need to assign a spare channel to your 3 position switch (SwE) (can be any ch
 - Set the apply channel to Aux4. 
 - Set Min = 1 and Max = 3. This means over the defined range a value of 1-3 will be chosen based on the switch position. (e.g. SwE down = 0, SwE middle = 1, SwE up = 2). These values are added to the Profile so will result in (e.g. SwE down = Profile 1, SwE middle = Profile 2, SwE up = Profile 3).     
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Change_Profiles_3.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Change_Profiles_3.png) 
+[<kbd><img src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Setup/Change_Profiles_3.png" width=800></kbd>](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Setup/Change_Profiles_3.png) 
 
 **Step 4:** Go to the **Profiles** tab and test and confirm that changing the switch position results in changing of the current Profile.
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Change_Profiles_4.png" width=800></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Change_Profiles_4.png) 
+[<kbd><img src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Setup/Change_Profiles_4.png" width=800></kbd>](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Setup/Change_Profiles_4.png) 
 

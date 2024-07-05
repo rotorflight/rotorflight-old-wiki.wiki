@@ -54,7 +54,7 @@ The cyclic, collective, and tail rate smoothness should be adjusted separately.
 ### 10. Tail HSI
 It's noticeable that the vbar has way better rotation consistency with the tail. We could implement a second I-term for the tail that reverse its direction when the heli rotates 180 degrees. This term is a vector and it detects windspeed when it is rotating fast. If the tail is not rotating, we should use some technique to let it "forget" its memory.
 One way to do it is to bleed out the x-direction (perpendicular to the heli side frame) term into the normal I-term using a constant exponential decay, and simple decay out the y-direction (along the forward & backward) term with the same decay rate. This way if the heli is spinning, there is enough charge to balance the decay rate and have an effect.
-<br /> <img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/HSI-Yaw.jpg" width="600"> 
+<br /> <img src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/fbl-analysis/HSI-Yaw.jpg" width="600"> 
 
 In addition, similar to main rotor HSI, the tail 'airspeed' vector should also bleed out into the normal I-term in the cyclic input direction so that it won't keep the charge when the heli is flipped 180deg.
 

@@ -8,4 +8,4 @@ Several features of Rotorflight require the battery voltage to be configured. In
 Current measurement is not a requirement for rotorflight; however, calibrate the current if you wish to use it for telemetry.
 
 
-![Voltage & Current sensors](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Power.png)
+![Voltage & Current sensors](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Setup/Power.png)

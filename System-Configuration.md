@@ -17,4 +17,4 @@ A method of determining what settings to use:
   
   
 
-![Configuration](https://github.com/rotorflight/rotorflight/blob/master/wiki/Setup/Configuration.png)
+![Configuration](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Setup/Configuration.png)

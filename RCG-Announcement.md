@@ -60,7 +60,7 @@ designed for Betaflight/INAV, and there is extensive documentation on how to set
 Rotorflight is available on GitHub, https://github.com/rotorflight
 
 The Rotorflight Wiki is the main source of up-to-date information, 
-https://github.com/rotorflight/rotorflight/wiki
+https://github.com/rotorflight/rotorflight-old-wiki/wiki
 
 There is a Discord chat room for Rotorflight related discussions and help,
 https://discord.gg/FyfMF4RwSA
@@ -82,7 +82,7 @@ Testing and documentation improvements are also being worked on by a group of co
 There are future plans for many advanced features, but only after the whole
 software suite is fully functional, thoroughly tested, and available to a wider audience.
 
-Detailed status can be found in the Wiki, https://github.com/rotorflight/rotorflight/wiki/Status
+Detailed status can be found in the Wiki, https://github.com/rotorflight/rotorflight-old-wiki/wiki/Status
 
 ## GETTING STARTED
 

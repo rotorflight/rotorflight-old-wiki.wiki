@@ -12,7 +12,7 @@ There are three ways for obtaining the motor RPM:
 # 1. Bidirectional DSHOT RPM Telemetry
 BLHeli_32 and some BLHeli_S alternatives -like Bluejay- support [bidirectional DSHOT](Bidirectional-Dshot). For helicopters it's important that *braking* is disabled on the ESC for the main motor, else the main motor will stop too abrupt - possibly damaging the main gear. If your helicopter doesn't support autorotation (no one way bearing), disable *damped light* as well. In BLHeli_32 disable *Brake On Stop* and enable *Non Damped Mode*, like this:
 
-![BLHeli_32](https://github.com/rotorflight/rotorflight/blob/master/wiki/esc-setup/blheli_32%20main%20motor.png)
+![BLHeli_32](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/esc-setup/blheli_32%20main%20motor.png)
 
 However, enable damping on the ESC for the tail motor if you have one. It will improve tail performance.
 

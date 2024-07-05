@@ -10,25 +10,25 @@ Below is a quick reference to how different swashplate types are numbered. This 
 
 ## 120deg / 135deg / 140deg 3-servo CP swash
 
-![120deg_swash_plate_3_servo_config.png](https://github.com/rotorflight/rotorflight/blob/bac6da7244f72284dcdcdf5a99d0fbb8b6ffe470/images/120deg_swash_plate_3_servo_config.png)
+![120deg_swash_plate_3_servo_config.png](https://github.com/rotorflight/rotorflight-old-wiki/blob/bac6da7244f72284dcdcdf5a99d0fbb8b6ffe470/images/120deg_swash_plate_3_servo_config.png)
 
 ## 90deg 3-servo CP swash
 
-![90deg_swash_plate_3_servo_config.png](https://github.com/rotorflight/rotorflight/blob/bac6da7244f72284dcdcdf5a99d0fbb8b6ffe470/images/90deg_swash_plate_3_servo_%20config.png)
+![90deg_swash_plate_3_servo_config.png](https://github.com/rotorflight/rotorflight-old-wiki/blob/bac6da7244f72284dcdcdf5a99d0fbb8b6ffe470/images/90deg_swash_plate_3_servo_%20config.png)
 
 ## 90deg 4-servo CP swash
 
-![90deg_swash_plate_4_servo_config.png](https://github.com/rotorflight/rotorflight/blob/bac6da7244f72284dcdcdf5a99d0fbb8b6ffe470/images/90deg_swash_plate_4_servo_%20config.png)
+![90deg_swash_plate_4_servo_config.png](https://github.com/rotorflight/rotorflight-old-wiki/blob/bac6da7244f72284dcdcdf5a99d0fbb8b6ffe470/images/90deg_swash_plate_4_servo_%20config.png)
 
 ## 90deg 2-servo FP swash
 
-![90deg_swash_plate_2_servo_config.png](https://github.com/rotorflight/rotorflight/blob/bac6da7244f72284dcdcdf5a99d0fbb8b6ffe470/images/90deg_swash_plate_2_servo_%20config.png)
+![90deg_swash_plate_2_servo_config.png](https://github.com/rotorflight/rotorflight-old-wiki/blob/bac6da7244f72284dcdcdf5a99d0fbb8b6ffe470/images/90deg_swash_plate_2_servo_%20config.png)
 
 # Wiring Loom
 
 The most straightforward option using on-hand materials is to create a wiring loom:
 
-<img alt="Servo wiring loom" src="/rotorflight/rotorflight/blob/master/images/servo-loom.jpg" height="400" />
+<img alt="Servo wiring loom" src="/rotorflight/rotorflight-old-wiki/blob/master/images/servo-loom.jpg" height="400" />
 
 To create this you will need some sockets that can accept the connectors for your servos. For small helicopters these will be "PicoBlade" and for larger helicopters they will be 2.54mm pin headers, sometimes called "Futaba" or "DuPont" connectors.
 
@@ -43,8 +43,8 @@ Adapter board and Top hat PCB's make for a very tidy install. There are many PCB
  
 ## "Top Hat" PCB
 
-<img alt="Top hat servo board" src="/rotorflight/rotorflight/blob/master/images/top-hat.jpg" height="400" />
-<img alt="Top hat servo board" src="/rotorflight/rotorflight/blob/master/images/top-hat-wired.jpg" height="400" />
+<img alt="Top hat servo board" src="/rotorflight/rotorflight-old-wiki/blob/master/images/top-hat.jpg" height="400" />
+<img alt="Top hat servo board" src="/rotorflight/rotorflight-old-wiki/blob/master/images/top-hat-wired.jpg" height="400" />
 
 A neater way of accepting servo inputs is to use a "top hat" PCB designed for your application. There are a number available to be fabricated in different sizes. Please refer to the instructions in the linked repositories:
 
@@ -98,7 +98,7 @@ This is a very compact board that has:
 ## Atomic Skull's breakout board with built-in 5V regulator
 The main purpose of having a regulator on the PCB is to run a 2S\~6S or 3S\~6S FC reliably off a 5.5v\~8.4v ESC BEC or a receiver pack on an IC powered helicopter without risk of a brownout from low voltage. Basically it replaces the 5V switching regulator on the FC with a 1A ultra low dropout linear regulator that feeds the 5V line on the FC which in turn powers the 3.3v regulators that feed the gyro and MCU. On paper it's also less noisy than a switching regulator too.
 
-Here's [a zip file with the gerbers and a comprehensive readme](https://github.com/rotorflight/rotorflight/raw/master/wiki/servo-breakout/servo-breakout-2.0-gerbers.zip).
+Here's [a zip file with the gerbers and a comprehensive readme](https://github.com/rotorflight/rotorflight-old-wiki/raw/master/wiki/servo-breakout/servo-breakout-2.0-gerbers.zip).
 
-<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/servo-breakout/servo-breakout-2.0-1.jpg" height="300" />
-<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/servo-breakout/servo-breakout-2.0-2.jpg" height="300" />
+<img src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/servo-breakout/servo-breakout-2.0-1.jpg" height="300" />
+<img src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/servo-breakout/servo-breakout-2.0-2.jpg" height="300" />

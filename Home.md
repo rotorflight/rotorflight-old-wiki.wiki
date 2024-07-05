@@ -2,7 +2,7 @@
 ### Rotorflight Wiki is replaced by [www.rotorflight.org](https://www.rotorflight.org/).
 ***
 
-![Rotorflight Logo](https://github.com/rotorflight/rotorflight/blob/master/images/rotorflight.png?raw=true)
+![Rotorflight Logo](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/images/rotorflight.png?raw=true)
 
 # Welcome to the Rotorflight Wiki!
 
@@ -24,11 +24,11 @@ Rotorflight 1.0 has been released in June 2022. This version has been tested ext
 
 # Latest Version
 
-The latest release can be found on the [Releases](https://github.com/rotorflight/rotorflight/wiki/Releases) page.
+The latest release can be found on the [Releases](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Releases) page.
 
 # Recent News & Events
 
-Please see [News](https://github.com/rotorflight/rotorflight/wiki/News) for details.
+Please see [News](https://github.com/rotorflight/rotorflight-old-wiki/wiki/News) for details.
 
 # Discussion & Help
 

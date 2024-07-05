@@ -12,16 +12,16 @@ Bluejay can be flashed via the web page application at https://esc-configurator.
 ### step 1.
 Click on settings and check the "Disable common settings". This enables different settings to be loaded to each ESC which is required so we can change the settings between the main and tail motors.
   
-![Settings](https://github.com/rotorflight/rotorflight/blob/master/wiki/esc-setup/Bluejay1.png)
+![Settings](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/esc-setup/Bluejay1.png)
 
 ### step 2.
 From the top right corner click on **[Connect]**. Power up the ESC with the flight pack and click on **[Read Setup]**.   
 
-![Connect](https://github.com/rotorflight/rotorflight/blob/master/wiki/esc-setup/Bluejay2.png)
+![Connect](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/esc-setup/Bluejay2.png)
 
 ### step 3.
 Click on **[Flash all]** 
-![Select flash](https://github.com/rotorflight/rotorflight/blob/master/wiki/esc-setup/Bluejay3.png)
+![Select flash](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/esc-setup/Bluejay3.png)
 
 ### step 4.
 From the config dropdown chose:
@@ -32,7 +32,7 @@ From the config dropdown chose:
 
 Click on **[Flash]** to load the new firmware. 
 
-![Load Firmware](https://github.com/rotorflight/rotorflight/blob/master/wiki/esc-setup/Bluejay4.png)
+![Load Firmware](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/esc-setup/Bluejay4.png)
 
 ### step 5.
 After flashing has completed Click on **[Read setup]**. 
@@ -41,4 +41,4 @@ After flashing has completed Click on **[Read setup]**.
 
 Click the **[Load Setup]** to complete the setup. 
  
-![Connect](https://github.com/rotorflight/rotorflight/blob/master/wiki/esc-setup/Bluejay5.png)
+![Connect](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/esc-setup/Bluejay5.png)

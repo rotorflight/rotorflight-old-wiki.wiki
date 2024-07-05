@@ -4,7 +4,7 @@
 
 The JHEMCU RuiBet F4 AIO is an F411 based 1-2S AIO with an integrated 12A 4-in-1 BLHeli_S ESC, 2 serial ports (UART 1 and UART 2), an I2C port (SDA/SCL) and an SBUS interface (inverted RX2).
 
-<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/ruibet-f4-aio/ruibet-f4-aio-wiring.png" width=800>
+<img src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Boards/ruibet-f4-aio/ruibet-f4-aio-wiring.png" width=800>
 
 # Suggested Wiring
 
@@ -61,7 +61,7 @@ dma pin B08 0        # S3 - 0: DMA1 Stream 7 Channel 2
 
 If you want to wire your craft differently, you can use the [Rotorflight Target Builder](Custom-defaults-remapping-spreadsheet). Use *File* > *Make a Copy* to edit the spreadsheet. Set the resources like this to match the suggested wiring:
 
-<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/ruibet-f4-aio/ruibet-f4-aio-target-builder.png" width=509>
+<img src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Boards/ruibet-f4-aio/ruibet-f4-aio-target-builder.png" width=509>
 
 Now configure your resources as desired and paste the output of the Rotorflight Target Builder in the CLI.
 

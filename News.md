@@ -50,7 +50,7 @@ Changes to LUA Scripts:
 - The Blackbox is available for download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The LUA scripts are available for download for [OpenTX/EdgeTX](https://github.com/rotorflight/rotorflight-lua-scripts/releases) and for [Ethos](https://github.com/rotorflight/rotorflight-lua-ethos/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the Firmware:
 - More CRSF reuse options
@@ -93,7 +93,7 @@ Changes to the LUA Scripts:
 - The Blackbox is available for download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The LUA scripts are available for download for [OpenTX/EdgeTX](https://github.com/rotorflight/rotorflight-lua-scripts/releases) and for [Ethos](https://github.com/rotorflight/rotorflight-lua-ethos/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the Firmware:
 - Fix ESC temperature scale
@@ -157,7 +157,7 @@ Changes to the LUA Scripts:
 - The Blackbox is available for download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The LUA scripts are available for download for [OpenTX/EdgeTX](https://github.com/rotorflight/rotorflight-lua-scripts/releases) and for [Ethos](https://github.com/rotorflight/rotorflight-lua-ethos/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the Firmware:
 - Update HSI curves
@@ -225,7 +225,7 @@ Changes to the LUA Scripts:
 - The Blackbox is available for download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The LUA scripts are available for download for [OpenTX/EdgeTX](https://github.com/rotorflight/rotorflight-lua-scripts/releases) and for [Ethos](https://github.com/rotorflight/rotorflight-lua-ethos/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the Firmware:
 - Governor throttle jump fixed
@@ -272,7 +272,7 @@ unchanged from the 20231118 snapshot.
 - The Blackbox is available for download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The LUA scripts are available for download for [OpenTX/EdgeTX](https://github.com/rotorflight/rotorflight-lua-scripts/releases) and for [Ethos](https://github.com/rotorflight/rotorflight-lua-ethos/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the Firmware:
 - Realtime scheduling refactored
@@ -315,7 +315,7 @@ Changes to the LUA scripts:
 - The Blackbox is available for download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The LUA scripts are available for download for [OpenTX/EdgeTX](https://github.com/rotorflight/rotorflight-lua-scripts/releases) and for [Ethos](https://github.com/rotorflight/rotorflight-lua-ethos/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the Firmware:
 - RX subsystem refactored
@@ -364,7 +364,7 @@ Changes to the LUA Scripts:
 - The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the Firmware:
 - Governor gov_max_throttle parameter added
@@ -420,7 +420,7 @@ Changes to the LUA Scripts:
 - The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the Firmware:
 - Add linear decay limit to error decay
@@ -453,7 +453,7 @@ Changes to the LUA scripts:
 - The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the Firmware:
 - Increase Governer total FF limit to 50%
@@ -504,7 +504,7 @@ Changes to the Configurator:
 - The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the firmware:
 - Servo twitch at reboot fixed
@@ -547,7 +547,7 @@ Changes to the LUA Scripts:
 - The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the firmware:
 - RPM filter refactored
@@ -587,7 +587,7 @@ Changes to the LUA Scripts:
 - The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - LUA scripts to be released later
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the firmware:
 
@@ -621,7 +621,7 @@ Changes to the BlackBox:
 - The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the firmware:
 
@@ -668,7 +668,7 @@ Changes to the BlackBox:
 - The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Lots of development time has gone into Rotorflight-2 (RF2). Most features in the firmware have been rewritten,
 with the knowledge learned from Rotorflight-1. The firmware has been upgraded to the BF4.3 level. Numerous issues
@@ -784,7 +784,7 @@ Changes to the LUA Scripts:
 - The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the firmware:
 - Fix iterm_decay = 0 bug
@@ -814,7 +814,7 @@ Changes to the LUA Scripts:
 - The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the firmware:
 - Yaw CW/CCW stop gain range changed to 25..250
@@ -833,7 +833,7 @@ Changes to the firmware:
 - The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the firmware:
 - motor_pwm_rate range extended to 50..8000Hz
@@ -990,7 +990,7 @@ Changes to the LUA Scripts:
 - The Blackbox is available for download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The Transmitter LUA scripts are available for download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the firmware:
 
@@ -1032,7 +1032,7 @@ Changes to the LUA Scripts:
 - The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The Transmitter LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the firmware:
 
@@ -1081,7 +1081,7 @@ Changes to the LUA Scripts:
 - The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the firmware:
 
@@ -1116,7 +1116,7 @@ Changes to the LUA Scripts:
 - The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the firmware:
 
@@ -1158,7 +1158,7 @@ Changes to the LUA Scripts:
 - The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the firmware:
 
@@ -1210,7 +1210,7 @@ a new Betaflight Configurator to uninstall the Rotorflight Configurator, and vic
 - The Blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the firmware:
 
@@ -1261,7 +1261,7 @@ Changes to the LUA Scripts:
 - The blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the firmware:
 
@@ -1293,7 +1293,7 @@ Changes to the LUA Scripts:
 - The blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the firmware:
 
@@ -1341,7 +1341,7 @@ Changes to the LUA Scripts:
 - The blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the firmware:
 
@@ -1375,7 +1375,7 @@ Changes to the LUA Scripts:
 - The blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 - The LUA scripts is available to download [here](https://github.com/rotorflight/rotorflight-lua-scripts/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the firmware:
 - Rebased on Betaflight 4.2.11
@@ -1420,7 +1420,7 @@ Changes to the LUA Scripts:
 - The configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
 - The blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the firmware:
 
@@ -1455,7 +1455,7 @@ Changes to the Blackbox:
 - The configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
 - The blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the firmware:
 
@@ -1497,7 +1497,7 @@ Changes to the Blackbox:
 - The configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/releases).
 - The blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/releases).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the firmware:
 
@@ -1536,7 +1536,7 @@ Changes to the Blackbox:
 - The configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/actions/runs/1155829282).
 - The blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/actions/runs/1155829473).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the firmware:
 - Fix ANGLE and HORIZON modes bug
@@ -1568,7 +1568,7 @@ Changes to the Blackbox:
 - The configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/actions/runs/1110142523).
 - The blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/actions/runs/1110129898).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the firmware:
 - Fix governor spoolup bug with lost RPM
@@ -1593,7 +1593,7 @@ Changes to the Blackbox:
 - The configurator is available to download [here](https://github.com/rotorflight/rotorflight-configurator/actions/runs/1090184083).
 - The blackbox is available to download [here](https://github.com/rotorflight/rotorflight-blackbox/actions/runs/1090188030).
 
-Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight/wiki/Snapshots) for general information about snapshots.
+Please also read the [Snapshots Wiki page](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Snapshots) for general information about snapshots.
 
 Changes to the firmware:
 - Add _rescue_ function

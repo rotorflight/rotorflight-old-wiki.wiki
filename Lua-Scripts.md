@@ -25,27 +25,27 @@ Download the [latest release](https://github.com/rotorflight/rotorflight-lua-scr
 # Usage
 On your transmitter, go to the *Tools* menu of your transmitter and select *Rotorflight conf*.
 
-![Tools](https://github.com/rotorflight/rotorflight/blob/master/wiki/lua-scripts/tools.png)
+![Tools](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/lua-scripts/tools.png)
 
 The first time you do this all scripts will be compiled and the *Tools* menu will be displayed again. 
 Select *Rotorflight conf* again. Now the script will wait for a connection with the receiver.
 
-![connection](https://github.com/rotorflight/rotorflight/blob/master/wiki/lua-scripts/connection.png)
+![connection](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/lua-scripts/connection.png)
  
 Power up the receiver. The script will retrieve the API version used by Rotorflight and the device ID of the flight controller. <!-- and some board info. The board info will only be downloaded once and is stored on the transmitter.--> After this you will see the main menu.
 
-![main menu](https://github.com/rotorflight/rotorflight/blob/master/wiki/lua-scripts/main_menu.png)
+![main menu](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/lua-scripts/main_menu.png)
 
 Here you can select what you want to change. For example, select *PIDs*.
 
-![pids](https://github.com/rotorflight/rotorflight/blob/master/wiki/lua-scripts/pids.png)
+![pids](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/lua-scripts/pids.png)
 
 Now you can change the values of your PIDs. If you want to save your changes, long press the wheel/roller. The *Page* menu should now pop up. Select *Save page* to send your changes to the flight controller. Or press Exit to exit the *Page* menu.
 
-![page menu](https://github.com/rotorflight/rotorflight/blob/master/wiki/lua-scripts/page_menu.png)
+![page menu](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/lua-scripts/page_menu.png)
 
 There's quite a lot of settings you can adjust on the field. Here's an overview of all the pages:
 
-![pages](https://github.com/rotorflight/rotorflight/blob/master/wiki/lua-scripts/pages.png)
+![pages](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/lua-scripts/pages.png)
 
 Feel free to have a look at any page. As long as you don't select *Save page*, nothing will be changed.

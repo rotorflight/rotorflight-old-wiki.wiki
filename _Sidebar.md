@@ -1,4 +1,4 @@
-# [Home](/rotorflight/rotorflight/wiki)
+# [Home](/rotorflight/rotorflight-old-wiki/wiki)
 
 # Release Notes
  - [News](News)

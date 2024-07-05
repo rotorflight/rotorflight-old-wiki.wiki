@@ -4,11 +4,11 @@
 
 The Matek F722 WPX is an F722 based FC that runs on 2S to 6S. It is a wing type FC usually used for fixed wing aircraft. It has 2 motor outputs designed for individual external ESC's. This controller has 2 onboard BEC's for onboard power as well as a select-able 5-6V 5A for powering the servos. This makes it ideal for 450 sized helicopters and above.  
 
-[<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX-Specs.png">](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX-Specs.png)
+[<img src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX-Specs.png">](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX-Specs.png)
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/F722-WPX_layout.jpg" width=250 align=right></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/F722-WPX_layout.jpg)
+[<kbd><img src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Boards/MatekF722_WPX/F722-WPX_layout.jpg" width=250 align=right></kbd>](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Boards/MatekF722_WPX/F722-WPX_layout.jpg)
 
-[<kbd><img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/F722-WPX_Wiring.jpg" width=250 align=center></kbd>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/F722-WPX_Wiring.jpg)
+[<kbd><img src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Boards/MatekF722_WPX/F722-WPX_Wiring.jpg" width=250 align=center></kbd>](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Boards/MatekF722_WPX/F722-WPX_Wiring.jpg)
 
 
 
@@ -21,13 +21,13 @@ There is only one layout required for this board as the tail motor and tail serv
 ## Matek F722 WPX
 
 #### Motorized Tail
-<kbd>[<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX(MT).png" width=390>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX(MT).png)</kbd>
+<kbd>[<img src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX(MT).png" width=390>](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX(MT).png)</kbd>
 
 #### Servo Tail
-<kbd>[<img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX(ST).png" width=390>](https://github.com/rotorflight/rotorflight/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX(ST).png)</kbd>
+<kbd>[<img src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX(ST).png" width=390>](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/Boards/MatekF722_WPX/MatekF722_WPX(ST).png)</kbd>
 
 Matek F722 WPX Examples
 ## 450 and larger 
-. The configuration Diff file for this helicopter is located in the [[Examples repository| https://github.com/rotorflight/rotorflight/tree/master/examples/contrib]].
+. The configuration Diff file for this helicopter is located in the [[Examples repository| https://github.com/rotorflight/rotorflight-old-wiki/tree/master/examples/contrib]].
    
 

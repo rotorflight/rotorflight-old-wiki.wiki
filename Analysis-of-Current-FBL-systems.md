@@ -13,7 +13,7 @@ Which is linear at high I term and exponential at low I term. The rate of the li
 I also believe that the exponential rate in the second stage changes w.r.t collective position so that the slope at transition is always the same (smooth). Which means lower rate at higher threshold at low collective, and higher rate at lower threshold at higher collective.
 At zero collective, the transition threshold is at maximum. meaning more (and slower) exponential decay than other conditions. 
 And the threshold of the transition seems to scale linearly with collective up to +- 50% collective.
-Here is a simple demonstration:<br /> <img src="https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/Normal%20I%20Decay%20Pattern.jpg" width="600"> 
+Here is a simple demonstration:<br /> <img src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/fbl-analysis/Normal%20I%20Decay%20Pattern.jpg" width="600"> 
 2. (Updated) Vbar 5.3 does use I relax to shape fast I term inputs. The I relax seems to completely freezes the Normal I charge and discharge. However, it's inconclusive whether it affect the Fast Flight I charge.
 
 3. There is no collective impulse Feed Forward on yaw
@@ -25,16 +25,16 @@ If it is charged positive on positive collective, it becomes negative on negativ
 At constant collective, it behaves like normal I gain with linear discharge. 
 It charges up at a constant rate. The sign depends on positive or negative collective. 
 It does not have effect on input at zero collective.
-Here is a pseudocode:<br /> <img style="float: right;" src="https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/algorithm-1a.png" width="600">  
-When charged up with roughly 2 second at 25% cyclic, It has a very long decay that changes with collective. Around 8-9s linear at zero collective, 60s linear decay at 50% and 70s linear decay at full collective. Here is a demonstration: <br /> <img style="float: right;" src="https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/FFI%20Decay%20Pattern.jpg" width="600">  
-Here is a pseudocode for the decay:<br /> <img style="float: right;" src="https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/FFI%20Decay%20Pseudo%20Code.jpg" width="600">  
-Which is based on measurement: <br /> <img style="float: right;" src="https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/Measured%20Discharge%20Time.png" width="600">  
-This change of discharge rate results in seemingly lower charging rate at low collective: <br /> <img style="float: right;" src="https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/Measured%20Charge%20Rate.png" width="600">  
+Here is a pseudocode:<br /> <img style="float: right;" src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/fbl-analysis/algorithm-1a.png" width="600">  
+When charged up with roughly 2 second at 25% cyclic, It has a very long decay that changes with collective. Around 8-9s linear at zero collective, 60s linear decay at 50% and 70s linear decay at full collective. Here is a demonstration: <br /> <img style="float: right;" src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/fbl-analysis/FFI%20Decay%20Pattern.jpg" width="600">  
+Here is a pseudocode for the decay:<br /> <img style="float: right;" src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/fbl-analysis/FFI%20Decay%20Pseudo%20Code.jpg" width="600">  
+Which is based on measurement: <br /> <img style="float: right;" src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/fbl-analysis/Measured%20Discharge%20Time.png" width="600">  
+This change of discharge rate results in seemingly lower charging rate at low collective: <br /> <img style="float: right;" src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/fbl-analysis/Measured%20Charge%20Rate.png" width="600">  
 In addition, it does not charge with large cyclic input that also exceed a set threshold of FFI charge (probably) for safety reasons.
 The logic is likely that when the charge exceed a threshold and the cyclic input is higher than its threshold, the FFI charge will be set to zero to prevent spool-up accidents. Note, both conditions has to be fulfilled for this reset to happen. In another word, it does not set to zero when input is rather small or short.
 6. The autotrim should be trimming the swashplate center or leveling position
 7. (updated) BOTH I terms (normal and Fast Flight) does the piro-correction, where it would be added to other axis when pirouetting.
-8. A simplified pseudocode for the control loop is something like: <br /> <img style="float: right;" src="https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/Control%20Output%20Logic%20Latex.png" width="600"> 
+8. A simplified pseudocode for the control loop is something like: <br /> <img style="float: right;" src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/fbl-analysis/Control%20Output%20Logic%20Latex.png" width="600"> 
  
 
 
@@ -72,10 +72,10 @@ Style 120 is 41 -30, 72 5
 
 
 ## Appendix:
-  ### Attempted using Tustin for I-controller c2d transfer (Doesn't seem to make sense):  <br /> <img style="float: right;" src="https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/Tustin_Transform_eqn.png" width="600">  
+  ### Attempted using Tustin for I-controller c2d transfer (Doesn't seem to make sense):  <br /> <img style="float: right;" src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/fbl-analysis/Tustin_Transform_eqn.png" width="600">  
 The resulting function is a very good approximation of the desired low pass filter but I couldn't think of a method to apply linear decay there:
- <br /> <img style="float: right;" src="https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/diagram-1.png" width="600">  
-  ### Comparing my initial pseudocode and the correct pseudocode for I-decay: <br /> <img style="float: right;" src="https://github.com/rotorflight/rotorflight/blob/master/wiki/fbl-analysis/Comparing_Two_Decay_Methods.png" width="600">  
+ <br /> <img style="float: right;" src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/fbl-analysis/diagram-1.png" width="600">  
+  ### Comparing my initial pseudocode and the correct pseudocode for I-decay: <br /> <img style="float: right;" src="https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/fbl-analysis/Comparing_Two_Decay_Methods.png" width="600">  
 My guessed formula (Bottom) coupled the Ki term and decay term together. It limits how much I could adjust it separately! Therefore the top method seems more correct. (confirmation needed)
 
 

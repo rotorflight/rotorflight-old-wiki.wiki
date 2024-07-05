@@ -4,7 +4,7 @@
 
 This page collects the generic hardware requirements for all Flight Controller designs for Rotorflight.
 
-The actual Reference Designs for Rotorflight-2 can be found [here](https://github.com/rotorflight/rotorflight/wiki/Rotorflight-FC-Reference-Design).
+The actual Reference Designs for Rotorflight-2 can be found [here](https://github.com/rotorflight/rotorflight-old-wiki/wiki/Rotorflight-FC-Reference-Design).
 
 __For an FC to be fully supported by Rotorflight-2 (RF2), it must follow one of the Reference Designs.__
 
@@ -232,11 +232,11 @@ It is still offering some over-current protection, while not interfering with th
 
 The easiest way to implement the protection is to use an ESD protection IC with integrated steering and TVS diodes:
 
-![ESD Array](https://github.com/rotorflight/rotorflight/blob/master/wiki/ESD-Array.jpeg)
+![ESD Array](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/ESD-Array.jpeg)
 
 Or using discrete components:
 
-![ESD Diodes](https://github.com/rotorflight/rotorflight/blob/master/wiki/ESD-Diodes.jpeg)
+![ESD Diodes](https://github.com/rotorflight/rotorflight-old-wiki/blob/master/wiki/ESD-Diodes.jpeg)
 
 ## Miscellaneous Notes
 
